@@ -51,7 +51,7 @@
 > **Verified in the user's Google Colab runtime:** the official Galaxy10 DECaLS HDF5 dataset downloaded successfully; its SHA-256 matched the expected value `19AEFC477C41BB7F77FF07599A6B82A038DC042F889A111B0D4D98BB755C1571`; the source contains 17,736 RGB images of shape 256×256×3 and labels in `ans`; a NumPy memory-mapped cache was built in about 2.3 minutes; a cache-backed loader was installed; and a ResNet-18 forward/loss/backward smoke test passed on an NVIDIA Tesla T4 with four real images. The observed smoke-test loss was 2.4121. This validates basic pipeline execution only, not accuracy or scientific claims.
 
 > [!WARNING]
-> **Not yet verified:** complete project test suite after the cache-loader change, split manifest/class distribution, a training pilot, full baseline training, robustness experiments, calibration, selective prediction, or any performance improvement. Four smoke-test labels happened to be `[0, 0, 0, 0]`; validate class distribution before training.
+> **Historical snapshot:** This October 2026 note predates later experiments and local verification. See [baseline reproducibility](docs/baseline_reproducibility.md) for current evidence. The test split has already been examined and is not an untouched final holdout.
 
 <img src="assets/cosmic-divider.svg" width="100%" alt="" />
 
@@ -94,22 +94,19 @@ Official Galaxy10 DECaLS HDF5 release: https://zenodo.org/records/10845026. Expe
 2. Download the dataset into `data/raw/Galaxy10_DECals.h5` (use resumable `wget -c` if needed).
 3. From the project root, run `python scripts/build_cache.py`. The cache is placed at `data/cache/` and is not included in this ZIP because it is about 3.5 GB.
 4. Run `pip install -e .` and `pytest -q`.
-5. Create/verify the frozen split manifest using `python scripts/create_splits.py` and inspect class counts before training. Do not overwrite an existing agreed split without reviewing it.
+5. Verify and reuse the existing frozen split manifest; do not regenerate it over an agreed split.
 6. Run a short pilot before full training. Confirm the model and batches are on CUDA, loss is finite, checkpoints save, and validation metrics are logged.
 
 > [!IMPORTANT]
-> The user's current Colab workspace has the project at `/content/galaxylens`, the HDF5 file at `/content/galaxylens/data/raw/Galaxy10_DECals.h5`, and the cache under `/content/galaxylens/data/cache/`. Colab `/content` is temporary: mount Google Drive or copy important code, split manifests, logs and checkpoints to persistent storage before a runtime reset. Do not re-download/rebuild if files already exist and have been verified.
+> The earlier Colab workspace used `/content/galaxylens`; Colab `/content` is temporary. Do not re-download or rebuild data that already exists and has been verified.
 
 ## First-run commands
 
 ```bash
-python scripts/inspect_dataset.py
-python scripts/build_cache.py
-python scripts/create_splits.py
 pytest -q
 ```
 
-After the split and tests are verified, run a brief training pilot before the planned baseline. Full training and evaluation commands are documented in the project scripts and handbook.
+The existing frozen split, cache, pilot and baseline have already been verified locally. See [baseline reproducibility](docs/baseline_reproducibility.md).
 
 <img src="assets/cosmic-divider.svg" width="100%" alt="" />
 
@@ -123,7 +120,7 @@ After the split and tests are verified, run a brief training pilot before the pl
 - Freeze and reuse one split for fair model comparisons.
 - Report macro-F1, per-class metrics and confusion matrices, not accuracy alone.
 - Synthetic blur, downsampling, noise and brightness are controlled stress tests, not external survey validation.
-- Choose checkpoints and rejection thresholds on validation data only; keep test data held out.
+- Choose checkpoints and rejection thresholds on validation data only. The existing test split has already been examined and is not an untouched final holdout.
 - Do not claim improvement until experiments actually show it.
 
 <img src="assets/cosmic-divider.svg" width="100%" alt="" />
@@ -163,10 +160,14 @@ Relevant files:
 - `src/galaxylens/transforms.pre_brightness_fix_20261027_182418.py` —
   pre-correction transform backup.
 
+The two dated backup paths above are historical references and are not present in this local checkout.
+
 > [!CAUTION]
 > **Known limitation:** The corrected severity-3 accuracy and macro-F1 are
-> available, but the corrected per-class metrics and confusion matrix were
-> not recovered in the restored project. Do not substitute the historical
+> available, but corrected per-class metrics and the confusion matrix were not
+> recovered in that repaired aggregate. A separate later report,
+> `reports/experiments/baseline_corrected/robustness_metrics.json`, contains
+> corrected per-class and confusion-matrix details. Do not substitute historical
 > brightening details for corrected darkening details.
 
 The existing baseline checkpoint and frozen test split were not changed.
