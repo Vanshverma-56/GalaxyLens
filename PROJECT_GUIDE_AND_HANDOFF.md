@@ -1,5 +1,7 @@
 # GalaxyLens-Robust — Live Handoff (updated 24 October 2026)
 
+The original October 2026 handoff below is retained as historical context. Current local reproducibility and Experiment 8 status appear at the end of this file.
+
 ## What has actually been completed
 
 1. Recovered the project source from `GalaxyLens_Robust_Implementation_Stage1.zip` after the Colab runtime reset.
@@ -64,11 +66,30 @@ Relevant files:
 - `src/galaxylens/transforms.pre_brightness_fix_20261027_182418.py` —
   pre-correction transform backup.
 
+The two dated backup paths above are historical references and are not present in this local checkout.
+
 **Known limitation:** The corrected severity-3 accuracy and macro-F1 are
-available, but the corrected per-class metrics and confusion matrix were
-not recovered in the restored project. Do not substitute the historical
+available, but corrected per-class metrics and the confusion matrix were not
+recovered in that repaired aggregate. The separate later report
+`reports/experiments/baseline_corrected/robustness_metrics.json` contains
+corrected per-class and confusion-matrix details. Do not substitute historical
 brightening details for corrected darkening details.
 
 The existing baseline checkpoint and frozen test split were not changed.
 This synthetic stress test does not establish cross-survey generalization.
 Do not claim a model improvement without a valid comparison experiment.
+
+
+## Local reproducibility update — December 2026
+
+The dataset and cache were verified locally; frozen split counts are 14,188 / 1,774 / 1,774. The RTX 5050 reproduced all 1,774 historical baseline test predictions. Validation macro F1 was 0.8033448664362762 versus historical 0.8037924953768563; one validation prediction changed. See [baseline reproducibility](docs/baseline_reproducibility.md) for robustness, selective results, performance, and limitations. The test set has already been examined and is not an untouched final holdout. Baseline and pilot checkpoints are present; six later checkpoints are missing.
+
+
+## Experiment 8 paused checkpoint (historical; subsequently completed)
+
+The fresh baseline completed 12 epochs (best validation macro F1 0.8019015373362267); the global-only control was safely paused after epoch 8 (best 0.79791137281946); SRF has not yet started. No Experiment 8 test evaluation has been performed. See [progress and continuation](reports/experiments/experiment8/PROGRESS.md) and run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_experiment8.ps1` from the repository root to continue.
+
+
+## Experiment 8 validation-only completion
+
+The matched three-model training, validation robustness and exploratory regional interventions completed. See [Experiment 8 report](reports/experiments/experiment8/README.md). No new test-set evaluation was performed; single-seed and centering limitations apply.

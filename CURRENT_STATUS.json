@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-24",
+  "updated": "2026-12-19",
   "dataset_downloaded_in_colab": true,
   "sha256_verified": true,
   "dataset_samples": 17736,
@@ -10,11 +10,37 @@
   ],
   "cache_built_in_colab": true,
   "cache_backed_loader_smoke_test": "passed",
-  "gpu": "NVIDIA Tesla T4",
+  "gpu": "NVIDIA RTX 5050 Laptop GPU",
   "cuda": true,
   "smoke_test_batch_size": 4,
   "smoke_test_loss": 2.4121,
-  "full_test_suite_verified_after_loader_change": false,
-  "training_pilot_completed": false,
-  "scientific_results_available": false
+  "smoke_test_loss_context": "Historical Colab Tesla T4 smoke test, not the local RTX 5050 run",
+  "full_test_suite_verified_after_loader_change": true,
+  "training_pilot_completed": true,
+  "scientific_results_available": true,
+  "dataset_verified_local": true,
+  "cache_verified_local": true,
+  "frozen_split_counts": {
+    "train": 14188,
+    "validation": 1774,
+    "test": 1774
+  },
+  "historical_test_previously_examined": true,
+  "baseline_reproducibility_report": "docs/baseline_reproducibility.md",
+  "missing_historical_checkpoints": 6,
+  "experiment8": {
+    "state": "completed_validation_only",
+    "report": "reports\\experiments\\experiment8\\README.md",
+    "test_evaluated": false,
+    "completed_epochs": {
+      "baseline": 12,
+      "global_control": 12,
+      "spatial_region": 12
+    },
+    "best_validation_macro_f1": {
+      "baseline": 0.8019015373362267,
+      "global_control": 0.79791137281946,
+      "spatial_region": 0.799512669764187
+    }
+  }
 }
