@@ -8,6 +8,7 @@ from .labels import CLASS_NAMES
 from .multiscale_model import build_multiscale_model
 from .attention_model import build_attention_model
 from .residual_multiscale_model import build_residual_multiscale_model
+from .spatial_region_model import build_spatial_region_model, build_global_control_model
 from pathlib import Path
 import warnings
 
@@ -23,6 +24,8 @@ ARCHITECTURES = {
     "multiscale_resnet18": build_multiscale_model,
     "attention_fusion_resnet18": build_attention_model,
     "residual_multiscale_resnet18": build_residual_multiscale_model,
+    "spatial_region_resnet18": build_spatial_region_model,
+    "global_control_resnet18": build_global_control_model,
 }
 
 
