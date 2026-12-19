@@ -8,7 +8,7 @@ from torch.utils.data import DataLoader, Dataset
 from PIL import Image
 import h5py
 from galaxylens.labels import CLASS_NAMES
-from galaxylens.model import choose_device, load_checkpoint
+from galaxylens.model import choose_device, load_checkpoint, evaluation_output_path
 from galaxylens.transforms import build_transform, apply_corruption
 from galaxylens.metrics import summarize_predictions, write_json
 
@@ -38,18 +38,22 @@ p=argparse.ArgumentParser()
 p.add_argument("--data",default="data/raw/Galaxy10_DECals.h5")
 p.add_argument("--splits",default="data/splits/split_seed42.json")
 p.add_argument("--checkpoint",default="artifacts/checkpoints/baseline_best.pt")
-p.add_argument("--out",default="reports/baseline/robustness_metrics.json")
+p.add_argument("--out",default=None)
 p.add_argument("--batch-size",type=int,default=32);p.add_argument("--workers",type=int,default=2)
 p.add_argument("--device",default="auto");p.add_argument("--seed",type=int,default=2026)
+p.add_argument("--split",choices=("validation","test"),default="test")
 args=p.parse_args()
-device=choose_device(args.device); split=json.loads(Path(args.splits).read_text(encoding="utf-8"))
-model,ckpt=load_checkpoint(args.checkpoint,device); results=[]
+device=choose_device(args.device)
+model,ckpt=load_checkpoint(args.checkpoint,device)
+filename = "validation_robustness_metrics.json" if args.split == "validation" else "robustness_metrics.json"
+args.out=evaluation_output_path(ckpt,args.out,filename)
+split=json.loads(Path(args.splits).read_text(encoding="utf-8")); results=[]
 conditions=[("clean",0)]+[(k,s) for k in ("blur","resolution","noise","brightness") for s in (1,2,3)]
 for kind,severity in conditions:
     ds=CachedCorruptedDataset(
         "data/cache/galaxy10_images.npy",
         "data/cache/galaxy10_labels.npy",
-        split["indices"]["test"], kind, severity, args.seed,
+        split["indices"][args.split], kind, severity, args.seed,
         build_transform(training=False)
     )
     loader=DataLoader(ds,batch_size=args.batch_size,shuffle=False,num_workers=args.workers)
@@ -63,7 +67,7 @@ for kind,severity in conditions:
                     "per_class":{name:metrics["classification_report"][name] for name in CLASS_NAMES},
                     "confusion_matrix":metrics["confusion_matrix"]})
     print(f"{kind:10s} severity={severity} accuracy={metrics['accuracy']:.4f} macro_f1={metrics['macro_f1']:.4f}")
-write_json(args.out,{"checkpoint":args.checkpoint,"split":"test","seed":args.seed,
+write_json(args.out,{"checkpoint":args.checkpoint,"split":args.split,"seed":args.seed,
                      "conditions":results,
                      "note":"Synthetic stress tests only; results do not establish cross-survey generalization."})
 print(f"Saved robustness report: {args.out}")

@@ -6,7 +6,7 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader
 from galaxylens.data import Galaxy10H5Dataset
-from galaxylens.model import choose_device, load_checkpoint
+from galaxylens.model import choose_device, load_checkpoint, evaluation_output_path
 from galaxylens.transforms import build_transform
 from galaxylens.uncertainty import (
     expected_calibration_error, brier_score_multiclass,
@@ -18,15 +18,16 @@ p=argparse.ArgumentParser()
 p.add_argument("--data",default="data/raw/Galaxy10_DECals.h5")
 p.add_argument("--splits",default="data/splits/split_seed42.json")
 p.add_argument("--checkpoint",default="artifacts/checkpoints/baseline_best.pt")
-p.add_argument("--out",default="reports/baseline/selective_metrics.json")
+p.add_argument("--out",default=None)
 p.add_argument("--batch-size",type=int,default=32)
 p.add_argument("--workers",type=int,default=2)
 p.add_argument("--device",default="auto")
 p.add_argument("--coverages",type=float,nargs="+",default=[0.95,0.90,0.80,0.70,0.50])
 args=p.parse_args()
 device=choose_device(args.device)
-splits=json.loads(Path(args.splits).read_text(encoding="utf-8"))
 model,checkpoint=load_checkpoint(args.checkpoint,device)
+args.out=evaluation_output_path(checkpoint,args.out,"selective_metrics.json")
+splits=json.loads(Path(args.splits).read_text(encoding="utf-8"))
 
 def predict(indices):
     ds=Galaxy10H5Dataset(args.data,indices,build_transform(training=False))

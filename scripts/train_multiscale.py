@@ -237,8 +237,8 @@ for epoch in range(1, args.epochs + 1):
                 "dataset_path": args.data,
                 "environment": {
                     "python": platform.python_version(),
-                    "torch": torch.__version__,
-                    "torchvision": torchvision.__version__
+                    "torch": str(torch.__version__),
+                    "torchvision": str(torchvision.__version__)
                 }
             },
             out_path

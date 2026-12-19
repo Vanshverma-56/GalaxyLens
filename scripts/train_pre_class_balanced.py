@@ -122,7 +122,7 @@ for epoch in range(1, args.epochs+1):
             "best_validation_macro_f1":best_f1,
             "split_manifest":args.splits,
             "dataset_path":args.data,
-            "environment":{"python":platform.python_version(),"torch":torch.__version__,"torchvision":torchvision.__version__},
+            "environment":{"python":platform.python_version(),"torch":str(torch.__version__),"torchvision":str(torchvision.__version__)},
         },out_path)
     else:
         stale += 1
