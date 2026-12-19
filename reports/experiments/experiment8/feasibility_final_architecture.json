@@ -1,0 +1,47 @@
+{
+  "note": "Final-architecture feasibility measured while the independent baseline training process was active; throughput and memory can reflect GPU contention.",
+  "models": {
+    "global_control_resnet18": {
+      "measurement": {
+        "epoch": 1,
+        "train_loss": 2.2255939245224,
+        "val_loss": 2.1703018844127655,
+        "accuracy": 0.234375,
+        "macro_f1": 0.07927558706247231,
+        "weighted_f1": 0.11226459233311181,
+        "train_seconds": 7.532517000101507,
+        "val_seconds": 2.245507499901578,
+        "train_images_per_second": 33.98598370193525,
+        "val_images_per_second": 114.00540858189993,
+        "peak_allocated_bytes": 943645184,
+        "peak_reserved_bytes": 1231028224,
+        "peak_process_working_set_bytes": 1500401664
+      },
+      "estimate": {
+        "estimated_epoch_seconds": 433.0268808682249,
+        "parameter_count": 11573066
+      }
+    },
+    "spatial_region_resnet18": {
+      "measurement": {
+        "epoch": 1,
+        "train_loss": 2.190752074122429,
+        "val_loss": 2.092290386557579,
+        "accuracy": 0.25,
+        "macro_f1": 0.09714376030165503,
+        "weighted_f1": 0.13748405360247462,
+        "train_seconds": 7.274000300094485,
+        "val_seconds": 1.8837601999985054,
+        "train_images_per_second": 35.19383962586236,
+        "val_images_per_second": 135.89840150577717,
+        "peak_allocated_bytes": 944103936,
+        "peak_reserved_bytes": 1348468736,
+        "peak_process_working_set_bytes": 1822633984
+      },
+      "estimate": {
+        "estimated_epoch_seconds": 416.1926048927262,
+        "parameter_count": 11573066
+      }
+    }
+  }
+}

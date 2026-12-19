@@ -1,0 +1,44 @@
+{
+  "torchvision_resnet18": {
+    "measurement": {
+      "epoch": 1,
+      "train_loss": 2.156794995069504,
+      "val_loss": 2.017057240009308,
+      "accuracy": 0.29296875,
+      "macro_f1": 0.19922548272457527,
+      "weighted_f1": 0.2260362554112554,
+      "train_seconds": 6.467802400002256,
+      "val_seconds": 2.2361262999475002,
+      "train_images_per_second": 39.58067735648676,
+      "val_images_per_second": 114.4836944165499,
+      "peak_allocated_bytes": 937382400,
+      "peak_reserved_bytes": 1222639616,
+      "peak_process_working_set_bytes": 1654079488
+    },
+    "estimate": {
+      "estimated_epoch_seconds": 373.9533926067925,
+      "parameter_count": 11181642
+    }
+  },
+  "global_control_resnet18": {
+    "measurement": {
+      "epoch": 1,
+      "train_loss": 2.14592045545578,
+      "val_loss": 2.0266277343034744,
+      "accuracy": 0.2734375,
+      "macro_f1": 0.1166119039210495,
+      "weighted_f1": 0.1593063807688066,
+      "train_seconds": 6.378887600032613,
+      "val_seconds": 1.9816548000089824,
+      "train_images_per_second": 40.1323892270325,
+      "val_images_per_second": 129.18496198169308,
+      "peak_allocated_bytes": 948683264,
+      "peak_reserved_bytes": 1283457024,
+      "peak_process_working_set_bytes": 1705656320
+    },
+    "estimate": {
+      "estimated_epoch_seconds": 367.2621597049947,
+      "parameter_count": 11703626
+    }
+  }
+}

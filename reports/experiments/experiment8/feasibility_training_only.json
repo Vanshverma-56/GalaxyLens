@@ -1,0 +1,68 @@
+{
+  "note": "Both training and evaluation-mode timing use only the first 256 training rows. Benchmarks shared the GPU with the active global-control training run, so throughput reflects contention. Earlier feasibility reports incorrectly used a validation subset for evaluation-mode timing; no test images were used.",
+  "models": {
+    "torchvision_resnet18": {
+      "measurement": {
+        "epoch": 1,
+        "train_loss": 2.156794995069504,
+        "val_loss": 1.7141779512166977,
+        "accuracy": 0.3984375,
+        "macro_f1": 0.29019875892940905,
+        "weighted_f1": 0.3201437961548256,
+        "train_seconds": 2.8616249000187963,
+        "val_seconds": 4.282096200040542,
+        "train_images_per_second": 89.45966328372334,
+        "val_images_per_second": 59.78380401579401,
+        "peak_allocated_bytes": 937382400,
+        "peak_reserved_bytes": 1222639616,
+        "peak_process_working_set_bytes": 1644331008
+      },
+      "estimate": {
+        "estimated_epoch_seconds": 188.27020601694767,
+        "parameter_count": 11181642
+      }
+    },
+    "global_control_resnet18": {
+      "measurement": {
+        "epoch": 1,
+        "train_loss": 2.219543367624283,
+        "val_loss": 2.1073411405086517,
+        "accuracy": 0.30859375,
+        "macro_f1": 0.10659705379254,
+        "weighted_f1": 0.17185714866986646,
+        "train_seconds": 3.378810100024566,
+        "val_seconds": 1.2145171000156552,
+        "train_images_per_second": 75.76631785199729,
+        "val_images_per_second": 210.78336401908228,
+        "peak_allocated_bytes": 943645184,
+        "peak_reserved_bytes": 1231028224,
+        "peak_process_working_set_bytes": 1707667456
+      },
+      "estimate": {
+        "estimated_epoch_seconds": 195.67621497881373,
+        "parameter_count": 11573066
+      }
+    },
+    "spatial_region_resnet18": {
+      "measurement": {
+        "epoch": 1,
+        "train_loss": 2.188482016324997,
+        "val_loss": 2.0557646304368973,
+        "accuracy": 0.3046875,
+        "macro_f1": 0.0992162330101143,
+        "weighted_f1": 0.15818477789787533,
+        "train_seconds": 3.6037058000219986,
+        "val_seconds": 1.1536635999800637,
+        "train_images_per_second": 71.03798539781945,
+        "val_images_per_second": 221.90177448991534,
+        "peak_allocated_bytes": 944103936,
+        "peak_reserved_bytes": 1348468736,
+        "peak_process_working_set_bytes": 1857376256
+      },
+      "estimate": {
+        "estimated_epoch_seconds": 207.71866061358105,
+        "parameter_count": 11573066
+      }
+    }
+  }
+}
