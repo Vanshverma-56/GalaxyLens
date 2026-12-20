@@ -6,6 +6,8 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 *.egg-info/
+# Full execution-log transcript stays local; metadata is retained separately.
+reports/experiments/experiment8b/consolidated/log_lines.csv
 
 # Raw dataset and generated caches
 data/raw/*

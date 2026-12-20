@@ -1,0 +1,8 @@
+{
+  "supersedes_summary_field": "independent_audit.json / numeric_leaf_rows_verified",
+  "previous_incorrect_value": 3,
+  "correct_numeric_leaf_rows_verified": 46664,
+  "numeric_source_files": 142,
+  "explanation": "The independent check compared all numeric rows, but reused its counter variable while preparing the summary. Original source reports and CSV values were not affected. The first audit record is retained unchanged.",
+  "reverified": "Each source JSON numeric leaf was compared in order and precision against the CSV again."
+}

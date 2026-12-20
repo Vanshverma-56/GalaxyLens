@@ -1,0 +1,12 @@
+{
+  "numeric_source_files": 142,
+  "numeric_leaf_rows_verified": 3,
+  "per_seed_condition_groups_verified": 9,
+  "multiseed_and_paired_statistics": "verified within 1e-14 against saved condition values",
+  "raw_logs_line_verified": 12,
+  "inconsistencies": [],
+  "notes": [
+    "No training or inference performed.",
+    "All source JSON reports and raw logs remain authoritative."
+  ]
+}

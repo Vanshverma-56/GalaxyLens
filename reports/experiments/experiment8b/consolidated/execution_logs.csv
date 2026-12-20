@@ -1,0 +1,13 @@
+log_group,source_file,size_bytes,sha256,first_timestamp_local,terminal_timestamp_local,observed_duration_seconds,terminal_event_observed
+experiment8_runs,data/cache/verification/experiment8_runs/run_20261219_174009_691.log,1579,66f1f279fd529139a3fa2f96982a5e40d3dd3e75731786402289eacf9e249386,2026-12-19 17:40:09,2026-12-19 17:40:16,7.0,True
+experiment8_runs,data/cache/verification/experiment8_runs/run_20261219_174129_691.log,1383,44c720b081ebdf085d170b4bc3069a6e1c2a6fc39e1ebc8ddc86f86561c34bb2,2026-12-19 17:41:29,2026-12-19 17:41:35,6.0,True
+experiment8_runs,data/cache/verification/experiment8_runs/run_20261219_174256_462.log,1383,15af864cb96ba79b2fee432f1acfe56c24de85b0b7a7121c58ee2b963e00b99d,2026-12-19 17:42:56,2026-12-19 17:43:03,7.0,True
+experiment8_runs,data/cache/verification/experiment8_runs/run_20261219_174827_555.log,1168,3fcddca2146247c592fb3993851fc4453ef6d6728ce81e830a8cada6bd378719,2026-12-19 17:48:27,,,False
+experiment8_runs,data/cache/verification/experiment8_runs/run_20261219_175645_342.log,12355,75458519bb9c0ff45a754787e781f614b6ee2a4bb41c1eda0c1ed985d5c96673,2026-12-19 17:56:45,2026-12-19 18:21:06,1461.0,True
+experiment8_runs,data/cache/verification/experiment8_runs/run_20261219_182806_383.log,700,467500bc53ac3716923887f31a815ec98ccd6676c8efd38c10e111a2671cffef,2026-12-19 18:28:06,2026-12-19 18:28:16,10.0,True
+experiment8b_runs,data/cache/verification/experiment8b_runs/run_20261219_192820_681.log,865,d4b86aab7d885b417c390bcec9b24a0c706d803390fa777a1b9535f604a3209b,2026-12-19 19:28:20,2026-12-19 19:28:33,13.0,True
+experiment8b_runs,data/cache/verification/experiment8b_runs/run_20261219_193027_273.log,865,03f045c4448c88e87186102dc33ef2681f9d93d94917625b910be6adc302b05f,2026-12-19 19:30:27,2026-12-19 19:30:40,13.0,True
+experiment8b_runs,data/cache/verification/experiment8b_runs/run_20261219_193215_406.log,865,1feaff5f33d9761d7c2d8788a4e83ef09a2fbd2e40400b794d24b316e0e58ac4,2026-12-19 19:32:15,2026-12-19 19:32:26,11.0,True
+experiment8b_runs,data/cache/verification/experiment8b_runs/run_20261219_193317_555.log,892,49aa42a307f9e1e8bd49c9c4ae144d9e0887d67fb4320824394e239ef5e3b99b,2026-12-19 19:33:17,2026-12-19 19:33:32,15.0,True
+experiment8b_runs,data/cache/verification/experiment8b_runs/run_20261219_195054_574.log,226,e3cdb545e23944590610688675f492ba27fe20fdaba669abd44483ed53a21ef1,2026-12-19 19:50:54,,,False
+experiment8b_runs,data/cache/verification/experiment8b_runs/run_20261220_134031_572.log,37414,4205da2c71d85b070d2cc240d60db02e814fb7cf1517920a53ea51de100841f3,2026-12-20 13:40:31,2026-12-20 14:51:10,4239.0,True

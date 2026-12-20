@@ -1,0 +1,88 @@
+{
+  "epoch_count": 104,
+  "historical_seed42_epochs": 36,
+  "new_seed43_44_epochs": 68,
+  "checkpoint_count": 104,
+  "json_source_count": 142,
+  "log_count": 12,
+  "table_row_counts": {
+    "all_epoch_metrics.csv": 104,
+    "selected_checkpoint_metrics.csv": 9,
+    "per_class_metrics.csv": 2562,
+    "confusion_matrices.csv": 24500,
+    "robustness_metrics.csv": 117,
+    "regional_ablation_metrics.csv": 12,
+    "computational_efficiency.csv": 104,
+    "prediction_distributions.csv": 2330,
+    "multiseed_statistics.csv": 18,
+    "paired_comparisons.csv": 18,
+    "all_numeric_values.csv": 46664,
+    "execution_logs.csv": 12,
+    "log_lines.csv": 379
+  },
+  "checkpoint_hash_mismatches": 0,
+  "missing_values": [
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_43\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_43\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_43\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_43\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_44\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_44\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_44\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "reports\\experiments\\experiment8b\\seed_44\\spatial_region\\regional_ablation.json",
+      "field": "ablation inference timing and GPU memory"
+    },
+    {
+      "source": "data\\cache\\verification\\experiment8_runs\\run_20261219_174827_555.log",
+      "field": "execution terminal timestamp / outcome"
+    },
+    {
+      "source": "data\\cache\\verification\\experiment8b_runs\\run_20261219_195054_574.log",
+      "field": "execution terminal timestamp / outcome"
+    }
+  ],
+  "anomalies": [
+    {
+      "experiment": "experiment8",
+      "seed": 42,
+      "model": "global_control",
+      "condition": "resolution_3",
+      "class_id": 8,
+      "predicted_count": 1750,
+      "total_count": 1774,
+      "note": "More than 90% of predictions in one class; cause not determined."
+    },
+    {
+      "source": "data/cache/verification/experiment8_runs/run_20261219_175645_342.log",
+      "line_number": 90,
+      "log_line": "[2026-12-19 18:21:06] STOPPED: git diff --check failed."
+    }
+  ],
+  "limitations": [
+    "JSON is authoritative; derived distributions are column sums.",
+    "Per-model wall-clock start/end times were not recorded; only whole-log timestamps are available.",
+    "No inference or training was run during consolidation."
+  ]
+}
