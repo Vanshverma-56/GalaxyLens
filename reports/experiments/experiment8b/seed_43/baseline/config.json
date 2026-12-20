@@ -1,0 +1,41 @@
+{
+  "architecture": "torchvision_resnet18",
+  "run_dir": "reports\\experiments\\experiment8b\\seed_43\\baseline",
+  "checkpoint_dir": "artifacts\\checkpoints\\experiment8b\\seed_43\\baseline",
+  "splits": "data/splits/split_seed42.json",
+  "data": "data/raw/Galaxy10_DECals.h5",
+  "batch_size": 32,
+  "epochs": 12,
+  "patience": 4,
+  "seed": 43,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "benchmark": false,
+  "benchmark_samples": 256,
+  "resume": null,
+  "resume_empty": false,
+  "pretrained": true,
+  "optimizer": "AdamW",
+  "mixed_precision": false,
+  "workers": 0,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "image_size": 224,
+  "augmentation": "random horizontal and vertical flips",
+  "augmentation_rng_alignment": "baseline post-initialization CPU RNG state",
+  "selection": "validation macro F1",
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "python": "3.11.9",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128"
+}

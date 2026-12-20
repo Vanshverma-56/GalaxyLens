@@ -1,0 +1,220 @@
+{
+  "row": {
+    "epoch": 2,
+    "train_loss": 0.7591145708757889,
+    "val_loss": 0.8350604165097638,
+    "accuracy": 0.7271702367531003,
+    "macro_f1": 0.6929907138245732,
+    "weighted_f1": 0.7028847937474789,
+    "train_seconds": 46.75857010000027,
+    "val_seconds": 2.9676165000000765,
+    "train_images_per_second": 303.4310067578375,
+    "val_images_per_second": 597.7861357759516,
+    "peak_allocated_bytes": 944104960,
+    "peak_reserved_bytes": 1348468736,
+    "peak_process_working_set_bytes": 5083488256
+  },
+  "metrics": {
+    "accuracy": 0.7271702367531003,
+    "macro_f1": 0.6929907138245732,
+    "classification_report": {
+      "Disturbed Galaxies": {
+        "precision": 0.54,
+        "recall": 0.25,
+        "f1-score": 0.34177215189873417,
+        "support": 108.0
+      },
+      "Merging Galaxies": {
+        "precision": 0.8535031847133758,
+        "recall": 0.7204301075268817,
+        "f1-score": 0.7813411078717201,
+        "support": 186.0
+      },
+      "Round Smooth Galaxies": {
+        "precision": 0.6900269541778976,
+        "recall": 0.9660377358490566,
+        "f1-score": 0.8050314465408805,
+        "support": 265.0
+      },
+      "In-between Round Smooth Galaxies": {
+        "precision": 0.775330396475771,
+        "recall": 0.8712871287128713,
+        "f1-score": 0.8205128205128205,
+        "support": 202.0
+      },
+      "Cigar Shaped Smooth Galaxies": {
+        "precision": 0.48333333333333334,
+        "recall": 0.8787878787878788,
+        "f1-score": 0.6236559139784946,
+        "support": 33.0
+      },
+      "Barred Spiral Galaxies": {
+        "precision": 0.8009478672985783,
+        "recall": 0.8284313725490197,
+        "f1-score": 0.8144578313253013,
+        "support": 204.0
+      },
+      "Unbarred Tight Spiral Galaxies": {
+        "precision": 0.5384615384615384,
+        "recall": 0.8032786885245902,
+        "f1-score": 0.6447368421052632,
+        "support": 183.0
+      },
+      "Unbarred Loose Spiral Galaxies": {
+        "precision": 0.6923076923076923,
+        "recall": 0.23954372623574144,
+        "f1-score": 0.3559322033898305,
+        "support": 263.0
+      },
+      "Edge-on Galaxies without Bulge": {
+        "precision": 0.8794326241134752,
+        "recall": 0.8732394366197183,
+        "f1-score": 0.8763250883392226,
+        "support": 142.0
+      },
+      "Edge-on Galaxies with Bulge": {
+        "precision": 0.8549222797927462,
+        "recall": 0.8776595744680851,
+        "f1-score": 0.8661417322834646,
+        "support": 188.0
+      },
+      "accuracy": 0.7271702367531003,
+      "macro avg": {
+        "precision": 0.7108265870674408,
+        "recall": 0.7308695649273843,
+        "f1-score": 0.6929907138245732,
+        "support": 1774.0
+      },
+      "weighted avg": {
+        "precision": 0.7339960800853329,
+        "recall": 0.7271702367531003,
+        "f1-score": 0.7028847937474789,
+        "support": 1774.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        27,
+        5,
+        18,
+        16,
+        5,
+        10,
+        7,
+        16,
+        1,
+        3
+      ],
+      [
+        2,
+        134,
+        18,
+        5,
+        0,
+        1,
+        7,
+        3,
+        1,
+        15
+      ],
+      [
+        0,
+        3,
+        256,
+        0,
+        0,
+        1,
+        4,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        5,
+        18,
+        176,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        29,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        5,
+        2,
+        2,
+        169,
+        16,
+        4,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        23,
+        3,
+        1,
+        4,
+        147,
+        4,
+        0,
+        0
+      ],
+      [
+        19,
+        8,
+        33,
+        20,
+        6,
+        24,
+        85,
+        63,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        4,
+        1,
+        124,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        9,
+        2,
+        2,
+        0,
+        8,
+        165
+      ]
+    ]
+  },
+  "checkpoint": "artifacts\\checkpoints\\experiment8b\\seed_44\\spatial_region\\epoch_02.pt",
+  "sha256": "4530f112f152d2c9ef15e162b575e1f3f0f5ecdb40fe9621639f3cb1c01bfe16"
+}
