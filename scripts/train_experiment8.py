@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import inspect
 import json
 import platform
 import random
@@ -21,7 +22,7 @@ from galaxylens.data import Galaxy10H5Dataset
 from galaxylens.labels import CLASS_NAMES
 from galaxylens.metrics import summarize_predictions
 from galaxylens.model import ARCHITECTURES
-from galaxylens.transforms import build_transform
+from galaxylens.transforms import QualityAugment, build_transform
 
 
 def peak_process_memory():
@@ -59,6 +60,7 @@ def main():
     parser.add_argument('--benchmark-samples', type=int, default=256)
     parser.add_argument('--resume', default=None, help='Epoch checkpoint produced by this script')
     parser.add_argument('--resume-empty', action='store_true', help='Restart an interrupted run only if it has no checkpoints or epoch reports')
+    parser.add_argument('--quality-augmentation', action='store_true', help='Enable the historical quality policy for training only')
     args = parser.parse_args()
     random.seed(args.seed); np.random.seed(args.seed); torch.manual_seed(args.seed); torch.cuda.manual_seed_all(args.seed)
     torch.backends.cudnn.benchmark = False; torch.backends.cudnn.deterministic = True
@@ -69,7 +71,7 @@ def main():
     train_ids = splits['train'][:args.benchmark_samples] if args.benchmark else splits['train']
     # Feasibility measurements use training rows only, even for evaluation-mode timing.
     val_ids = splits['train'][:args.benchmark_samples] if args.benchmark else splits['validation']
-    train = Galaxy10H5Dataset(args.data, train_ids, build_transform(training=True))
+    train = Galaxy10H5Dataset(args.data, train_ids, build_transform(training=True, quality_augmentation=args.quality_augmentation))
     val = Galaxy10H5Dataset(args.data, val_ids, build_transform(training=False))
     generator = torch.Generator().manual_seed(args.seed)
     train_loader = DataLoader(train, batch_size=args.batch_size, shuffle=True, num_workers=0, pin_memory=True, generator=generator)
@@ -90,6 +92,10 @@ def main():
         model, saved = load_checkpoint(args.resume, device)
         if saved['architecture'] != args.architecture: raise ValueError('Resume architecture mismatch')
         expected = saved['training_config']
+        if expected.get('quality_augmentation', False) != args.quality_augmentation:
+            raise ValueError('Resume quality augmentation mismatch')
+        if args.quality_augmentation and expected.get('quality_policy_sha256') != hashlib.sha256(inspect.getsource(QualityAugment).encode()).hexdigest():
+            raise ValueError('Resume quality policy mismatch')
         for key in ('splits', 'data', 'batch_size', 'seed', 'lr', 'weight_decay', 'patience', 'epochs'):
             if expected[key] != getattr(args, key): raise ValueError(f'Resume configuration mismatch: {key}')
         optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
@@ -107,6 +113,8 @@ def main():
             prior_config = report_dir/'config.json'
             if prior_config.exists():
                 prior = json.loads(prior_config.read_text(encoding='utf-8'))
+                if prior.get('quality_augmentation', False) != args.quality_augmentation:
+                    raise ValueError('Existing quality augmentation mismatch')
                 for key in ('architecture', 'splits', 'data', 'batch_size', 'seed', 'lr', 'weight_decay', 'patience', 'epochs'):
                     if prior[key] != getattr(args, key): raise ValueError(f'Existing configuration mismatch: {key}')
         report_dir.mkdir(parents=True, exist_ok=True); checkpoint_dir.mkdir(parents=True, exist_ok=True)
@@ -117,6 +125,8 @@ def main():
                    'augmentation_rng_alignment': 'baseline post-initialization CPU RNG state',
                    'selection': 'validation macro F1', 'device': torch.cuda.get_device_name(),
                    'python': platform.python_version(), 'torch': str(torch.__version__), 'torchvision': str(torchvision.__version__)})
+    if args.quality_augmentation:
+        config['quality_policy_sha256'] = hashlib.sha256(inspect.getsource(QualityAugment).encode()).hexdigest()
     if not args.benchmark and not args.resume and not (report_dir / 'config.json').exists():
         (report_dir / 'config.json').write_text(json.dumps(config, indent=2), encoding='utf-8')
     for epoch in range(first_epoch, args.epochs + 1):

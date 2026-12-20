@@ -36,12 +36,12 @@ def directories(seed, name):
     return ROOT/f'seed_{seed}'/name, CHECKPOINTS/f'seed_{seed}'/name
 
 
-def inspect_run(seed, name):
+def inspect_run(seed, name, *, report_paths=None, quality_augmentation=False):
     """Validate every completed epoch and identify the safe resume point."""
-    report, checkpoint_dir = directories(seed,name)
+    report, checkpoint_dir = report_paths if report_paths is not None else directories(seed,name)
     summary_path = report/'summary.json'
     if not summary_path.exists():
-        if seed == 42: raise FileNotFoundError(summary_path)
+        if seed == 42 and report_paths is None: raise FileNotFoundError(summary_path)
         if list(report.glob('epoch_*.json')) or list(checkpoint_dir.glob('epoch_*.pt')):
             raise RuntimeError(f'Ambiguous partial run without summary: {report}')
         return {'action':'resume-empty' if report.exists() or checkpoint_dir.exists() else 'new'}
@@ -54,6 +54,8 @@ def inspect_run(seed, name):
               'augmentation':'random horizontal and vertical flips','selection':'validation macro F1'}
     for key, value in expected.items():
         if config.get(key) != value: raise ValueError(f'{report}: incompatible {key}')
+    if config.get('quality_augmentation', False) != quality_augmentation:
+        raise ValueError(f'{report}: incompatible quality_augmentation')
     count=summary['completed_epochs']
     if count != len(history) or not 1 <= count <= 12 or [x['epoch'] for x in history] != list(range(1,count+1)):
         raise ValueError(f'Invalid history: {report}')
@@ -69,7 +71,7 @@ def inspect_run(seed, name):
     selected=checkpoint_dir/f'epoch_{best_epoch:02}.pt'
     if summary['best_validation_macro_f1'] != best or Path(summary['best_checkpoint']).resolve()!=selected.resolve():
         raise ValueError(f'Best checkpoint mismatch: {report}')
-    if seed==42 and count!=12 and stale<4: raise ValueError('Seed 42 historical run incomplete')
+    if seed==42 and report_paths is None and count!=12 and stale<4: raise ValueError('Seed 42 historical run incomplete')
     return {'action':'complete' if count==12 or stale>=4 else 'resume', 'completed_epochs':count,
             'latest':str(checkpoint_dir/f'epoch_{count:02}.pt'),'selected':str(selected),
             'selected_sha256':sha(selected),'best_epoch':best_epoch,'best_validation_macro_f1':best}
