@@ -41,6 +41,14 @@
 
 <img src="assets/cosmic-divider.svg" width="100%" alt="" />
 
+## Experiment 9B — matched image-quality augmentation
+
+The completed 2×2 validation study compares baseline and spatial-region ResNet-18 with and without the historical quality-augmentation policy across seeds 42, 43 and 44. Quality augmentation improved mean macro F1 across 12 corruptions in all six paired comparisons, and both architectures met the prespecified clean-F1 preservation criterion. SRF with augmentation had the highest observed mean clean and corrupted macro F1; independent SRF superiority and an additional interaction benefit were not established. Three seeds do not establish significance, and synthetic stress tests do not establish external-survey generalization.
+
+See the [scientific report](reports/experiments/experiment9b/SCIENTIFIC_REPORT.md), [figures](reports/experiments/experiment9b/figures/) and [numerical data dictionary](reports/experiments/experiment9b/consolidated/DATA_DICTIONARY.md). The validation split has been repeatedly examined; the historical test split is not an untouched holdout.
+
+<img src="assets/cosmic-divider.svg" width="100%" alt="" />
+
 ## Experiment 8B — three-seed validation study
 
 Experiment 8 and 8B compare a ResNet-18 baseline, a parameter-matched global control and spatial-region fusion on the same frozen validation split for seeds 42, 43 and 44. Mean clean macro F1 was 0.801302, 0.797039 and 0.800186 respectively; mean macro F1 over 12 synthetic corruptions was 0.733720, 0.714281 and 0.753885. The SRF corruption advantage reversed for seed 43, and one global-control seed showed extreme resolution-induced prediction collapse. These are exploratory results, not evidence of statistical significance or cross-survey generalization. See the [research report](reports/experiments/experiment8b/README.md), [figures](reports/experiments/experiment8b/figures/) and [data dictionary](reports/experiments/experiment8b/consolidated/DATA_DICTIONARY.md). Experiment 8B used validation, while the test split has previously been examined in historical work and is not an untouched holdout.

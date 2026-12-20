@@ -1,5 +1,19 @@
 # GalaxyLens-Robust — Live Handoff (updated 24 October 2026)
 
+## Current update — Experiment 9B completed
+
+All twelve 9B factorial cells, 143 epochs and 24 validation evaluations completed. Augmentation improved the 12-corruption mean in all six paired architecture/seed comparisons; both architectures met the clean-F1 preservation criterion. SRF with augmentation had the highest observed mean clean and corrupted macro F1, but an independent SRF advantage or additional interaction benefit was not established. The validation split has been repeatedly examined; the historical test split is not an untouched holdout. See the [scientific report](reports/experiments/experiment9b/SCIENTIFIC_REPORT.md), [consolidated indexes](reports/experiments/experiment9b/consolidated/) and [figures](reports/experiments/experiment9b/figures/).
+
+The separate local backup is `C:\Users\VANSH\OneDrive\Documents\GalaxyLens_Checkpoint_Backup\experiment9b_production_20261221`, with a verified original snapshot and a separately verified reporting supplement. OneDrive cloud synchronization is unverified. Production GPU utilization, temperature, total system RAM and paging were not recorded. Recommended next direction: prespecified independent observational-data evaluation of the augmented baseline and SRF; no significance or external-survey claim is supported by the current three seeds and synthetic corruptions.
+
+## Experiment 9B preparation
+
+Experiment 9 is interrupted after five baseline seed-42 epochs; its code, frozen protocol and verified checkpoints remain separate and have a verified local backup. Experiment 9B was prepared as a twelve-cell matched restart with deterministic per-sample seeding and four persistent workers. Both short and 512-batch-per-model training-split feasibility tests completed; evidence and the sustained audit are in `reports/experiments/experiment9b/benchmark_evidence/`. Sustained baseline/SRF throughput was 434.0681881759869/469.8625618986561 images/s. Available RAM fell to approximately 1.1–1.25 GiB and baseline system-wide page inputs were high; these include memory-mapped reads and do not establish pagefile thrashing. This paragraph describes pre-production feasibility; see the current update above for completed production.
+
+## Experiment 9 preparation
+
+The matched quality-augmentation factorial protocol is specified in `docs/experiment9_protocol.md`; the standalone runner is `scripts/run_experiment9.ps1`. Existing Experiment 8/8B baseline and SRF controls are retained. Preparation only: no Experiment 9 training, inference or test evaluation has been run.
+
 ## Current update — Experiment 8B scientific audit
 
 Experiment 8 seed 42 and Experiment 8B seeds 43/44 are complete on the frozen validation split. No Experiment 8B test evaluation appears in the saved records; the test split was examined historically and is not an untouched final holdout. The [research report](reports/experiments/experiment8b/README.md) records the matched protocol, selection/stopping audit, full seed-level results, limitations and Experiment 9 recommendation. Mean clean macro F1 (baseline/global/SRF) is 0.801302/0.797039/0.800186; mean across 12 corruptions is 0.733720/0.714281/0.753885. SRF's corruption advantage reverses on seed 43, and seed-42 global control exhibits severe-resolution collapse. Central-region zeroing reduces SRF macro F1 for all three seeds, but is a distribution-shifting intervention and does not prove causality.
