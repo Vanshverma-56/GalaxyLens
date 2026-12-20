@@ -1,0 +1,41 @@
+{
+  "protocol": "experiment9b-v1",
+  "architecture": "torchvision_resnet18",
+  "seed": 42,
+  "quality_augmentation": false,
+  "splits": "data/splits/split_seed42.json",
+  "data": "data/raw/Galaxy10_DECals.h5",
+  "batch_size": 32,
+  "epochs": 12,
+  "patience": 4,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "pretrained": true,
+  "optimizer": "AdamW",
+  "mixed_precision": false,
+  "workers": 4,
+  "persistent_workers": true,
+  "prefetch_factor": 2,
+  "pin_memory": true,
+  "non_blocking": true,
+  "sampler": "sha256(seed,epoch,shuffle)-randperm-v1",
+  "augmentation_rng": "sha256(seed,epoch,global-index,augmentation)-v1",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "image_size": 224,
+  "selection": "validation macro F1",
+  "quality_policy_sha256": "addb7702774b67b3dcd1b5c3f55742a71e92886a2fe469acdeab83f36ab00a92",
+  "python": "3.11.9",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128"
+}

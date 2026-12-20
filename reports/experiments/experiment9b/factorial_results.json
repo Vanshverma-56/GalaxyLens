@@ -1,0 +1,2745 @@
+{
+  "split": "validation",
+  "cells": {
+    "42": {
+      "baseline": {
+        "off": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\baseline\\unaugmented\\epoch_09.pt",
+          "sha256": "16be30b6af8a5c02e41b8e4c5b3c7a4fd3a8148b7d7ffbf93346640265d5b2d5",
+          "epoch": 9,
+          "clean_accuracy": 0.8297632468996617,
+          "clean_macro_f1": 0.8044173064913085,
+          "clean_weighted_f1": 0.8253170288438362,
+          "mean_corrupted_macro_f1": 0.7204360144897493,
+          "jpeg_macro_f1": 0.7607868792942571,
+          "gamma_macro_f1": 0.7560484119763847,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_42\\baseline\\unaugmented\\generalization.json",
+          "parameter_count": 11181642,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_42\\baseline\\unaugmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              57,
+              171,
+              282,
+              199,
+              48,
+              184,
+              205,
+              272,
+              149,
+              207
+            ],
+            "blur_1": [
+              39,
+              173,
+              273,
+              206,
+              53,
+              178,
+              180,
+              331,
+              158,
+              183
+            ],
+            "blur_2": [
+              15,
+              188,
+              260,
+              206,
+              47,
+              173,
+              202,
+              338,
+              180,
+              165
+            ],
+            "blur_3": [
+              11,
+              202,
+              252,
+              176,
+              33,
+              156,
+              303,
+              268,
+              199,
+              174
+            ],
+            "resolution_1": [
+              15,
+              189,
+              258,
+              207,
+              45,
+              173,
+              199,
+              345,
+              176,
+              167
+            ],
+            "resolution_2": [
+              13,
+              206,
+              247,
+              174,
+              31,
+              156,
+              302,
+              265,
+              201,
+              179
+            ],
+            "resolution_3": [
+              16,
+              221,
+              292,
+              224,
+              33,
+              64,
+              336,
+              186,
+              281,
+              121
+            ],
+            "noise_1": [
+              52,
+              168,
+              280,
+              200,
+              47,
+              183,
+              206,
+              279,
+              151,
+              208
+            ],
+            "noise_2": [
+              57,
+              165,
+              285,
+              199,
+              43,
+              182,
+              203,
+              279,
+              149,
+              212
+            ],
+            "noise_3": [
+              65,
+              166,
+              290,
+              199,
+              40,
+              181,
+              219,
+              256,
+              144,
+              214
+            ],
+            "brightness_1": [
+              63,
+              113,
+              310,
+              217,
+              52,
+              184,
+              195,
+              272,
+              183,
+              185
+            ],
+            "brightness_2": [
+              73,
+              44,
+              335,
+              224,
+              52,
+              188,
+              201,
+              259,
+              261,
+              137
+            ],
+            "brightness_3": [
+              32,
+              13,
+              333,
+              177,
+              29,
+              133,
+              295,
+              182,
+              531,
+              49
+            ]
+          }
+        },
+        "on": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\baseline\\quality_augmented\\epoch_07.pt",
+          "sha256": "9ffd18fc18663221b00481782624a53e71ac279c3299421542f07fd9c658b690",
+          "epoch": 7,
+          "clean_accuracy": 0.8235625704622322,
+          "clean_macro_f1": 0.8034403263935355,
+          "clean_weighted_f1": 0.8177315949405078,
+          "mean_corrupted_macro_f1": 0.7761198496305568,
+          "jpeg_macro_f1": 0.7958948991210117,
+          "gamma_macro_f1": 0.7700505901430635,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_42\\baseline\\quality_augmented\\generalization.json",
+          "parameter_count": 11181642,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_42\\baseline\\quality_augmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              59,
+              165,
+              288,
+              199,
+              30,
+              212,
+              261,
+              206,
+              147,
+              207
+            ],
+            "blur_1": [
+              59,
+              168,
+              286,
+              201,
+              30,
+              213,
+              258,
+              206,
+              147,
+              206
+            ],
+            "blur_2": [
+              58,
+              170,
+              292,
+              209,
+              31,
+              213,
+              239,
+              210,
+              146,
+              206
+            ],
+            "blur_3": [
+              57,
+              183,
+              293,
+              200,
+              30,
+              205,
+              249,
+              207,
+              144,
+              206
+            ],
+            "resolution_1": [
+              58,
+              167,
+              293,
+              206,
+              32,
+              212,
+              242,
+              211,
+              146,
+              207
+            ],
+            "resolution_2": [
+              56,
+              188,
+              292,
+              195,
+              30,
+              205,
+              248,
+              208,
+              147,
+              205
+            ],
+            "resolution_3": [
+              56,
+              290,
+              296,
+              227,
+              29,
+              157,
+              203,
+              175,
+              176,
+              165
+            ],
+            "noise_1": [
+              55,
+              166,
+              289,
+              203,
+              29,
+              210,
+              259,
+              209,
+              147,
+              207
+            ],
+            "noise_2": [
+              59,
+              164,
+              293,
+              208,
+              29,
+              206,
+              249,
+              216,
+              144,
+              206
+            ],
+            "noise_3": [
+              63,
+              157,
+              305,
+              207,
+              26,
+              207,
+              248,
+              210,
+              143,
+              208
+            ],
+            "brightness_1": [
+              65,
+              148,
+              296,
+              212,
+              28,
+              210,
+              251,
+              212,
+              148,
+              204
+            ],
+            "brightness_2": [
+              76,
+              116,
+              325,
+              230,
+              29,
+              219,
+              221,
+              200,
+              160,
+              198
+            ],
+            "brightness_3": [
+              62,
+              93,
+              386,
+              272,
+              31,
+              222,
+              140,
+              203,
+              196,
+              169
+            ]
+          }
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\spatial_region\\unaugmented\\epoch_11.pt",
+          "sha256": "d7e5e637ef2bd89d6eeb25a0d956f6408df6db3dd2d6d6c9cf31cb6b1feae0dc",
+          "epoch": 11,
+          "clean_accuracy": 0.8229988726042841,
+          "clean_macro_f1": 0.7910526221891251,
+          "clean_weighted_f1": 0.8106245953642567,
+          "mean_corrupted_macro_f1": 0.749286592713911,
+          "jpeg_macro_f1": 0.7741991456767825,
+          "gamma_macro_f1": 0.7240800368366257,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_42\\spatial_region\\unaugmented\\generalization.json",
+          "parameter_count": 11573066,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_42\\spatial_region\\unaugmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              38,
+              219,
+              290,
+              223,
+              32,
+              205,
+              172,
+              239,
+              152,
+              204
+            ],
+            "blur_1": [
+              36,
+              226,
+              283,
+              225,
+              35,
+              203,
+              160,
+              261,
+              154,
+              191
+            ],
+            "blur_2": [
+              42,
+              235,
+              274,
+              223,
+              41,
+              196,
+              146,
+              283,
+              157,
+              177
+            ],
+            "blur_3": [
+              17,
+              272,
+              268,
+              208,
+              30,
+              190,
+              176,
+              267,
+              163,
+              183
+            ],
+            "resolution_1": [
+              38,
+              236,
+              274,
+              224,
+              40,
+              196,
+              147,
+              284,
+              158,
+              177
+            ],
+            "resolution_2": [
+              16,
+              281,
+              264,
+              204,
+              28,
+              191,
+              182,
+              262,
+              161,
+              185
+            ],
+            "resolution_3": [
+              3,
+              496,
+              272,
+              221,
+              24,
+              115,
+              147,
+              198,
+              179,
+              119
+            ],
+            "noise_1": [
+              36,
+              220,
+              290,
+              224,
+              32,
+              205,
+              169,
+              244,
+              151,
+              203
+            ],
+            "noise_2": [
+              38,
+              216,
+              289,
+              219,
+              33,
+              203,
+              173,
+              246,
+              153,
+              204
+            ],
+            "noise_3": [
+              37,
+              218,
+              284,
+              225,
+              32,
+              199,
+              178,
+              245,
+              152,
+              204
+            ],
+            "brightness_1": [
+              63,
+              173,
+              312,
+              229,
+              37,
+              197,
+              171,
+              241,
+              166,
+              185
+            ],
+            "brightness_2": [
+              85,
+              106,
+              356,
+              236,
+              35,
+              175,
+              171,
+              254,
+              182,
+              174
+            ],
+            "brightness_3": [
+              106,
+              53,
+              373,
+              243,
+              33,
+              157,
+              171,
+              270,
+              220,
+              148
+            ]
+          }
+        },
+        "on": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\epoch_12.pt",
+          "sha256": "84f9d6d8a3f18f25ec3ef70102f04247375b5b6255461d97f29e1b3937c9ee39",
+          "epoch": 12,
+          "clean_accuracy": 0.8337091319052987,
+          "clean_macro_f1": 0.8033250963548675,
+          "clean_weighted_f1": 0.8246723124271336,
+          "mean_corrupted_macro_f1": 0.7744830049242741,
+          "jpeg_macro_f1": 0.7888839829749135,
+          "gamma_macro_f1": 0.7755340997867906,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\generalization.json",
+          "parameter_count": 11573066,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              47,
+              190,
+              299,
+              212,
+              32,
+              217,
+              160,
+              275,
+              146,
+              196
+            ],
+            "blur_1": [
+              45,
+              191,
+              297,
+              209,
+              33,
+              217,
+              159,
+              282,
+              147,
+              194
+            ],
+            "blur_2": [
+              41,
+              193,
+              291,
+              207,
+              34,
+              216,
+              159,
+              291,
+              148,
+              194
+            ],
+            "blur_3": [
+              38,
+              201,
+              292,
+              210,
+              34,
+              211,
+              164,
+              280,
+              149,
+              195
+            ],
+            "resolution_1": [
+              42,
+              194,
+              292,
+              205,
+              33,
+              217,
+              160,
+              289,
+              149,
+              193
+            ],
+            "resolution_2": [
+              41,
+              200,
+              293,
+              210,
+              34,
+              212,
+              165,
+              277,
+              147,
+              195
+            ],
+            "resolution_3": [
+              19,
+              245,
+              316,
+              266,
+              42,
+              157,
+              131,
+              308,
+              142,
+              148
+            ],
+            "noise_1": [
+              48,
+              190,
+              300,
+              211,
+              32,
+              214,
+              161,
+              277,
+              145,
+              196
+            ],
+            "noise_2": [
+              51,
+              186,
+              299,
+              213,
+              32,
+              216,
+              164,
+              271,
+              147,
+              195
+            ],
+            "noise_3": [
+              62,
+              181,
+              304,
+              210,
+              31,
+              203,
+              165,
+              276,
+              148,
+              194
+            ],
+            "brightness_1": [
+              42,
+              182,
+              305,
+              222,
+              32,
+              205,
+              161,
+              289,
+              146,
+              190
+            ],
+            "brightness_2": [
+              37,
+              175,
+              322,
+              237,
+              29,
+              199,
+              143,
+              297,
+              148,
+              187
+            ],
+            "brightness_3": [
+              42,
+              170,
+              358,
+              253,
+              29,
+              179,
+              140,
+              269,
+              155,
+              179
+            ]
+          }
+        }
+      }
+    },
+    "43": {
+      "baseline": {
+        "off": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\baseline\\unaugmented\\epoch_11.pt",
+          "sha256": "7ea068ef433d5574d9a9d9a86df024a1eacbd606d8c17e6cffa52bc09c5ce26e",
+          "epoch": 11,
+          "clean_accuracy": 0.8213077790304397,
+          "clean_macro_f1": 0.7922652904468253,
+          "clean_weighted_f1": 0.8159959841654966,
+          "mean_corrupted_macro_f1": 0.7265361258161454,
+          "jpeg_macro_f1": 0.7773129453263029,
+          "gamma_macro_f1": 0.7602350437453615,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_43\\baseline\\unaugmented\\generalization.json",
+          "parameter_count": 11181642,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_43\\baseline\\unaugmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              65,
+              165,
+              291,
+              212,
+              43,
+              197,
+              161,
+              304,
+              148,
+              188
+            ],
+            "blur_1": [
+              48,
+              174,
+              272,
+              221,
+              46,
+              193,
+              168,
+              329,
+              153,
+              170
+            ],
+            "blur_2": [
+              36,
+              184,
+              255,
+              220,
+              41,
+              187,
+              212,
+              311,
+              159,
+              169
+            ],
+            "blur_3": [
+              35,
+              193,
+              244,
+              193,
+              26,
+              184,
+              319,
+              237,
+              162,
+              181
+            ],
+            "resolution_1": [
+              32,
+              186,
+              254,
+              217,
+              42,
+              187,
+              214,
+              313,
+              161,
+              168
+            ],
+            "resolution_2": [
+              30,
+              191,
+              243,
+              189,
+              25,
+              183,
+              336,
+              228,
+              166,
+              183
+            ],
+            "resolution_3": [
+              17,
+              145,
+              146,
+              71,
+              0,
+              115,
+              797,
+              124,
+              259,
+              100
+            ],
+            "noise_1": [
+              66,
+              164,
+              291,
+              214,
+              41,
+              196,
+              163,
+              303,
+              148,
+              188
+            ],
+            "noise_2": [
+              73,
+              162,
+              296,
+              214,
+              41,
+              199,
+              161,
+              290,
+              148,
+              190
+            ],
+            "noise_3": [
+              107,
+              156,
+              300,
+              206,
+              35,
+              196,
+              156,
+              276,
+              145,
+              197
+            ],
+            "brightness_1": [
+              81,
+              122,
+              300,
+              220,
+              44,
+              198,
+              170,
+              302,
+              170,
+              167
+            ],
+            "brightness_2": [
+              96,
+              69,
+              314,
+              222,
+              34,
+              193,
+              233,
+              249,
+              223,
+              141
+            ],
+            "brightness_3": [
+              84,
+              20,
+              240,
+              143,
+              6,
+              150,
+              550,
+              120,
+              356,
+              105
+            ]
+          }
+        },
+        "on": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\baseline\\quality_augmented\\epoch_12.pt",
+          "sha256": "bb2e875c23c81489ddb2c531bb85c8494d513345177c834425204504bc33f52e",
+          "epoch": 12,
+          "clean_accuracy": 0.8275084554678692,
+          "clean_macro_f1": 0.798996446545941,
+          "clean_weighted_f1": 0.8239118076691622,
+          "mean_corrupted_macro_f1": 0.7808051365653751,
+          "jpeg_macro_f1": 0.78617164063957,
+          "gamma_macro_f1": 0.7645751719213013,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_43\\baseline\\quality_augmented\\generalization.json",
+          "parameter_count": 11181642,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_43\\baseline\\quality_augmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              76,
+              160,
+              292,
+              208,
+              42,
+              190,
+              208,
+              258,
+              142,
+              198
+            ],
+            "blur_1": [
+              73,
+              162,
+              292,
+              208,
+              43,
+              191,
+              203,
+              262,
+              143,
+              197
+            ],
+            "blur_2": [
+              75,
+              167,
+              295,
+              205,
+              44,
+              195,
+              195,
+              259,
+              143,
+              196
+            ],
+            "blur_3": [
+              101,
+              171,
+              290,
+              205,
+              47,
+              190,
+              209,
+              223,
+              143,
+              195
+            ],
+            "resolution_1": [
+              76,
+              167,
+              293,
+              204,
+              42,
+              195,
+              197,
+              260,
+              142,
+              198
+            ],
+            "resolution_2": [
+              98,
+              171,
+              292,
+              207,
+              48,
+              188,
+              209,
+              222,
+              143,
+              196
+            ],
+            "resolution_3": [
+              152,
+              191,
+              309,
+              235,
+              57,
+              121,
+              238,
+              152,
+              162,
+              157
+            ],
+            "noise_1": [
+              73,
+              163,
+              293,
+              209,
+              41,
+              189,
+              207,
+              257,
+              144,
+              198
+            ],
+            "noise_2": [
+              79,
+              162,
+              290,
+              206,
+              41,
+              189,
+              210,
+              257,
+              142,
+              198
+            ],
+            "noise_3": [
+              79,
+              158,
+              287,
+              208,
+              42,
+              177,
+              217,
+              267,
+              144,
+              195
+            ],
+            "brightness_1": [
+              95,
+              149,
+              301,
+              215,
+              45,
+              188,
+              182,
+              258,
+              149,
+              192
+            ],
+            "brightness_2": [
+              122,
+              130,
+              306,
+              222,
+              55,
+              185,
+              165,
+              248,
+              157,
+              184
+            ],
+            "brightness_3": [
+              212,
+              85,
+              309,
+              229,
+              56,
+              182,
+              134,
+              231,
+              163,
+              173
+            ]
+          }
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\spatial_region\\unaugmented\\epoch_08.pt",
+          "sha256": "284e77c1aee519122a5882fc31d91a28fccb6dbeb76d858029df5582b555302d",
+          "epoch": 8,
+          "clean_accuracy": 0.8325817361894025,
+          "clean_macro_f1": 0.8029686522055149,
+          "clean_weighted_f1": 0.8253469840416641,
+          "mean_corrupted_macro_f1": 0.7152623166174048,
+          "jpeg_macro_f1": 0.744148829452962,
+          "gamma_macro_f1": 0.7589722934630518,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_43\\spatial_region\\unaugmented\\generalization.json",
+          "parameter_count": 11573066,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_43\\spatial_region\\unaugmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              48,
+              187,
+              252,
+              214,
+              28,
+              225,
+              164,
+              306,
+              151,
+              199
+            ],
+            "blur_1": [
+              46,
+              188,
+              232,
+              210,
+              37,
+              219,
+              146,
+              358,
+              163,
+              175
+            ],
+            "blur_2": [
+              34,
+              210,
+              213,
+              202,
+              26,
+              219,
+              152,
+              376,
+              169,
+              173
+            ],
+            "blur_3": [
+              24,
+              228,
+              219,
+              186,
+              15,
+              216,
+              189,
+              352,
+              160,
+              185
+            ],
+            "resolution_1": [
+              30,
+              210,
+              212,
+              198,
+              26,
+              217,
+              154,
+              386,
+              166,
+              175
+            ],
+            "resolution_2": [
+              26,
+              226,
+              216,
+              186,
+              13,
+              216,
+              190,
+              354,
+              161,
+              186
+            ],
+            "resolution_3": [
+              38,
+              652,
+              23,
+              45,
+              0,
+              199,
+              34,
+              540,
+              171,
+              72
+            ],
+            "noise_1": [
+              49,
+              187,
+              251,
+              211,
+              31,
+              226,
+              161,
+              311,
+              150,
+              197
+            ],
+            "noise_2": [
+              52,
+              189,
+              255,
+              206,
+              30,
+              229,
+              166,
+              302,
+              147,
+              198
+            ],
+            "noise_3": [
+              53,
+              184,
+              258,
+              210,
+              24,
+              224,
+              176,
+              304,
+              141,
+              200
+            ],
+            "brightness_1": [
+              87,
+              129,
+              262,
+              219,
+              34,
+              205,
+              149,
+              343,
+              172,
+              174
+            ],
+            "brightness_2": [
+              165,
+              52,
+              261,
+              222,
+              30,
+              174,
+              116,
+              403,
+              199,
+              152
+            ],
+            "brightness_3": [
+              337,
+              18,
+              235,
+              194,
+              18,
+              142,
+              83,
+              379,
+              244,
+              124
+            ]
+          }
+        },
+        "on": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\spatial_region\\quality_augmented\\epoch_10.pt",
+          "sha256": "270335ad7033a1fcb790316b095c89d6fddc1814f58d55a3ee0f6ae45a02dc8e",
+          "epoch": 10,
+          "clean_accuracy": 0.8291995490417137,
+          "clean_macro_f1": 0.810085648006661,
+          "clean_weighted_f1": 0.8224738229937946,
+          "mean_corrupted_macro_f1": 0.7872295531317777,
+          "jpeg_macro_f1": 0.7927260589300626,
+          "gamma_macro_f1": 0.7586069654491538,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_43\\spatial_region\\quality_augmented\\generalization.json",
+          "parameter_count": 11573066,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_43\\spatial_region\\quality_augmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              52,
+              223,
+              279,
+              207,
+              31,
+              172,
+              222,
+              241,
+              141,
+              206
+            ],
+            "blur_1": [
+              54,
+              222,
+              280,
+              206,
+              32,
+              176,
+              218,
+              238,
+              142,
+              206
+            ],
+            "blur_2": [
+              55,
+              232,
+              273,
+              209,
+              32,
+              170,
+              221,
+              236,
+              139,
+              207
+            ],
+            "blur_3": [
+              51,
+              237,
+              273,
+              218,
+              33,
+              162,
+              223,
+              229,
+              142,
+              206
+            ],
+            "resolution_1": [
+              54,
+              232,
+              274,
+              209,
+              31,
+              170,
+              218,
+              239,
+              138,
+              209
+            ],
+            "resolution_2": [
+              51,
+              238,
+              269,
+              216,
+              32,
+              165,
+              223,
+              233,
+              142,
+              205
+            ],
+            "resolution_3": [
+              105,
+              365,
+              268,
+              230,
+              29,
+              92,
+              196,
+              163,
+              142,
+              184
+            ],
+            "noise_1": [
+              55,
+              220,
+              279,
+              208,
+              31,
+              171,
+              226,
+              237,
+              142,
+              205
+            ],
+            "noise_2": [
+              61,
+              210,
+              278,
+              209,
+              32,
+              172,
+              230,
+              236,
+              143,
+              203
+            ],
+            "noise_3": [
+              63,
+              207,
+              273,
+              212,
+              32,
+              166,
+              224,
+              255,
+              144,
+              198
+            ],
+            "brightness_1": [
+              72,
+              196,
+              279,
+              202,
+              34,
+              181,
+              230,
+              228,
+              144,
+              208
+            ],
+            "brightness_2": [
+              81,
+              182,
+              270,
+              197,
+              32,
+              180,
+              241,
+              228,
+              162,
+              201
+            ],
+            "brightness_3": [
+              95,
+              150,
+              272,
+              182,
+              22,
+              173,
+              271,
+              211,
+              202,
+              196
+            ]
+          }
+        }
+      }
+    },
+    "44": {
+      "baseline": {
+        "off": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\baseline\\unaugmented\\epoch_09.pt",
+          "sha256": "44af5d2747217370ed7c41598234353975db6d7e3c07239a7796b62bfc9d8acc",
+          "epoch": 9,
+          "clean_accuracy": 0.8190529875986471,
+          "clean_macro_f1": 0.798630579352689,
+          "clean_weighted_f1": 0.813898262174714,
+          "mean_corrupted_macro_f1": 0.7584507265494913,
+          "jpeg_macro_f1": 0.7782302289043127,
+          "gamma_macro_f1": 0.752268996321687,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_44\\baseline\\unaugmented\\generalization.json",
+          "parameter_count": 11181642,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_44\\baseline\\unaugmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              77,
+              195,
+              292,
+              200,
+              38,
+              210,
+              143,
+              274,
+              133,
+              212
+            ],
+            "blur_1": [
+              56,
+              195,
+              286,
+              202,
+              40,
+              219,
+              141,
+              299,
+              138,
+              198
+            ],
+            "blur_2": [
+              50,
+              192,
+              273,
+              196,
+              36,
+              214,
+              173,
+              303,
+              142,
+              195
+            ],
+            "blur_3": [
+              39,
+              208,
+              260,
+              185,
+              31,
+              204,
+              199,
+              305,
+              145,
+              198
+            ],
+            "resolution_1": [
+              53,
+              191,
+              272,
+              194,
+              36,
+              213,
+              173,
+              306,
+              141,
+              195
+            ],
+            "resolution_2": [
+              39,
+              209,
+              262,
+              184,
+              30,
+              205,
+              197,
+              303,
+              145,
+              200
+            ],
+            "resolution_3": [
+              37,
+              345,
+              303,
+              198,
+              21,
+              141,
+              166,
+              212,
+              188,
+              163
+            ],
+            "noise_1": [
+              75,
+              193,
+              293,
+              200,
+              39,
+              209,
+              142,
+              277,
+              134,
+              212
+            ],
+            "noise_2": [
+              78,
+              192,
+              302,
+              197,
+              36,
+              211,
+              141,
+              273,
+              131,
+              213
+            ],
+            "noise_3": [
+              85,
+              196,
+              311,
+              199,
+              35,
+              202,
+              138,
+              259,
+              129,
+              220
+            ],
+            "brightness_1": [
+              83,
+              145,
+              303,
+              201,
+              37,
+              208,
+              168,
+              281,
+              155,
+              193
+            ],
+            "brightness_2": [
+              114,
+              58,
+              317,
+              196,
+              33,
+              209,
+              199,
+              299,
+              173,
+              176
+            ],
+            "brightness_3": [
+              109,
+              9,
+              356,
+              177,
+              20,
+              176,
+              261,
+              302,
+              195,
+              169
+            ]
+          }
+        },
+        "on": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\baseline\\quality_augmented\\epoch_08.pt",
+          "sha256": "1c547590e82d96b2bcd92fbe359cbe818696c50a899706fd214df7eaed3db795",
+          "epoch": 8,
+          "clean_accuracy": 0.8286358511837655,
+          "clean_macro_f1": 0.8005054717606331,
+          "clean_weighted_f1": 0.8226623636742797,
+          "mean_corrupted_macro_f1": 0.7726118621528147,
+          "jpeg_macro_f1": 0.7922226738175008,
+          "gamma_macro_f1": 0.7850558021341767,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_44\\baseline\\quality_augmented\\generalization.json",
+          "parameter_count": 11181642,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_44\\baseline\\quality_augmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              70,
+              184,
+              265,
+              222,
+              35,
+              234,
+              186,
+              226,
+              133,
+              219
+            ],
+            "blur_1": [
+              75,
+              184,
+              264,
+              218,
+              33,
+              237,
+              180,
+              230,
+              134,
+              219
+            ],
+            "blur_2": [
+              76,
+              189,
+              265,
+              218,
+              32,
+              237,
+              173,
+              226,
+              134,
+              224
+            ],
+            "blur_3": [
+              87,
+              199,
+              269,
+              214,
+              31,
+              228,
+              180,
+              197,
+              135,
+              234
+            ],
+            "resolution_1": [
+              72,
+              189,
+              268,
+              219,
+              30,
+              234,
+              174,
+              227,
+              135,
+              226
+            ],
+            "resolution_2": [
+              91,
+              200,
+              267,
+              215,
+              31,
+              229,
+              176,
+              194,
+              135,
+              236
+            ],
+            "resolution_3": [
+              178,
+              307,
+              248,
+              206,
+              28,
+              153,
+              175,
+              117,
+              157,
+              205
+            ],
+            "noise_1": [
+              72,
+              182,
+              266,
+              222,
+              34,
+              234,
+              185,
+              224,
+              135,
+              220
+            ],
+            "noise_2": [
+              84,
+              176,
+              264,
+              223,
+              31,
+              233,
+              184,
+              227,
+              132,
+              220
+            ],
+            "noise_3": [
+              88,
+              169,
+              266,
+              228,
+              30,
+              222,
+              182,
+              242,
+              135,
+              212
+            ],
+            "brightness_1": [
+              102,
+              175,
+              269,
+              216,
+              34,
+              232,
+              185,
+              212,
+              137,
+              212
+            ],
+            "brightness_2": [
+              129,
+              159,
+              268,
+              207,
+              30,
+              232,
+              201,
+              193,
+              153,
+              202
+            ],
+            "brightness_3": [
+              137,
+              107,
+              249,
+              158,
+              18,
+              210,
+              289,
+              157,
+              260,
+              189
+            ]
+          }
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\spatial_region\\unaugmented\\epoch_08.pt",
+          "sha256": "d311bfe1a1cd19f732161381e526a35e5a7f74ee7e2ec627000da684369bd02f",
+          "epoch": 8,
+          "clean_accuracy": 0.8207440811724915,
+          "clean_macro_f1": 0.7973454057165403,
+          "clean_weighted_f1": 0.8146313442588797,
+          "mean_corrupted_macro_f1": 0.731316559274973,
+          "jpeg_macro_f1": 0.7641422340114645,
+          "gamma_macro_f1": 0.7643114302390569,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_44\\spatial_region\\unaugmented\\generalization.json",
+          "parameter_count": 11573066,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_44\\spatial_region\\unaugmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              75,
+              205,
+              254,
+              240,
+              35,
+              210,
+              194,
+              213,
+              155,
+              193
+            ],
+            "blur_1": [
+              71,
+              203,
+              230,
+              236,
+              34,
+              213,
+              197,
+              249,
+              160,
+              181
+            ],
+            "blur_2": [
+              53,
+              235,
+              204,
+              208,
+              28,
+              204,
+              225,
+              279,
+              164,
+              174
+            ],
+            "blur_3": [
+              19,
+              336,
+              178,
+              164,
+              9,
+              208,
+              332,
+              182,
+              157,
+              189
+            ],
+            "resolution_1": [
+              55,
+              241,
+              197,
+              202,
+              28,
+              204,
+              233,
+              276,
+              164,
+              174
+            ],
+            "resolution_2": [
+              15,
+              355,
+              178,
+              156,
+              9,
+              209,
+              327,
+              179,
+              156,
+              190
+            ],
+            "resolution_3": [
+              38,
+              702,
+              187,
+              191,
+              16,
+              130,
+              116,
+              94,
+              178,
+              122
+            ],
+            "noise_1": [
+              74,
+              201,
+              257,
+              242,
+              35,
+              209,
+              197,
+              214,
+              154,
+              191
+            ],
+            "noise_2": [
+              80,
+              193,
+              261,
+              246,
+              33,
+              206,
+              193,
+              216,
+              151,
+              195
+            ],
+            "noise_3": [
+              93,
+              188,
+              262,
+              246,
+              28,
+              198,
+              203,
+              207,
+              155,
+              194
+            ],
+            "brightness_1": [
+              106,
+              158,
+              262,
+              248,
+              36,
+              205,
+              209,
+              202,
+              166,
+              182
+            ],
+            "brightness_2": [
+              155,
+              98,
+              271,
+              257,
+              38,
+              190,
+              229,
+              187,
+              181,
+              168
+            ],
+            "brightness_3": [
+              212,
+              52,
+              274,
+              277,
+              36,
+              157,
+              234,
+              171,
+              206,
+              155
+            ]
+          }
+        },
+        "on": {
+          "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\spatial_region\\quality_augmented\\epoch_11.pt",
+          "sha256": "5af8c0710e7380ff76f3b22a5278bafd75df0c94bfedcbea75e98decf24c9a54",
+          "epoch": 11,
+          "clean_accuracy": 0.8173618940248027,
+          "clean_macro_f1": 0.8027653540302303,
+          "clean_weighted_f1": 0.8169779689626966,
+          "mean_corrupted_macro_f1": 0.780967890914448,
+          "jpeg_macro_f1": 0.791565729835599,
+          "gamma_macro_f1": 0.7569937270252396,
+          "generalization_source": "reports\\experiments\\experiment9b\\seed_44\\spatial_region\\quality_augmented\\generalization.json",
+          "parameter_count": 11573066,
+          "robustness_source": "reports\\experiments\\experiment9b\\seed_44\\spatial_region\\quality_augmented\\validation_robustness.json",
+          "prediction_distributions": {
+            "clean_0": [
+              149,
+              169,
+              283,
+              207,
+              37,
+              221,
+              149,
+              211,
+              142,
+              206
+            ],
+            "blur_1": [
+              145,
+              170,
+              283,
+              206,
+              37,
+              223,
+              142,
+              217,
+              143,
+              208
+            ],
+            "blur_2": [
+              130,
+              179,
+              288,
+              205,
+              34,
+              226,
+              138,
+              221,
+              145,
+              208
+            ],
+            "blur_3": [
+              117,
+              180,
+              296,
+              208,
+              34,
+              223,
+              142,
+              214,
+              150,
+              210
+            ],
+            "resolution_1": [
+              128,
+              174,
+              291,
+              207,
+              34,
+              227,
+              137,
+              221,
+              145,
+              210
+            ],
+            "resolution_2": [
+              120,
+              179,
+              295,
+              208,
+              34,
+              226,
+              143,
+              208,
+              153,
+              208
+            ],
+            "resolution_3": [
+              139,
+              241,
+              328,
+              235,
+              36,
+              158,
+              120,
+              176,
+              165,
+              176
+            ],
+            "noise_1": [
+              146,
+              169,
+              284,
+              209,
+              34,
+              223,
+              148,
+              209,
+              145,
+              207
+            ],
+            "noise_2": [
+              152,
+              165,
+              284,
+              212,
+              34,
+              219,
+              152,
+              207,
+              144,
+              205
+            ],
+            "noise_3": [
+              177,
+              159,
+              285,
+              216,
+              36,
+              215,
+              140,
+              203,
+              142,
+              201
+            ],
+            "brightness_1": [
+              153,
+              160,
+              284,
+              208,
+              36,
+              220,
+              144,
+              219,
+              142,
+              208
+            ],
+            "brightness_2": [
+              146,
+              155,
+              288,
+              203,
+              33,
+              219,
+              140,
+              230,
+              163,
+              197
+            ],
+            "brightness_3": [
+              157,
+              142,
+              288,
+              197,
+              26,
+              207,
+              163,
+              209,
+              180,
+              205
+            ]
+          }
+        }
+      }
+    }
+  },
+  "factorial_effects": {
+    "clean_accuracy": {
+      "augmentation": {
+        "per_seed": {
+          "42": 0.00225479143179258,
+          "43": 0.0014092446448703555,
+          "44": 0.0031003382187148043
+        },
+        "mean": 0.00225479143179258,
+        "sample_stddev": 0.0008455467869222244
+      },
+      "architecture": {
+        "per_seed": {
+          "42": 0.0016910935738443933,
+          "43": 0.006482525366403591,
+          "44": -0.004791431792559142
+        },
+        "mean": 0.0011273957158962806,
+        "sample_stddev": 0.005658077762086982
+      },
+      "interaction": {
+        "per_seed": {
+          "42": 0.016910935738444155,
+          "43": -0.009582863585118284,
+          "44": -0.012965050732807182
+        },
+        "mean": -0.0018789928598271037,
+        "sample_stddev": 0.016360191319834773
+      },
+      "baseline_augmentation": {
+        "per_seed": {
+          "42": -0.006200676437429498,
+          "43": 0.006200676437429498,
+          "44": 0.009582863585118395
+        },
+        "mean": 0.003194287861706132,
+        "sample_stddev": 0.008310163242200647
+      },
+      "srf_augmentation": {
+        "per_seed": {
+          "42": 0.010710259301014657,
+          "43": -0.0033821871476887866,
+          "44": -0.0033821871476887866
+        },
+        "mean": 0.0013152950018790281,
+        "sample_stddev": 0.00813627775069932
+      },
+      "unaugmented_architecture": {
+        "per_seed": {
+          "42": -0.006764374295377684,
+          "43": 0.011273957158962733,
+          "44": 0.0016910935738444488
+        },
+        "mean": 0.0020668921458098324,
+        "sample_stddev": 0.009025035669690182
+      },
+      "augmented_architecture": {
+        "per_seed": {
+          "42": 0.01014656144306647,
+          "43": 0.0016910935738444488,
+          "44": -0.011273957158962733
+        },
+        "mean": 0.00018789928598272887,
+        "sample_stddev": 0.010789084719996634
+      }
+    },
+    "clean_macro_f1": {
+      "augmentation": {
+        "per_seed": {
+          "42": 0.005647747033984685,
+          "43": 0.006924075950130948,
+          "44": 0.0036474203608170552
+        },
+        "mean": 0.005406414448310896,
+        "sample_stddev": 0.0016516049846820185
+      },
+      "architecture": {
+        "per_seed": {
+          "42": -0.006739957170425692,
+          "43": 0.01089628160970485,
+          "44": 0.00048735431672425333
+        },
+        "mean": 0.0015478929186678037,
+        "sample_stddev": 0.008865821235063584
+      },
+      "interaction": {
+        "per_seed": {
+          "42": 0.013249454263515426,
+          "43": 0.0003858397020303217,
+          "44": 0.003545055905745831
+        },
+        "mean": 0.005726783290430526,
+        "sample_stddev": 0.006703588269160423
+      },
+      "baseline_augmentation": {
+        "per_seed": {
+          "42": -0.000976980097773028,
+          "43": 0.006731156099115787,
+          "44": 0.0018748924079441398
+        },
+        "mean": 0.0025430228030956328,
+        "sample_stddev": 0.003897260521974488
+      },
+      "srf_augmentation": {
+        "per_seed": {
+          "42": 0.012272474165742397,
+          "43": 0.007116995801146109,
+          "44": 0.005419948313689971
+        },
+        "mean": 0.008269806093526158,
+        "sample_stddev": 0.0035687541686034835
+      },
+      "unaugmented_architecture": {
+        "per_seed": {
+          "42": -0.013364684302183405,
+          "43": 0.010703361758689689,
+          "44": -0.001285173636148662
+        },
+        "mean": -0.0013154987265474594,
+        "sample_stddev": 0.012034051687000849
+      },
+      "augmented_architecture": {
+        "per_seed": {
+          "42": -0.00011523003866797943,
+          "43": 0.01108920146072001,
+          "44": 0.0022598822695971688
+        },
+        "mean": 0.004411284563883067,
+        "sample_stddev": 0.005903915665049207
+      }
+    },
+    "clean_weighted_f1": {
+      "augmentation": {
+        "per_seed": {
+          "42": 0.003231141579774277,
+          "43": 0.0025213312278980493,
+          "44": 0.005555363101691302
+        },
+        "mean": 0.0037692786364545428,
+        "sample_stddev": 0.0015869880187410752
+      },
+      "architecture": {
+        "per_seed": {
+          "42": -0.0038758579964768836,
+          "43": 0.00395650760039995,
+          "44": -0.002475656313708663
+        },
+        "mean": -0.0007983355699285322,
+        "sample_stddev": 0.004176905717025618
+      },
+      "interaction": {
+        "per_seed": {
+          "42": 0.021633150966205217,
+          "43": -0.010788984551535097,
+          "44": -0.006417476795748889
+        },
+        "mean": 0.0014755632063070772,
+        "sample_stddev": 0.01759328787459073
+      },
+      "baseline_augmentation": {
+        "per_seed": {
+          "42": -0.007585433903328331,
+          "43": 0.007915823503665598,
+          "44": 0.008764101499565746
+        },
+        "mean": 0.003031497033301004,
+        "sample_stddev": 0.00920430935890629
+      },
+      "srf_augmentation": {
+        "per_seed": {
+          "42": 0.014047717062876885,
+          "43": -0.002873161047869499,
+          "44": 0.0023466247038168575
+        },
+        "mean": 0.004507060239608081,
+        "sample_stddev": 0.008664850852029489
+      },
+      "unaugmented_architecture": {
+        "per_seed": {
+          "42": -0.014692433479579492,
+          "43": 0.009350999876167498,
+          "44": 0.0007330820841657815
+        },
+        "mean": -0.0015361171730820706,
+        "sample_stddev": 0.01218128157604455
+      },
+      "augmented_architecture": {
+        "per_seed": {
+          "42": 0.006940717486625725,
+          "43": -0.0014379846753675984,
+          "44": -0.005684394711583107
+        },
+        "mean": -6.055396677499362e-05,
+        "sample_stddev": 0.006424278249116457
+      }
+    },
+    "mean_corrupted_macro_f1": {
+      "augmentation": {
+        "per_seed": {
+          "42": 0.04044012367558536,
+          "43": 0.0631181236318013,
+          "44": 0.031906233621399216
+        },
+        "mean": 0.04515482697626196,
+        "sample_stddev": 0.01613123801558385
+      },
+      "architecture": {
+        "per_seed": {
+          "42": 0.013606866758939518,
+          "43": -0.002424696316168984,
+          "44": -0.009389069256442562
+        },
+        "mean": 0.0005977003954426574,
+        "sample_stddev": 0.011792134230819174
+      },
+      "interaction": {
+        "per_seed": {
+          "42": -0.030487422930444374,
+          "43": 0.017698225765143127,
+          "44": 0.035490196036151556
+        },
+        "mean": 0.00756699962361677,
+        "sample_stddev": 0.03413565377246187
+      },
+      "baseline_augmentation": {
+        "per_seed": {
+          "42": 0.05568383514080755,
+          "43": 0.05426901074922974,
+          "44": 0.014161135603323438
+        },
+        "mean": 0.041371327164453575,
+        "sample_stddev": 0.02357533299043301
+      },
+      "srf_augmentation": {
+        "per_seed": {
+          "42": 0.025196412210363173,
+          "43": 0.07196723651437287,
+          "44": 0.049651331639474994
+        },
+        "mean": 0.04893832678807034,
+        "sample_stddev": 0.023393562863696732
+      },
+      "unaugmented_architecture": {
+        "per_seed": {
+          "42": 0.028850578224161705,
+          "43": -0.011273809198740548,
+          "44": -0.02713416727451834
+        },
+        "mean": -0.0031857994163657275,
+        "sample_stddev": 0.028855412989902553
+      },
+      "augmented_architecture": {
+        "per_seed": {
+          "42": -0.0016368447062826696,
+          "43": 0.00642441656640258,
+          "44": 0.008356028761633216
+        },
+        "mean": 0.004381200207251042,
+        "sample_stddev": 0.005300512225641279
+      }
+    },
+    "jpeg_macro_f1": {
+      "augmentation": {
+        "per_seed": {
+          "42": 0.024896428562442785,
+          "43": 0.02871796239518387,
+          "44": 0.020707970368661288
+        },
+        "mean": 0.02477412044209598,
+        "sample_stddev": 0.00400639645110989
+      },
+      "architecture": {
+        "per_seed": {
+          "42": 0.0032006751182135362,
+          "43": -0.013304848791424129,
+          "44": -0.007372469437374962
+        },
+        "mean": -0.005825547703528518,
+        "sample_stddev": 0.008360789736675001
+      },
+      "interaction": {
+        "per_seed": {
+          "42": -0.02042318252862363,
+          "43": 0.03971853416383353,
+          "44": 0.01343105091094643
+        },
+        "mean": 0.010908800848718777,
+        "sample_stddev": 0.030150088403042046
+      },
+      "baseline_augmentation": {
+        "per_seed": {
+          "42": 0.0351080198267546,
+          "43": 0.008858695313267106,
+          "44": 0.013992444913188073
+        },
+        "mean": 0.019319720017736592,
+        "sample_stddev": 0.013911924898562768
+      },
+      "srf_augmentation": {
+        "per_seed": {
+          "42": 0.01468483729813097,
+          "43": 0.048577229477100636,
+          "44": 0.027423495824134503
+        },
+        "mean": 0.03022852086645537,
+        "sample_stddev": 0.01711942423153613
+      },
+      "unaugmented_architecture": {
+        "per_seed": {
+          "42": 0.01341226638252535,
+          "43": -0.033164115873340894,
+          "44": -0.014087994892848177
+        },
+        "mean": -0.011279948127887907,
+        "sample_stddev": 0.023414817765397958
+      },
+      "augmented_architecture": {
+        "per_seed": {
+          "42": -0.007010916146098278,
+          "43": 0.006554418290492636,
+          "44": -0.0006569439819017475
+        },
+        "mean": -0.0003711472791691299,
+        "sample_stddev": 0.006787181624990557
+      }
+    },
+    "gamma_macro_f1": {
+      "augmentation": {
+        "per_seed": {
+          "42": 0.032728120558421836,
+          "43": 0.0019874000810208847,
+          "44": 0.012734551299336205
+        },
+        "mean": 0.01581669064625964,
+        "sample_stddev": 0.015600405798658405
+      },
+      "architecture": {
+        "per_seed": {
+          "42": -0.013242432748016009,
+          "43": -0.003615478377228587,
+          "44": -0.00800982059578359
+        },
+        "mean": -0.008289243907009395,
+        "sample_stddev": 0.004819556064042419
+      },
+      "interaction": {
+        "per_seed": {
+          "42": 0.037451884783486045,
+          "43": -0.004705456189837753,
+          "44": -0.04010450902630702
+        },
+        "mean": -0.0024526934775529106,
+        "sample_stddev": 0.03882724249896357
+      },
+      "baseline_augmentation": {
+        "per_seed": {
+          "42": 0.014002178166678814,
+          "43": 0.004340128175939761,
+          "44": 0.03278680581248972
+        },
+        "mean": 0.017043037385036097,
+        "sample_stddev": 0.014465078144581494
+      },
+      "srf_augmentation": {
+        "per_seed": {
+          "42": 0.05145406295016486,
+          "43": -0.00036532801389799197,
+          "44": -0.007317703213817306
+        },
+        "mean": 0.014590343907483186,
+        "sample_stddev": 0.03211361419201274
+      },
+      "unaugmented_architecture": {
+        "per_seed": {
+          "42": -0.03196837513975903,
+          "43": -0.0012627502823097103,
+          "44": 0.012042433917369921
+        },
+        "mean": -0.00706289716823294,
+        "sample_stddev": 0.022571422338644936
+      },
+      "augmented_architecture": {
+        "per_seed": {
+          "42": 0.005483509643727014,
+          "43": -0.005968206472147464,
+          "44": -0.0280620751089371
+        },
+        "mean": -0.009515590645785851,
+        "sample_stddev": 0.01705181852343256
+      }
+    }
+  },
+  "cell_statistics": {
+    "clean_accuracy": {
+      "baseline": {
+        "off": {
+          "per_seed": {
+            "42": 0.8297632468996617,
+            "43": 0.8213077790304397,
+            "44": 0.8190529875986471
+          },
+          "mean": 0.8233746711762495,
+          "sample_stddev": 0.005646365727665045
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.8235625704622322,
+            "43": 0.8275084554678692,
+            "44": 0.8286358511837655
+          },
+          "mean": 0.8265689590379557,
+          "sample_stddev": 0.0026639321455764324
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "per_seed": {
+            "42": 0.8229988726042841,
+            "43": 0.8325817361894025,
+            "44": 0.8207440811724915
+          },
+          "mean": 0.8254415633220593,
+          "sample_stddev": 0.006285504954407262
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.8337091319052987,
+            "43": 0.8291995490417137,
+            "44": 0.8173618940248027
+          },
+          "mean": 0.8267568583239384,
+          "sample_stddev": 0.008442931957407317
+        }
+      }
+    },
+    "clean_macro_f1": {
+      "baseline": {
+        "off": {
+          "per_seed": {
+            "42": 0.8044173064913085,
+            "43": 0.7922652904468253,
+            "44": 0.798630579352689
+          },
+          "mean": 0.7984377254302742,
+          "sample_stddev": 0.006078303049609124
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.8034403263935355,
+            "43": 0.798996446545941,
+            "44": 0.8005054717606331
+          },
+          "mean": 0.8009807482333698,
+          "sample_stddev": 0.0022597417593868485
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "per_seed": {
+            "42": 0.7910526221891251,
+            "43": 0.8029686522055149,
+            "44": 0.7973454057165403
+          },
+          "mean": 0.7971222267037268,
+          "sample_stddev": 0.005961149175427195
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.8033250963548675,
+            "43": 0.810085648006661,
+            "44": 0.8027653540302303
+          },
+          "mean": 0.8053920327972529,
+          "sample_stddev": 0.004074413536693087
+        }
+      }
+    },
+    "clean_weighted_f1": {
+      "baseline": {
+        "off": {
+          "per_seed": {
+            "42": 0.8253170288438362,
+            "43": 0.8159959841654966,
+            "44": 0.813898262174714
+          },
+          "mean": 0.8184037583946823,
+          "sample_stddev": 0.00607824733085222
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.8177315949405078,
+            "43": 0.8239118076691622,
+            "44": 0.8226623636742797
+          },
+          "mean": 0.8214352554279832,
+          "sample_stddev": 0.0032677367288311042
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "per_seed": {
+            "42": 0.8106245953642567,
+            "43": 0.8253469840416641,
+            "44": 0.8146313442588797
+          },
+          "mean": 0.8168676412216002,
+          "sample_stddev": 0.00761169824489041
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.8246723124271336,
+            "43": 0.8224738229937946,
+            "44": 0.8169779689626966
+          },
+          "mean": 0.8213747014612083,
+          "sample_stddev": 0.003963178199971231
+        }
+      }
+    },
+    "mean_corrupted_macro_f1": {
+      "baseline": {
+        "off": {
+          "per_seed": {
+            "42": 0.7204360144897493,
+            "43": 0.7265361258161454,
+            "44": 0.7584507265494913
+          },
+          "mean": 0.7351409556184619,
+          "sample_stddev": 0.02041597181599254
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.7761198496305568,
+            "43": 0.7808051365653751,
+            "44": 0.7726118621528147
+          },
+          "mean": 0.7765122827829155,
+          "sample_stddev": 0.004110710307742653
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "per_seed": {
+            "42": 0.749286592713911,
+            "43": 0.7152623166174048,
+            "44": 0.731316559274973
+          },
+          "mean": 0.7319551562020963,
+          "sample_stddev": 0.017021124977489546
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.7744830049242741,
+            "43": 0.7872295531317777,
+            "44": 0.780967890914448
+          },
+          "mean": 0.7808934829901666,
+          "sample_stddev": 0.006373599862397216
+        }
+      }
+    },
+    "jpeg_macro_f1": {
+      "baseline": {
+        "off": {
+          "per_seed": {
+            "42": 0.7607868792942571,
+            "43": 0.7773129453263029,
+            "44": 0.7782302289043127
+          },
+          "mean": 0.7721100178416243,
+          "sample_stddev": 0.009816845328962598
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.7958948991210117,
+            "43": 0.78617164063957,
+            "44": 0.7922226738175008
+          },
+          "mean": 0.7914297378593609,
+          "sample_stddev": 0.004909887926370175
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "per_seed": {
+            "42": 0.7741991456767825,
+            "43": 0.744148829452962,
+            "44": 0.7641422340114645
+          },
+          "mean": 0.7608300697137363,
+          "sample_stddev": 0.015296509423370453
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.7888839829749135,
+            "43": 0.7927260589300626,
+            "44": 0.791565729835599
+          },
+          "mean": 0.7910585905801917,
+          "sample_stddev": 0.0019706038616538815
+        }
+      }
+    },
+    "gamma_macro_f1": {
+      "baseline": {
+        "off": {
+          "per_seed": {
+            "42": 0.7560484119763847,
+            "43": 0.7602350437453615,
+            "44": 0.752268996321687
+          },
+          "mean": 0.7561841506811444,
+          "sample_stddev": 0.003984758039835725
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.7700505901430635,
+            "43": 0.7645751719213013,
+            "44": 0.7850558021341767
+          },
+          "mean": 0.7732271880661805,
+          "sample_stddev": 0.010603402013174796
+        }
+      },
+      "spatial_region": {
+        "off": {
+          "per_seed": {
+            "42": 0.7240800368366257,
+            "43": 0.7589722934630518,
+            "44": 0.7643114302390569
+          },
+          "mean": 0.7491212535129115,
+          "sample_stddev": 0.021850022765428467
+        },
+        "on": {
+          "per_seed": {
+            "42": 0.7755340997867906,
+            "43": 0.7586069654491538,
+            "44": 0.7569937270252396
+          },
+          "mean": 0.7637115974203946,
+          "sample_stddev": 0.010270311884537666
+        }
+      }
+    }
+  },
+  "clean_preservation_rule": "mean paired clean macro F1 change >= -0.01 for each architecture",
+  "criteria": {
+    "baseline": {
+      "clean_preserved": true,
+      "robustness_improved": true
+    },
+    "spatial_region": {
+      "clean_preserved": true,
+      "robustness_improved": true
+    }
+  },
+  "note": "Three seeds are descriptive; no statistical significance or external validity is established."
+}

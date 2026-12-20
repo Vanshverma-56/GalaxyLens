@@ -1,0 +1,2491 @@
+{
+  "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\baseline\\quality_augmented\\epoch_08.pt",
+  "split": "validation",
+  "seed": 2026,
+  "conditions": [
+    {
+      "condition": "clean",
+      "severity": 0,
+      "n_samples": 1774,
+      "accuracy": 0.8286358511837655,
+      "macro_f1": 0.8005054717606331,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.5857142857142857,
+          "recall": 0.37962962962962965,
+          "f1-score": 0.4606741573033708,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8586956521739131,
+          "recall": 0.8494623655913979,
+          "f1-score": 0.8540540540540541,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9283018867924528,
+          "recall": 0.9283018867924528,
+          "f1-score": 0.9283018867924528,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8738738738738738,
+          "recall": 0.9603960396039604,
+          "f1-score": 0.9150943396226415,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7142857142857143,
+          "recall": 0.7575757575757576,
+          "f1-score": 0.7352941176470589,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.782051282051282,
+          "recall": 0.8970588235294118,
+          "f1-score": 0.8356164383561644,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7634408602150538,
+          "recall": 0.7759562841530054,
+          "f1-score": 0.7696476964769647,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7787610619469026,
+          "recall": 0.6692015209125475,
+          "f1-score": 0.7198364008179959,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9172932330827067,
+          "recall": 0.8591549295774648,
+          "f1-score": 0.8872727272727273,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8356164383561644,
+          "recall": 0.973404255319149,
+          "f1-score": 0.8992628992628993,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          41,
+          9,
+          9,
+          7,
+          3,
+          14,
+          3,
+          15,
+          2,
+          5
+        ],
+        [
+          3,
+          158,
+          4,
+          5,
+          0,
+          1,
+          2,
+          7,
+          0,
+          6
+        ],
+        [
+          2,
+          3,
+          246,
+          1,
+          0,
+          2,
+          8,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          194,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          25,
+          0,
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          2,
+          183,
+          3,
+          6,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          5,
+          4,
+          0,
+          10,
+          142,
+          17,
+          1,
+          0
+        ],
+        [
+          14,
+          8,
+          0,
+          7,
+          4,
+          24,
+          24,
+          176,
+          4,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          122,
+          16
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          183
+        ]
+      ]
+    },
+    {
+      "condition": "blur",
+      "severity": 1,
+      "n_samples": 1774,
+      "accuracy": 0.8241262683201804,
+      "macro_f1": 0.7965796762235786,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.56,
+          "recall": 0.3888888888888889,
+          "f1-score": 0.45901639344262296,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8532608695652174,
+          "recall": 0.8440860215053764,
+          "f1-score": 0.8486486486486486,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9242424242424242,
+          "recall": 0.9207547169811321,
+          "f1-score": 0.9224952741020794,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8853211009174312,
+          "recall": 0.9554455445544554,
+          "f1-score": 0.919047619047619,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7272727272727273,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.7272727272727273,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.7721518987341772,
+          "recall": 0.8970588235294118,
+          "f1-score": 0.8299319727891157,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7611111111111111,
+          "recall": 0.7486338797814208,
+          "f1-score": 0.7548209366391184,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7652173913043478,
+          "recall": 0.6692015209125475,
+          "f1-score": 0.7139959432048681,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.917910447761194,
+          "recall": 0.8661971830985915,
+          "f1-score": 0.8913043478260869,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8356164383561644,
+          "recall": 0.973404255319149,
+          "f1-score": 0.8992628992628993,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          42,
+          9,
+          9,
+          6,
+          3,
+          14,
+          3,
+          15,
+          2,
+          5
+        ],
+        [
+          4,
+          157,
+          5,
+          4,
+          0,
+          1,
+          2,
+          7,
+          0,
+          6
+        ],
+        [
+          2,
+          3,
+          244,
+          1,
+          0,
+          2,
+          9,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          193,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          24,
+          0,
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          2,
+          183,
+          3,
+          6,
+          1,
+          4
+        ],
+        [
+          3,
+          2,
+          5,
+          4,
+          0,
+          11,
+          137,
+          20,
+          1,
+          0
+        ],
+        [
+          16,
+          8,
+          0,
+          6,
+          3,
+          26,
+          22,
+          176,
+          4,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          123,
+          15
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          183
+        ]
+      ]
+    },
+    {
+      "condition": "blur",
+      "severity": 2,
+      "n_samples": 1774,
+      "accuracy": 0.8229988726042841,
+      "macro_f1": 0.7912064853233767,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.5526315789473685,
+          "recall": 0.3888888888888889,
+          "f1-score": 0.45652173913043476,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8571428571428571,
+          "recall": 0.8709677419354839,
+          "f1-score": 0.864,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9245283018867925,
+          "recall": 0.9245283018867925,
+          "f1-score": 0.9245283018867925,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8853211009174312,
+          "recall": 0.9554455445544554,
+          "f1-score": 0.919047619047619,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.6875,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.676923076923077,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.7679324894514767,
+          "recall": 0.8921568627450981,
+          "f1-score": 0.8253968253968254,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7803468208092486,
+          "recall": 0.7377049180327869,
+          "f1-score": 0.7584269662921348,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7654867256637168,
+          "recall": 0.6577946768060836,
+          "f1-score": 0.7075664621676891,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.917910447761194,
+          "recall": 0.8661971830985915,
+          "f1-score": 0.8913043478260869,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8169642857142857,
+          "recall": 0.973404255319149,
+          "f1-score": 0.8883495145631068,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          42,
+          8,
+          10,
+          6,
+          3,
+          14,
+          3,
+          15,
+          2,
+          5
+        ],
+        [
+          2,
+          162,
+          4,
+          4,
+          0,
+          0,
+          1,
+          6,
+          0,
+          7
+        ],
+        [
+          3,
+          4,
+          245,
+          1,
+          0,
+          2,
+          7,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          193,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          4,
+          22,
+          0,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          2,
+          182,
+          3,
+          7,
+          1,
+          5
+        ],
+        [
+          3,
+          2,
+          6,
+          4,
+          1,
+          11,
+          135,
+          20,
+          1,
+          0
+        ],
+        [
+          19,
+          8,
+          0,
+          5,
+          3,
+          28,
+          21,
+          173,
+          4,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          123,
+          16
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          183
+        ]
+      ]
+    },
+    {
+      "condition": "blur",
+      "severity": 3,
+      "n_samples": 1774,
+      "accuracy": 0.8100338218714769,
+      "macro_f1": 0.7837926266176389,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.5057471264367817,
+          "recall": 0.4074074074074074,
+          "f1-score": 0.4512820512820513,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8241206030150754,
+          "recall": 0.8817204301075269,
+          "f1-score": 0.8519480519480519,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9033457249070632,
+          "recall": 0.9169811320754717,
+          "f1-score": 0.9101123595505618,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8878504672897196,
+          "recall": 0.9405940594059405,
+          "f1-score": 0.9134615384615384,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7419354838709677,
+          "recall": 0.696969696969697,
+          "f1-score": 0.71875,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.7675438596491229,
+          "recall": 0.8578431372549019,
+          "f1-score": 0.8101851851851852,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.75,
+          "recall": 0.7377049180327869,
+          "f1-score": 0.743801652892562,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7918781725888325,
+          "recall": 0.5931558935361216,
+          "f1-score": 0.6782608695652174,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9111111111111111,
+          "recall": 0.8661971830985915,
+          "f1-score": 0.8880866425992779,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.7863247863247863,
+          "recall": 0.9787234042553191,
+          "f1-score": 0.8720379146919431,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          8,
+          10,
+          5,
+          3,
+          12,
+          5,
+          10,
+          4,
+          7
+        ],
+        [
+          2,
+          164,
+          4,
+          3,
+          0,
+          0,
+          1,
+          5,
+          0,
+          7
+        ],
+        [
+          5,
+          7,
+          243,
+          1,
+          0,
+          2,
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          4,
+          1,
+          190,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          23,
+          0,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          4,
+          1,
+          2,
+          1,
+          2,
+          175,
+          3,
+          8,
+          1,
+          7
+        ],
+        [
+          2,
+          3,
+          8,
+          4,
+          1,
+          11,
+          135,
+          16,
+          1,
+          2
+        ],
+        [
+          25,
+          10,
+          1,
+          7,
+          2,
+          27,
+          26,
+          156,
+          4,
+          5
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          123,
+          15
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          184
+        ]
+      ]
+    },
+    {
+      "condition": "resolution",
+      "severity": 1,
+      "n_samples": 1774,
+      "accuracy": 0.8258173618940248,
+      "macro_f1": 0.793716540084423,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.5416666666666666,
+          "recall": 0.3611111111111111,
+          "f1-score": 0.43333333333333335,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8624338624338624,
+          "recall": 0.8763440860215054,
+          "f1-score": 0.8693333333333333,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9216417910447762,
+          "recall": 0.9320754716981132,
+          "f1-score": 0.926829268292683,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8858447488584474,
+          "recall": 0.9603960396039604,
+          "f1-score": 0.9216152019002375,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7333333333333333,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6984126984126984,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.7735042735042735,
+          "recall": 0.8872549019607843,
+          "f1-score": 0.8264840182648402,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7873563218390804,
+          "recall": 0.7486338797814208,
+          "f1-score": 0.7675070028011205,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7709251101321586,
+          "recall": 0.6653992395437263,
+          "f1-score": 0.7142857142857143,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9185185185185185,
+          "recall": 0.8732394366197183,
+          "f1-score": 0.8953068592057761,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8097345132743363,
+          "recall": 0.973404255319149,
+          "f1-score": 0.8840579710144928,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          39,
+          9,
+          10,
+          6,
+          3,
+          14,
+          4,
+          15,
+          2,
+          6
+        ],
+        [
+          3,
+          163,
+          4,
+          3,
+          0,
+          0,
+          1,
+          6,
+          0,
+          6
+        ],
+        [
+          3,
+          3,
+          247,
+          1,
+          0,
+          2,
+          5,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          194,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          4,
+          22,
+          0,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          2,
+          181,
+          3,
+          7,
+          1,
+          6
+        ],
+        [
+          2,
+          2,
+          6,
+          4,
+          1,
+          11,
+          137,
+          18,
+          1,
+          1
+        ],
+        [
+          19,
+          8,
+          0,
+          6,
+          2,
+          26,
+          21,
+          175,
+          4,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          124,
+          15
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          183
+        ]
+      ]
+    },
+    {
+      "condition": "resolution",
+      "severity": 2,
+      "n_samples": 1774,
+      "accuracy": 0.8066516347237881,
+      "macro_f1": 0.7823112056231902,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.46153846153846156,
+          "recall": 0.3888888888888889,
+          "f1-score": 0.4221105527638191,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.825,
+          "recall": 0.8870967741935484,
+          "f1-score": 0.8549222797927462,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9063670411985019,
+          "recall": 0.9132075471698113,
+          "f1-score": 0.9097744360902256,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8883720930232558,
+          "recall": 0.9455445544554455,
+          "f1-score": 0.9160671462829736,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7741935483870968,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.75,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.759825327510917,
+          "recall": 0.8529411764705882,
+          "f1-score": 0.8036951501154734,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7556818181818182,
+          "recall": 0.726775956284153,
+          "f1-score": 0.7409470752089137,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.788659793814433,
+          "recall": 0.5817490494296578,
+          "f1-score": 0.6695842450765864,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9111111111111111,
+          "recall": 0.8661971830985915,
+          "f1-score": 0.8880866425992779,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.7796610169491526,
+          "recall": 0.9787234042553191,
+          "f1-score": 0.8679245283018868,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          42,
+          10,
+          10,
+          5,
+          3,
+          13,
+          5,
+          9,
+          4,
+          7
+        ],
+        [
+          2,
+          165,
+          3,
+          3,
+          0,
+          0,
+          1,
+          5,
+          0,
+          7
+        ],
+        [
+          5,
+          8,
+          242,
+          1,
+          0,
+          2,
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          1,
+          191,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          24,
+          0,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          4,
+          1,
+          2,
+          1,
+          2,
+          174,
+          2,
+          8,
+          1,
+          9
+        ],
+        [
+          4,
+          2,
+          8,
+          4,
+          1,
+          12,
+          133,
+          16,
+          1,
+          2
+        ],
+        [
+          29,
+          9,
+          1,
+          8,
+          1,
+          27,
+          26,
+          153,
+          4,
+          5
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          123,
+          15
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          184
+        ]
+      ]
+    },
+    {
+      "condition": "resolution",
+      "severity": 3,
+      "n_samples": 1774,
+      "accuracy": 0.6978579481397971,
+      "macro_f1": 0.6854086941484108,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.2640449438202247,
+          "recall": 0.4351851851851852,
+          "f1-score": 0.32867132867132864,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.5798045602605864,
+          "recall": 0.956989247311828,
+          "f1-score": 0.7221095334685599,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.8306451612903226,
+          "recall": 0.7773584905660378,
+          "f1-score": 0.8031189083820662,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.7815533980582524,
+          "recall": 0.7970297029702971,
+          "f1-score": 0.7892156862745098,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.75,
+          "recall": 0.6363636363636364,
+          "f1-score": 0.6885245901639344,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.8366013071895425,
+          "recall": 0.6274509803921569,
+          "f1-score": 0.7170868347338936,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.6514285714285715,
+          "recall": 0.6229508196721312,
+          "f1-score": 0.6368715083798883,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7948717948717948,
+          "recall": 0.35361216730038025,
+          "f1-score": 0.48947368421052634,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.8089171974522293,
+          "recall": 0.8943661971830986,
+          "f1-score": 0.8494983277591973,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.7951219512195122,
+          "recall": 0.8670212765957447,
+          "f1-score": 0.8295165394402035,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          47,
+          16,
+          8,
+          6,
+          2,
+          7,
+          6,
+          7,
+          5,
+          4
+        ],
+        [
+          2,
+          178,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          18,
+          28,
+          206,
+          3,
+          0,
+          0,
+          6,
+          1,
+          2,
+          1
+        ],
+        [
+          10,
+          22,
+          6,
+          161,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          21,
+          0,
+          1,
+          0,
+          2,
+          5
+        ],
+        [
+          23,
+          14,
+          3,
+          6,
+          2,
+          128,
+          14,
+          8,
+          0,
+          6
+        ],
+        [
+          13,
+          11,
+          18,
+          9,
+          1,
+          3,
+          114,
+          8,
+          4,
+          2
+        ],
+        [
+          61,
+          29,
+          7,
+          12,
+          2,
+          15,
+          31,
+          93,
+          7,
+          6
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          127,
+          12
+        ],
+        [
+          2,
+          8,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          10,
+          163
+        ]
+      ]
+    },
+    {
+      "condition": "noise",
+      "severity": 1,
+      "n_samples": 1774,
+      "accuracy": 0.8275084554678692,
+      "macro_f1": 0.7985791350456407,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.5833333333333334,
+          "recall": 0.3888888888888889,
+          "f1-score": 0.4666666666666667,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8626373626373627,
+          "recall": 0.8440860215053764,
+          "f1-score": 0.8532608695652174,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.924812030075188,
+          "recall": 0.9283018867924528,
+          "f1-score": 0.9265536723163842,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8693693693693694,
+          "recall": 0.9554455445544554,
+          "f1-score": 0.910377358490566,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7058823529411765,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.7164179104477612,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.782051282051282,
+          "recall": 0.8970588235294118,
+          "f1-score": 0.8356164383561644,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.772972972972973,
+          "recall": 0.7814207650273224,
+          "f1-score": 0.7771739130434783,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7767857142857143,
+          "recall": 0.6615969581749049,
+          "f1-score": 0.7145790554414785,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9111111111111111,
+          "recall": 0.8661971830985915,
+          "f1-score": 0.8880866425992779,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8318181818181818,
+          "recall": 0.973404255319149,
+          "f1-score": 0.8970588235294118,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          42,
+          8,
+          9,
+          7,
+          3,
+          12,
+          3,
+          16,
+          2,
+          6
+        ],
+        [
+          2,
+          157,
+          4,
+          6,
+          0,
+          1,
+          2,
+          8,
+          0,
+          6
+        ],
+        [
+          2,
+          3,
+          246,
+          1,
+          0,
+          2,
+          8,
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          1,
+          193,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          24,
+          0,
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          2,
+          183,
+          3,
+          6,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          6,
+          4,
+          0,
+          10,
+          143,
+          15,
+          1,
+          0
+        ],
+        [
+          15,
+          8,
+          0,
+          7,
+          4,
+          26,
+          22,
+          174,
+          5,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          123,
+          15
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          183
+        ]
+      ]
+    },
+    {
+      "condition": "noise",
+      "severity": 2,
+      "n_samples": 1774,
+      "accuracy": 0.8190529875986471,
+      "macro_f1": 0.7905137298044441,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.5357142857142857,
+          "recall": 0.4166666666666667,
+          "f1-score": 0.46875,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8863636363636364,
+          "recall": 0.8387096774193549,
+          "f1-score": 0.861878453038674,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9132075471698113,
+          "f1-score": 0.9149338374291115,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8565022421524664,
+          "recall": 0.9455445544554455,
+          "f1-score": 0.8988235294117647,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7096774193548387,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6875,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.7854077253218884,
+          "recall": 0.8970588235294118,
+          "f1-score": 0.8375286041189931,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7554347826086957,
+          "recall": 0.7595628415300546,
+          "f1-score": 0.7574931880108992,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7533039647577092,
+          "recall": 0.6501901140684411,
+          "f1-score": 0.6979591836734694,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9166666666666666,
+          "recall": 0.852112676056338,
+          "f1-score": 0.8832116788321168,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8318181818181818,
+          "recall": 0.973404255319149,
+          "f1-score": 0.8970588235294118,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          45,
+          6,
+          9,
+          8,
+          3,
+          11,
+          4,
+          15,
+          2,
+          5
+        ],
+        [
+          3,
+          156,
+          6,
+          5,
+          0,
+          0,
+          2,
+          8,
+          0,
+          6
+        ],
+        [
+          3,
+          3,
+          242,
+          2,
+          0,
+          3,
+          8,
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          1,
+          191,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          4,
+          22,
+          0,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          2,
+          183,
+          3,
+          7,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          6,
+          6,
+          0,
+          9,
+          139,
+          20,
+          0,
+          0
+        ],
+        [
+          23,
+          6,
+          0,
+          6,
+          3,
+          26,
+          22,
+          171,
+          5,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          121,
+          16
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          183
+        ]
+      ]
+    },
+    {
+      "condition": "noise",
+      "severity": 3,
+      "n_samples": 1774,
+      "accuracy": 0.8083427282976324,
+      "macro_f1": 0.7766452746642323,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.5,
+          "recall": 0.4074074074074074,
+          "f1-score": 0.4489795918367347,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8816568047337278,
+          "recall": 0.8010752688172043,
+          "f1-score": 0.8394366197183099,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9060150375939849,
+          "recall": 0.909433962264151,
+          "f1-score": 0.9077212806026366,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8377192982456141,
+          "recall": 0.9455445544554455,
+          "f1-score": 0.8883720930232558,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6060606060606061,
+          "f1-score": 0.6349206349206349,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.8198198198198198,
+          "recall": 0.8921568627450981,
+          "f1-score": 0.8544600938967136,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7252747252747253,
+          "recall": 0.7213114754098361,
+          "f1-score": 0.7232876712328767,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7107438016528925,
+          "recall": 0.6539923954372624,
+          "f1-score": 0.6811881188118812,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9111111111111111,
+          "recall": 0.8661971830985915,
+          "f1-score": 0.8880866425992779,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8490566037735849,
+          "recall": 0.9574468085106383,
+          "f1-score": 0.9,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          5,
+          9,
+          10,
+          3,
+          10,
+          4,
+          18,
+          2,
+          3
+        ],
+        [
+          4,
+          149,
+          7,
+          5,
+          0,
+          0,
+          3,
+          12,
+          0,
+          6
+        ],
+        [
+          3,
+          2,
+          241,
+          2,
+          0,
+          3,
+          10,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          191,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          6,
+          20,
+          0,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          2,
+          182,
+          3,
+          8,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          6,
+          6,
+          0,
+          10,
+          132,
+          25,
+          0,
+          0
+        ],
+        [
+          28,
+          7,
+          1,
+          6,
+          3,
+          16,
+          24,
+          172,
+          5,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          123,
+          13
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          4,
+          180
+        ]
+      ]
+    },
+    {
+      "condition": "brightness",
+      "severity": 1,
+      "n_samples": 1774,
+      "accuracy": 0.8218714768883878,
+      "macro_f1": 0.8007051314381389,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.45098039215686275,
+          "recall": 0.42592592592592593,
+          "f1-score": 0.4380952380952381,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8914285714285715,
+          "recall": 0.8387096774193549,
+          "f1-score": 0.8642659279778393,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9182156133828996,
+          "recall": 0.9320754716981132,
+          "f1-score": 0.9250936329588015,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8888888888888888,
+          "recall": 0.9504950495049505,
+          "f1-score": 0.9186602870813397,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7647058823529411,
+          "recall": 0.7878787878787878,
+          "f1-score": 0.7761194029850746,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.7801724137931034,
+          "recall": 0.8872549019607843,
+          "f1-score": 0.8302752293577982,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.745945945945946,
+          "recall": 0.7540983606557377,
+          "f1-score": 0.75,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7688679245283019,
+          "recall": 0.6197718631178707,
+          "f1-score": 0.6863157894736842,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.9197080291970803,
+          "recall": 0.8873239436619719,
+          "f1-score": 0.9032258064516129,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8632075471698113,
+          "recall": 0.973404255319149,
+          "f1-score": 0.915,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          46,
+          6,
+          9,
+          6,
+          3,
+          14,
+          5,
+          12,
+          2,
+          5
+        ],
+        [
+          5,
+          156,
+          5,
+          4,
+          0,
+          3,
+          2,
+          7,
+          0,
+          4
+        ],
+        [
+          3,
+          4,
+          247,
+          1,
+          0,
+          2,
+          5,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          1,
+          192,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          26,
+          0,
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          1,
+          2,
+          181,
+          4,
+          7,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          7,
+          4,
+          0,
+          10,
+          138,
+          19,
+          1,
+          0
+        ],
+        [
+          36,
+          2,
+          0,
+          6,
+          2,
+          22,
+          26,
+          163,
+          4,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          126,
+          12
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          183
+        ]
+      ]
+    },
+    {
+      "condition": "brightness",
+      "severity": 2,
+      "n_samples": 1774,
+      "accuracy": 0.8021420518602029,
+      "macro_f1": 0.7826074158569749,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.3488372093023256,
+          "recall": 0.4166666666666667,
+          "f1-score": 0.379746835443038,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.9182389937106918,
+          "recall": 0.7849462365591398,
+          "f1-score": 0.8463768115942029,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9104477611940298,
+          "recall": 0.9207547169811321,
+          "f1-score": 0.9155722326454033,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.8985507246376812,
+          "recall": 0.9207920792079208,
+          "f1-score": 0.9095354523227384,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.8,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.7619047619047619,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.7844827586206896,
+          "recall": 0.8921568627450981,
+          "f1-score": 0.8348623853211009,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7014925373134329,
+          "recall": 0.7704918032786885,
+          "f1-score": 0.734375,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.7512953367875648,
+          "recall": 0.5513307984790875,
+          "f1-score": 0.6359649122807017,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.8627450980392157,
+          "recall": 0.9295774647887324,
+          "f1-score": 0.8949152542372881,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8811881188118812,
+          "recall": 0.9468085106382979,
+          "f1-score": 0.9128205128205128,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          45,
+          5,
+          10,
+          7,
+          2,
+          11,
+          9,
+          11,
+          3,
+          5
+        ],
+        [
+          14,
+          146,
+          6,
+          3,
+          0,
+          2,
+          3,
+          9,
+          0,
+          3
+        ],
+        [
+          4,
+          3,
+          244,
+          0,
+          0,
+          2,
+          8,
+          2,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          186,
+          2,
+          1,
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          24,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          2,
+          182,
+          5,
+          6,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          7,
+          4,
+          0,
+          8,
+          141,
+          19,
+          2,
+          1
+        ],
+        [
+          52,
+          3,
+          0,
+          4,
+          0,
+          25,
+          28,
+          145,
+          4,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          132,
+          8
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          7,
+          178
+        ]
+      ]
+    },
+    {
+      "condition": "brightness",
+      "severity": 3,
+      "n_samples": 1774,
+      "accuracy": 0.7158962795941376,
+      "macro_f1": 0.6892764310037277,
+      "per_class": {
+        "Disturbed Galaxies": {
+          "precision": 0.25547445255474455,
+          "recall": 0.32407407407407407,
+          "f1-score": 0.2857142857142857,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.897196261682243,
+          "recall": 0.5161290322580645,
+          "f1-score": 0.6552901023890785,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.8835341365461847,
+          "recall": 0.8301886792452831,
+          "f1-score": 0.8560311284046692,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.9177215189873418,
+          "recall": 0.7178217821782178,
+          "f1-score": 0.8055555555555556,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.8888888888888888,
+          "recall": 0.48484848484848486,
+          "f1-score": 0.6274509803921569,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.8238095238095238,
+          "recall": 0.8480392156862745,
+          "f1-score": 0.8357487922705314,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.5259515570934256,
+          "recall": 0.8306010928961749,
+          "f1-score": 0.6440677966101694,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.8089171974522293,
+          "recall": 0.4828897338403042,
+          "f1-score": 0.6047619047619047,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.5269230769230769,
+          "recall": 0.9647887323943662,
+          "f1-score": 0.681592039800995,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.8941798941798942,
+          "recall": 0.898936170212766,
+          "f1-score": 0.896551724137931,
+          "support": 188.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          5,
+          13,
+          5,
+          1,
+          9,
+          13,
+          6,
+          16,
+          5
+        ],
+        [
+          37,
+          96,
+          4,
+          2,
+          0,
+          2,
+          4,
+          9,
+          28,
+          4
+        ],
+        [
+          2,
+          1,
+          220,
+          0,
+          0,
+          2,
+          26,
+          0,
+          14,
+          0
+        ],
+        [
+          3,
+          2,
+          5,
+          145,
+          0,
+          0,
+          33,
+          1,
+          10,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          16,
+          0,
+          5,
+          0,
+          8,
+          1
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          1,
+          173,
+          6,
+          6,
+          7,
+          1
+        ],
+        [
+          2,
+          0,
+          7,
+          2,
+          0,
+          5,
+          152,
+          8,
+          7,
+          0
+        ],
+        [
+          47,
+          3,
+          0,
+          1,
+          0,
+          18,
+          49,
+          127,
+          16,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          137,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          17,
+          169
+        ]
+      ]
+    }
+  ],
+  "note": "Synthetic stress tests only; results do not establish cross-survey generalization."
+}
