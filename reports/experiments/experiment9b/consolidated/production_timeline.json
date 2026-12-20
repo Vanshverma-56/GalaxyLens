@@ -1,0 +1,10 @@
+{
+  "source_log": "data/cache/verification/experiment9b_runs/run_20261220_215513_053.log",
+  "start_local": "2026-12-20T21:55:13",
+  "end_local": "2026-12-21T00:12:23",
+  "timezone": "Asia/Calcutta (environment; log has no UTC offset)",
+  "wall_seconds": 8230,
+  "start_and_end_precision": "one second",
+  "per_run_wall_timestamps": null,
+  "note": "Raw execution logs remain Git-ignored and are included in the local backup."
+}

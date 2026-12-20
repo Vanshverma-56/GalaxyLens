@@ -1,0 +1,21 @@
+{
+  "epoch_records_checked": 143,
+  "robustness_conditions_checked": 156,
+  "generalization_conditions_checked": 24,
+  "row_counts": {
+    "selected_checkpoint_metrics": 12,
+    "per_class_metrics": 3564,
+    "confusion_matrices": 32300,
+    "prediction_distributions": 3230,
+    "generalization_metrics": 24,
+    "multiseed_statistics": 72,
+    "factorial_effects": 126,
+    "execution_timeline": 12,
+    "run_index": 12
+  },
+  "limitations": [
+    "CSV exports index authoritative JSON; missing production resource telemetry is not estimated.",
+    "Per-run wall timestamps were not recorded; epoch durations are saved.",
+    "Original checkpoint bytes and source data are not loaded by this script."
+  ]
+}

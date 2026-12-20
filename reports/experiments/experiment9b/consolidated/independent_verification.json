@@ -1,0 +1,14 @@
+{
+  "independent_comparison": "passed",
+  "epoch_rows": 143,
+  "selected_rows": 12,
+  "per_class_rows": 3564,
+  "matrix_cells": 32300,
+  "prediction_distribution_rows": 3230,
+  "generalization_rows": 24,
+  "statistics_rows": 72,
+  "effect_rows": 126,
+  "run_rows": 12,
+  "index_rows": 12,
+  "selected_hashes_compared_to_independently_verified_backup": true
+}

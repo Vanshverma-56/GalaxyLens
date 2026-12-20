@@ -1,0 +1,13 @@
+seed,model,augmentation,split,completed_epochs,selected_epoch,stale_epochs_at_end,patience_epochs,max_epochs,stop_condition_derived,training_seconds,validation_seconds,wall_start,wall_end,summary_file
+42,baseline,off,validation,12,9,3,4,12,epoch_budget,380.020452900000235,43.2800505000013797,,,reports/experiments/experiment9b/seed_42/baseline/unaugmented/summary.json
+42,baseline,on,validation,11,7,4,4,12,patience,396.295688800004423,38.4473709999947460,,,reports/experiments/experiment9b/seed_42/baseline/quality_augmented/summary.json
+42,spatial_region,off,validation,12,11,1,4,12,epoch_budget,451.710460599988443,51.0152488999920014,,,reports/experiments/experiment9b/seed_42/spatial_region/unaugmented/summary.json
+42,spatial_region,on,validation,12,12,0,4,12,epoch_budget,568.800989399995158,39.3191279999991824,,,reports/experiments/experiment9b/seed_42/spatial_region/quality_augmented/summary.json
+43,baseline,off,validation,12,11,1,4,12,epoch_budget,654.589098200009172,41.0151322999990951,,,reports/experiments/experiment9b/seed_43/baseline/unaugmented/summary.json
+43,baseline,on,validation,12,12,0,4,12,epoch_budget,809.078331899996555,48.2817574000073359,,,reports/experiments/experiment9b/seed_43/baseline/quality_augmented/summary.json
+43,spatial_region,off,validation,12,8,4,4,12,patience_and_budget,697.717132000012500,43.8138834999990655,,,reports/experiments/experiment9b/seed_43/spatial_region/unaugmented/summary.json
+43,spatial_region,on,validation,12,10,2,4,12,epoch_budget,567.499701599997937,41.7289585000035004,,,reports/experiments/experiment9b/seed_43/spatial_region/quality_augmented/summary.json
+44,baseline,off,validation,12,9,3,4,12,epoch_budget,563.142351900001819,39.9292658999911509,,,reports/experiments/experiment9b/seed_44/baseline/unaugmented/summary.json
+44,baseline,on,validation,12,8,4,4,12,patience_and_budget,511.570316099998301,43.8221704999959921,,,reports/experiments/experiment9b/seed_44/baseline/quality_augmented/summary.json
+44,spatial_region,off,validation,12,8,4,4,12,patience_and_budget,350.495516199996930,43.0195444000200942,,,reports/experiments/experiment9b/seed_44/spatial_region/unaugmented/summary.json
+44,spatial_region,on,validation,12,11,1,4,12,epoch_budget,346.868213000001560,36.2641283999837475,,,reports/experiments/experiment9b/seed_44/spatial_region/quality_augmented/summary.json

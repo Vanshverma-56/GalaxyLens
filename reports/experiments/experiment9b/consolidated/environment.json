@@ -1,0 +1,14 @@
+{
+  "source_config": "reports/experiments/experiment9b/seed_42/baseline/unaugmented/config.json",
+  "source_log": "data/cache/verification/experiment9b_runs/run_20261220_215513_053.log",
+  "python": "3.11.9",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "gpu_from_log": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "dataset_sha256_recorded": "19aefc477c41bb7f77ff07599a6b82a038dc042f889a111b0d4d98bb755c1571",
+  "split_sha256_recorded": "050566a52760d19d8656d5f78244a7d6b8293ac00ab2412e78089050a982e5e5",
+  "source_dataset_hash": "reports/experiments/experiment8/protocol.json",
+  "operating_system": "Windows 11 (user environment; not separately recorded in per-run config)",
+  "per_run_configurations": "consolidated/run_index.csv",
+  "note": "No production GPU utilization, temperature, total system RAM, paging or disk telemetry was recorded."
+}
