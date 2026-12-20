@@ -1,0 +1,109 @@
+{
+  "type": "experiment9b real-data feasibility evidence",
+  "source_directory": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684",
+  "copies": [
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\spatial_region_resnet18_2.json",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\spatial_region_resnet18_2.json",
+      "size_bytes": 2216,
+      "sha256": "7cad147ec09853011ec6848ddb16755ff4f1d8b214c5505938553523c12abd47"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\spatial_region_resnet18_2_counters.csv",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\spatial_region_resnet18_2_counters.csv",
+      "size_bytes": 3291,
+      "sha256": "bc1aae265e0fecd5c2aa855916bd971dbf10c350173336924f4489331717fb58"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\spatial_region_resnet18_4.json",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\spatial_region_resnet18_4.json",
+      "size_bytes": 3106,
+      "sha256": "e84b68a5a4bd6b40e2d4182878fc1a3d7ea6213dd9a1876bcec396a83e56cbb5"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\spatial_region_resnet18_4_counters.csv",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\spatial_region_resnet18_4_counters.csv",
+      "size_bytes": 3305,
+      "sha256": "158a7b3a0d3bd26d550aa53141bd8e40961ea62b619d37e65418c98d3edf97e3"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\torchvision_resnet18_2.json",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\torchvision_resnet18_2.json",
+      "size_bytes": 2450,
+      "sha256": "dabf181f1e438af5e785f9688911e43de8ead079b7d4ca3d4595b39d8c657468"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\torchvision_resnet18_2_counters.csv",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\torchvision_resnet18_2_counters.csv",
+      "size_bytes": 3345,
+      "sha256": "9aae16bfe3eb2f46681dfe620fe6ce90f65cc2027e10b1a07ec85b773edf5006"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\torchvision_resnet18_4.json",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\torchvision_resnet18_4.json",
+      "size_bytes": 3229,
+      "sha256": "8417bd4a8f7eba60b10bf6e34fb38c206878b82b9f2bf484d168818273bdfa46"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\torchvision_resnet18_4_counters.csv",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\raw\\torchvision_resnet18_4_counters.csv",
+      "size_bytes": 3260,
+      "sha256": "a299b143d1646000b35581dad76ced767772c34ef2ed41744428d7b31a6aff13"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\experiment9b_feasibility.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\scripts\\experiment9b_feasibility.py",
+      "size_bytes": 5302,
+      "sha256": "d095bffc2e1420689280c2a0808a066ec25ad626bb82e652058fec8fa45c0f41"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\run_experiment9b_feasibility.ps1",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\scripts\\run_experiment9b_feasibility.ps1",
+      "size_bytes": 878,
+      "sha256": "843a4239f3c4558d1b9579699b7f34fc5963069ee5a9ca154901de92d405e185"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\experiment9b_data.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\scripts\\experiment9b_data.py",
+      "size_bytes": 1939,
+      "sha256": "056bd6b9577b0cc20efd337283618c8eb25b8ad8c62ede01a8c5ce0ef08bd5ac"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\experiment9b_train.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\scripts\\experiment9b_train.py",
+      "size_bytes": 10274,
+      "sha256": "5c40042e000e9f5f29213af2b4b821a54199cf3665a3c2585c10f577702098bd"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\data.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\src\\galaxylens\\data.py",
+      "size_bytes": 4196,
+      "sha256": "7ac053dc3bf30eee56b3f9ab81d1280c378cae15f751bdead62a333bbb55fff0"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\transforms.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\src\\galaxylens\\transforms.py",
+      "size_bytes": 3326,
+      "sha256": "5315962b3c15a5eef3785b589b7c2805f7e795a09c9a67f6a2ad65b69eef538d"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\model.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\src\\galaxylens\\model.py",
+      "size_bytes": 3839,
+      "sha256": "c521b3c82e6abda1a4a1a09492032a3a8fe5ca400e8cd4cf0e3327ba022eed4c"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\spatial_region_model.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\src\\galaxylens\\spatial_region_model.py",
+      "size_bytes": 3576,
+      "sha256": "e7088c45d7e8d5f8d3152c595f878a378b1262d73fcace7e6d3ed5ab4ab2c164"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\galaxylens_e9_feasibility.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\real_data_feasibility_20261220_200752_273684\\source_snapshot\\reports\\experiments\\experiment9b\\benchmark_evidence\\galaxylens_e9_feasibility.py",
+      "size_bytes": 5996,
+      "sha256": "97a217ef0ad14977fd350913c89610890e30542bcd66b074da761e437e1f8fc6"
+    }
+  ],
+  "note": "Source snapshots captured after the benchmark; timing and resource arrays retain original bytes. Cloud synchronization not established."
+}

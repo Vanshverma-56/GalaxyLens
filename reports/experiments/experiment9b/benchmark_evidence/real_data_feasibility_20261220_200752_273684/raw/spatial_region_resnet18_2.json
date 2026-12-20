@@ -1,0 +1,116 @@
+{
+  "architecture": "spatial_region_resnet18",
+  "workers": 2,
+  "split": "train",
+  "training_batches": 28,
+  "measured_batches": 24,
+  "startup_seconds": 6.319846899998083,
+  "seconds": 1.6259000999998534,
+  "images_per_second": 472.3537442430007,
+  "data_wait_seconds": 1.1090228000139177,
+  "gpu_seconds": 1.607146614074707,
+  "mean_loss": 1.7767518411080043,
+  "gpu_peak_allocated_bytes": 939976192,
+  "gpu_peak_reserved_bytes": 1249902592,
+  "resource_samples": [
+    [
+      9481191424,
+      1798062080,
+      null,
+      [
+        29.0,
+        50.0
+      ]
+    ],
+    [
+      9790259200,
+      1798078464,
+      23.469387755102044,
+      [
+        0.0,
+        50.0
+      ]
+    ],
+    [
+      9851215872,
+      1798078464,
+      14.496036240090604,
+      [
+        0.0,
+        50.0
+      ]
+    ],
+    [
+      9906913280,
+      1798078464,
+      17.931034482758623,
+      [
+        0.0,
+        50.0
+      ]
+    ],
+    [
+      10134913024,
+      1798078464,
+      16.1547212741752,
+      [
+        0.0,
+        50.0
+      ]
+    ],
+    [
+      10273034240,
+      1798078464,
+      18.827508455467868,
+      [
+        0.0,
+        50.0
+      ]
+    ],
+    [
+      10298097664,
+      1798078464,
+      15.517241379310342,
+      [
+        0.0,
+        50.0
+      ]
+    ],
+    [
+      10376593408,
+      1798078464,
+      15.227272727272723,
+      [
+        0.0,
+        50.0
+      ]
+    ],
+    [
+      10667819008,
+      3250671616,
+      22.79909706546276,
+      [
+        100.0,
+        51.0
+      ]
+    ],
+    [
+      10718785536,
+      3315740672,
+      25.25832376578645,
+      [
+        97.0,
+        60.0
+      ]
+    ]
+  ],
+  "resource_sample_format": [
+    "system_used_bytes",
+    "summed_process_working_sets_bytes",
+    "system_cpu_percent",
+    "gpu_utilization_percent_and_temperature_c"
+  ],
+  "counter_file": "data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\spatial_region_resnet18_2_counters.csv",
+  "counter_exit_code": 0,
+  "counter_note": "System-wide 30-second capture includes startup/idle; absent data or nonzero/empty exit means unavailable."
+}

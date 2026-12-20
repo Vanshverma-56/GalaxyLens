@@ -1,0 +1,784 @@
+{
+  "architecture": "torchvision_resnet18",
+  "split": "train",
+  "workers": 4,
+  "prefetch_factor": 2,
+  "warmup_batches": 4,
+  "measured_batches": 512,
+  "started_local": "2026-12-20T20:29:33.726356",
+  "ended_local": "2026-12-20T20:30:33.760139",
+  "startup_seconds": 19.365645800000493,
+  "intervals": [
+    {
+      "interval": 1,
+      "batches": 64,
+      "images": 2048,
+      "seconds": 4.552714099998411,
+      "images_per_second": 449.84155714955057,
+      "data_wait_seconds": 2.4057993999922473,
+      "mean_loss": 1.3551952224224806,
+      "ending_sampler_epoch": 1,
+      "started_local": "2026-12-20T20:29:54.547078",
+      "ended_local": "2026-12-20T20:29:59.099730"
+    },
+    {
+      "interval": 2,
+      "batches": 64,
+      "images": 2048,
+      "seconds": 4.788048899998103,
+      "images_per_second": 427.7316382463871,
+      "data_wait_seconds": 3.063641799999459,
+      "mean_loss": 1.0647151842713356,
+      "ending_sampler_epoch": 1,
+      "started_local": "2026-12-20T20:29:59.100238",
+      "ended_local": "2026-12-20T20:30:03.888463"
+    },
+    {
+      "interval": 3,
+      "batches": 64,
+      "images": 2048,
+      "seconds": 4.839330800001335,
+      "images_per_second": 423.1990092513277,
+      "data_wait_seconds": 3.115168200005428,
+      "mean_loss": 0.9416816206648946,
+      "ending_sampler_epoch": 1,
+      "started_local": "2026-12-20T20:30:03.888463",
+      "ended_local": "2026-12-20T20:30:08.728278"
+    },
+    {
+      "interval": 4,
+      "batches": 64,
+      "images": 2048,
+      "seconds": 4.859215000000404,
+      "images_per_second": 421.46725345551283,
+      "data_wait_seconds": 3.2210802000263357,
+      "mean_loss": 0.889445012435317,
+      "ending_sampler_epoch": 1,
+      "started_local": "2026-12-20T20:30:08.728278",
+      "ended_local": "2026-12-20T20:30:13.587444"
+    },
+    {
+      "interval": 5,
+      "batches": 64,
+      "images": 2048,
+      "seconds": 4.739998199998809,
+      "images_per_second": 432.06767462496396,
+      "data_wait_seconds": 3.2802719000246725,
+      "mean_loss": 0.8393181837163866,
+      "ending_sampler_epoch": 1,
+      "started_local": "2026-12-20T20:30:13.587444",
+      "ended_local": "2026-12-20T20:30:18.327652"
+    },
+    {
+      "interval": 6,
+      "batches": 64,
+      "images": 2048,
+      "seconds": 4.656558499998937,
+      "images_per_second": 439.8097865624296,
+      "data_wait_seconds": 3.0938876000145683,
+      "mean_loss": 0.8424333510920405,
+      "ending_sampler_epoch": 1,
+      "started_local": "2026-12-20T20:30:18.328655",
+      "ended_local": "2026-12-20T20:30:22.984791"
+    },
+    {
+      "interval": 7,
+      "batches": 64,
+      "images": 2028,
+      "seconds": 5.0203981999984535,
+      "images_per_second": 403.95202117645266,
+      "data_wait_seconds": 3.3198767000103544,
+      "mean_loss": 0.8110973042614126,
+      "ending_sampler_epoch": 2,
+      "started_local": "2026-12-20T20:30:22.984791",
+      "ended_local": "2026-12-20T20:30:28.006061"
+    },
+    {
+      "interval": 8,
+      "batches": 64,
+      "images": 2048,
+      "seconds": 4.242882300000929,
+      "images_per_second": 482.6907406787013,
+      "data_wait_seconds": 1.536141900010989,
+      "mean_loss": 0.7856594393961132,
+      "ending_sampler_epoch": 2,
+      "started_local": "2026-12-20T20:30:28.006061",
+      "ended_local": "2026-12-20T20:30:32.247950"
+    }
+  ],
+  "throughput_change": {
+    "first_images_per_second": 449.84155714955057,
+    "last_images_per_second": 482.6907406787013,
+    "last_minus_first_fraction": 0.07302389698564453,
+    "minimum_images_per_second": 403.95202117645266,
+    "note": "Descriptive change only; workload and contention can also affect intervals."
+  },
+  "peak_gpu_allocated_bytes": 937383424,
+  "peak_gpu_reserved_bytes": 1222639616,
+  "resource_samples": [
+    {
+      "timestamp_local": "2026-12-20T20:29:33.851387",
+      "system_used_bytes": 10230935552,
+      "summed_process_working_sets_bytes": 784138240,
+      "system_cpu_percent": null,
+      "gpu_utilization_percent_and_temperature_c": [
+        3.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:34.725569",
+      "system_used_bytes": 10531237888,
+      "summed_process_working_sets_bytes": 786493440,
+      "system_cpu_percent": 21.301154249737674,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:35.594627",
+      "system_used_bytes": 10587353088,
+      "summed_process_working_sets_bytes": 786538496,
+      "system_cpu_percent": 15.977653631284916,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:36.460517",
+      "system_used_bytes": 10593157120,
+      "summed_process_working_sets_bytes": 786550784,
+      "system_cpu_percent": 16.926503340757236,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:37.336211",
+      "system_used_bytes": 10653368320,
+      "summed_process_working_sets_bytes": 786694144,
+      "system_cpu_percent": 21.550741163055875,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:38.208475",
+      "system_used_bytes": 10670272512,
+      "summed_process_working_sets_bytes": 786698240,
+      "system_cpu_percent": 14.790286975717438,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:39.091058",
+      "system_used_bytes": 10888986624,
+      "summed_process_working_sets_bytes": 786706432,
+      "system_cpu_percent": 15.801354401805867,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        50.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:39.958621",
+      "system_used_bytes": 10982408192,
+      "summed_process_working_sets_bytes": 786837504,
+      "system_cpu_percent": 21.651785714285708,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:40.837185",
+      "system_used_bytes": 11004563456,
+      "summed_process_working_sets_bytes": 786845696,
+      "system_cpu_percent": 15.5829596412556,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:41.714591",
+      "system_used_bytes": 11038879744,
+      "summed_process_working_sets_bytes": 786845696,
+      "system_cpu_percent": 16.114790286975722,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:42.585805",
+      "system_used_bytes": 11093147648,
+      "summed_process_working_sets_bytes": 786845696,
+      "system_cpu_percent": 21.885521885521886,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:43.451525",
+      "system_used_bytes": 11112574976,
+      "summed_process_working_sets_bytes": 786853888,
+      "system_cpu_percent": 15.607580824972134,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:44.321384",
+      "system_used_bytes": 11397267456,
+      "summed_process_working_sets_bytes": 786853888,
+      "system_cpu_percent": 18.151447661469934,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:45.196534",
+      "system_used_bytes": 11449827328,
+      "summed_process_working_sets_bytes": 786853888,
+      "system_cpu_percent": 20.405862457722655,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:46.064142",
+      "system_used_bytes": 11460014080,
+      "summed_process_working_sets_bytes": 786853888,
+      "system_cpu_percent": 15.540540540540537,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:46.939831",
+      "system_used_bytes": 11519021056,
+      "summed_process_working_sets_bytes": 786857984,
+      "system_cpu_percent": 16.085489313835765,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:47.811091",
+      "system_used_bytes": 11524788224,
+      "summed_process_working_sets_bytes": 786857984,
+      "system_cpu_percent": 23.206278026905824,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:48.683328",
+      "system_used_bytes": 11755413504,
+      "summed_process_working_sets_bytes": 786866176,
+      "system_cpu_percent": 18.37416481069042,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:49.557626",
+      "system_used_bytes": 11845267456,
+      "summed_process_working_sets_bytes": 786915328,
+      "system_cpu_percent": 18.840579710144922,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:50.445756",
+      "system_used_bytes": 11862167552,
+      "summed_process_working_sets_bytes": 786915328,
+      "system_cpu_percent": 22.20982142857143,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:51.320723",
+      "system_used_bytes": 11915255808,
+      "summed_process_working_sets_bytes": 786915328,
+      "system_cpu_percent": 17.46384872080089,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:52.211757",
+      "system_used_bytes": 11947532288,
+      "summed_process_working_sets_bytes": 786915328,
+      "system_cpu_percent": 15.427302996670367,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:53.138275",
+      "system_used_bytes": 12072124416,
+      "summed_process_working_sets_bytes": 763723776,
+      "system_cpu_percent": 29.28961748633879,
+      "gpu_utilization_percent_and_temperature_c": [
+        0.0,
+        49.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:54.013796",
+      "system_used_bytes": 12691107840,
+      "summed_process_working_sets_bytes": 3879178240,
+      "system_cpu_percent": 34.227467811158796,
+      "gpu_utilization_percent_and_temperature_c": [
+        45.0,
+        50.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:54.905822",
+      "system_used_bytes": 13027352576,
+      "summed_process_working_sets_bytes": 4198559744,
+      "system_cpu_percent": 28.524590163934427,
+      "gpu_utilization_percent_and_temperature_c": [
+        91.0,
+        55.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:55.805012",
+      "system_used_bytes": 13134045184,
+      "summed_process_working_sets_bytes": 4288880640,
+      "system_cpu_percent": 46.673936750272624,
+      "gpu_utilization_percent_and_temperature_c": [
+        98.0,
+        58.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:56.698332",
+      "system_used_bytes": 13207498752,
+      "summed_process_working_sets_bytes": 4369575936,
+      "system_cpu_percent": 39.08794788273615,
+      "gpu_utilization_percent_and_temperature_c": [
+        49.0,
+        57.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:57.600872",
+      "system_used_bytes": 13277634560,
+      "summed_process_working_sets_bytes": 4448382976,
+      "system_cpu_percent": 37.60964912280702,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        60.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:58.495056",
+      "system_used_bytes": 13365653504,
+      "summed_process_working_sets_bytes": 4526272512,
+      "system_cpu_percent": 44.8051948051948,
+      "gpu_utilization_percent_and_temperature_c": [
+        87.0,
+        59.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:29:59.391136",
+      "system_used_bytes": 13466836992,
+      "summed_process_working_sets_bytes": 4624101376,
+      "system_cpu_percent": 38.412017167381975,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        61.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:00.291289",
+      "system_used_bytes": 13549867008,
+      "summed_process_working_sets_bytes": 4680175616,
+      "system_cpu_percent": 39.01098901098901,
+      "gpu_utilization_percent_and_temperature_c": [
+        98.0,
+        61.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:01.197208",
+      "system_used_bytes": 13606522880,
+      "summed_process_working_sets_bytes": 4750602240,
+      "system_cpu_percent": 48.35886214442014,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        60.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:02.080956",
+      "system_used_bytes": 13712355328,
+      "summed_process_working_sets_bytes": 4864942080,
+      "system_cpu_percent": 40.62838569880823,
+      "gpu_utilization_percent_and_temperature_c": [
+        88.0,
+        62.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:02.978725",
+      "system_used_bytes": 13759696896,
+      "summed_process_working_sets_bytes": 4913086464,
+      "system_cpu_percent": 40.21978021978022,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        62.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:03.876947",
+      "system_used_bytes": 13830463488,
+      "summed_process_working_sets_bytes": 5001711616,
+      "system_cpu_percent": 42.88840262582057,
+      "gpu_utilization_percent_and_temperature_c": [
+        98.0,
+        62.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:04.767912",
+      "system_used_bytes": 13903847424,
+      "summed_process_working_sets_bytes": 5074219008,
+      "system_cpu_percent": 43.08855291576674,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        63.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:05.693241",
+      "system_used_bytes": 13778874368,
+      "summed_process_working_sets_bytes": 5176397824,
+      "system_cpu_percent": 69.2056583242655,
+      "gpu_utilization_percent_and_temperature_c": [
+        97.0,
+        61.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:06.607332",
+      "system_used_bytes": 13652836352,
+      "summed_process_working_sets_bytes": 5215367168,
+      "system_cpu_percent": 78.06176783812566,
+      "gpu_utilization_percent_and_temperature_c": [
+        80.0,
+        63.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:07.494668",
+      "system_used_bytes": 13749026816,
+      "summed_process_working_sets_bytes": 5310451712,
+      "system_cpu_percent": 41.39387539598732,
+      "gpu_utilization_percent_and_temperature_c": [
+        86.0,
+        63.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:08.396439",
+      "system_used_bytes": 13793652736,
+      "summed_process_working_sets_bytes": 5379948544,
+      "system_cpu_percent": 38.08988764044944,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        63.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:09.285579",
+      "system_used_bytes": 13882679296,
+      "summed_process_working_sets_bytes": 5466308608,
+      "system_cpu_percent": 43.931256713211596,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        64.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:10.204080",
+      "system_used_bytes": 13943095296,
+      "summed_process_working_sets_bytes": 5528850432,
+      "system_cpu_percent": 44.03066812705367,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        64.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:11.096182",
+      "system_used_bytes": 13876682752,
+      "summed_process_working_sets_bytes": 5592502272,
+      "system_cpu_percent": 67.51322751322752,
+      "gpu_utilization_percent_and_temperature_c": [
+        67.0,
+        64.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:11.982886",
+      "system_used_bytes": 13870546944,
+      "summed_process_working_sets_bytes": 5672071168,
+      "system_cpu_percent": 55.19125683060109,
+      "gpu_utilization_percent_and_temperature_c": [
+        75.0,
+        63.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:12.882852",
+      "system_used_bytes": 13910970368,
+      "summed_process_working_sets_bytes": 5763178496,
+      "system_cpu_percent": 57.001102535832416,
+      "gpu_utilization_percent_and_temperature_c": [
+        94.0,
+        65.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:13.771650",
+      "system_used_bytes": 13938819072,
+      "summed_process_working_sets_bytes": 5825638400,
+      "system_cpu_percent": 44.052863436123346,
+      "gpu_utilization_percent_and_temperature_c": [
+        94.0,
+        66.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:14.673938",
+      "system_used_bytes": 14010179584,
+      "summed_process_working_sets_bytes": 5905137664,
+      "system_cpu_percent": 42.6550598476605,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        66.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:15.581980",
+      "system_used_bytes": 14095466496,
+      "summed_process_working_sets_bytes": 5980499968,
+      "system_cpu_percent": 40.06479481641468,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        66.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:16.461735",
+      "system_used_bytes": 14162792448,
+      "summed_process_working_sets_bytes": 6061596672,
+      "system_cpu_percent": 38.07982740021575,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        65.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:17.347598",
+      "system_used_bytes": 14244184064,
+      "summed_process_working_sets_bytes": 6135697408,
+      "system_cpu_percent": 38.35005574136009,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        67.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:18.254373",
+      "system_used_bytes": 14319493120,
+      "summed_process_working_sets_bytes": 6208593920,
+      "system_cpu_percent": 43.66812227074236,
+      "gpu_utilization_percent_and_temperature_c": [
+        60.0,
+        64.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:19.140764",
+      "system_used_bytes": 14409609216,
+      "summed_process_working_sets_bytes": 6290079744,
+      "system_cpu_percent": 43.21120689655172,
+      "gpu_utilization_percent_and_temperature_c": [
+        95.0,
+        66.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:20.032695",
+      "system_used_bytes": 14478639104,
+      "summed_process_working_sets_bytes": 6376153088,
+      "system_cpu_percent": 42.54385964912281,
+      "gpu_utilization_percent_and_temperature_c": [
+        98.0,
+        66.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:20.944827",
+      "system_used_bytes": 14546292736,
+      "summed_process_working_sets_bytes": 6442565632,
+      "system_cpu_percent": 42.668136714443214,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        67.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:21.853635",
+      "system_used_bytes": 14633168896,
+      "summed_process_working_sets_bytes": 6519824384,
+      "system_cpu_percent": 39.48497854077253,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        67.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:22.763647",
+      "system_used_bytes": 14723878912,
+      "summed_process_working_sets_bytes": 6620282880,
+      "system_cpu_percent": 41.271551724137936,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        67.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:23.673347",
+      "system_used_bytes": 14793297920,
+      "summed_process_working_sets_bytes": 6679928832,
+      "system_cpu_percent": 43.82978723404255,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        68.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:24.568286",
+      "system_used_bytes": 14870720512,
+      "summed_process_working_sets_bytes": 6765686784,
+      "system_cpu_percent": 43.21120689655172,
+      "gpu_utilization_percent_and_temperature_c": [
+        81.0,
+        67.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:25.453755",
+      "system_used_bytes": 14935642112,
+      "summed_process_working_sets_bytes": 6836019200,
+      "system_cpu_percent": 38.53711790393013,
+      "gpu_utilization_percent_and_temperature_c": [
+        94.0,
+        68.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:26.340777",
+      "system_used_bytes": 15024128000,
+      "summed_process_working_sets_bytes": 6924681216,
+      "system_cpu_percent": 48.3906770255272,
+      "gpu_utilization_percent_and_temperature_c": [
+        84.0,
+        69.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:27.234140",
+      "system_used_bytes": 15058636800,
+      "summed_process_working_sets_bytes": 6960640000,
+      "system_cpu_percent": 30.83700440528634,
+      "gpu_utilization_percent_and_temperature_c": [
+        57.0,
+        65.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:28.125803",
+      "system_used_bytes": 15073554432,
+      "summed_process_working_sets_bytes": 7041060864,
+      "system_cpu_percent": 42.065217391304344,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        67.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:29.037137",
+      "system_used_bytes": 15106682880,
+      "summed_process_working_sets_bytes": 7136153600,
+      "system_cpu_percent": 50.930996714129236,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        69.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:29.934738",
+      "system_used_bytes": 15097548800,
+      "summed_process_working_sets_bytes": 7190839296,
+      "system_cpu_percent": 41.48706896551724,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        69.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:30.826952",
+      "system_used_bytes": 15086964736,
+      "summed_process_working_sets_bytes": 7257047040,
+      "system_cpu_percent": 40.80522306855278,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        70.0
+      ]
+    },
+    {
+      "timestamp_local": "2026-12-20T20:30:31.725569",
+      "system_used_bytes": 15099564032,
+      "summed_process_working_sets_bytes": 7329087488,
+      "system_cpu_percent": 42.88816503800217,
+      "gpu_utilization_percent_and_temperature_c": [
+        99.0,
+        70.0
+      ]
+    }
+  ],
+  "resource_sample_note": "Samples are timestamped; summed working sets may count shared pages more than once.",
+  "counter_file": "data\\cache\\verification\\experiment9b_sustained\\20261220_202933_195919\\torchvision_resnet18_counters.csv",
+  "counter_errors": [],
+  "note": "Temporary model state only; system-wide counters and 64-batch interval timings."
+}

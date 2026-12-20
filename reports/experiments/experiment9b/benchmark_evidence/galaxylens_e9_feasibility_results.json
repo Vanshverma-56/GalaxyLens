@@ -1,0 +1,476 @@
+[
+  {
+    "architecture": "torchvision_resnet18",
+    "workers": 0,
+    "persistent_workers": false,
+    "prefetch_factor": null,
+    "pin_memory": true,
+    "sync_loss_item": true,
+    "startup_seconds_first_batch": 0.15590900000097463,
+    "runs": [
+      {
+        "seconds": 3.1383857000000717,
+        "images_per_second": 163.14119708103064,
+        "data_wait_seconds": 1.979139099992608,
+        "gpu_compute_seconds": 1.1256583862304688
+      },
+      {
+        "seconds": 3.2137607999975444,
+        "images_per_second": 159.31490607527206,
+        "data_wait_seconds": 2.0531862000025285,
+        "gpu_compute_seconds": 1.1286926651000977
+      }
+    ],
+    "gpu_peak_allocated_bytes": 937382400,
+    "gpu_peak_reserved_bytes": 1222639616,
+    "peak_system_used_bytes": 13037809664,
+    "peak_sum_process_working_sets_bytes": 1475698688,
+    "mean_system_cpu_pct": 51.343426976311946,
+    "gpu_utilization_pct_samples": [
+      16.0,
+      34.0,
+      72.0,
+      76.0,
+      44.0,
+      45.0,
+      68.0,
+      75.0,
+      13.0
+    ],
+    "gpu_temperature_c_samples": [
+      53.0,
+      54.0,
+      59.0,
+      60.0,
+      56.0,
+      55.0,
+      60.0,
+      60.0,
+      56.0
+    ],
+    "paging": "not measured during benchmark"
+  },
+  {
+    "architecture": "torchvision_resnet18",
+    "workers": 2,
+    "persistent_workers": true,
+    "prefetch_factor": 2,
+    "pin_memory": true,
+    "sync_loss_item": true,
+    "startup_seconds_first_batch": 7.040044900000794,
+    "runs": [
+      {
+        "seconds": 1.178170000002865,
+        "images_per_second": 434.57226036883895,
+        "data_wait_seconds": 0.03792289999910281,
+        "gpu_compute_seconds": 1.1033759307861328
+      },
+      {
+        "seconds": 1.1751125000009779,
+        "images_per_second": 435.7029646094088,
+        "data_wait_seconds": 0.021036200007074513,
+        "gpu_compute_seconds": 1.1184180908203125
+      }
+    ],
+    "gpu_peak_allocated_bytes": 934498816,
+    "gpu_peak_reserved_bytes": 1241513984,
+    "peak_system_used_bytes": 13937848320,
+    "peak_sum_process_working_sets_bytes": 2729951232,
+    "mean_system_cpu_pct": 37.57457476249604,
+    "gpu_utilization_pct_samples": [
+      40.0,
+      16.0,
+      17.0,
+      17.0,
+      17.0,
+      17.0,
+      15.0,
+      16.0,
+      19.0,
+      97.0,
+      93.0,
+      98.0
+    ],
+    "gpu_temperature_c_samples": [
+      57.0,
+      55.0,
+      55.0,
+      54.0,
+      54.0,
+      54.0,
+      54.0,
+      54.0,
+      54.0,
+      62.0,
+      62.0,
+      62.0
+    ],
+    "paging": "not measured during benchmark"
+  },
+  {
+    "architecture": "torchvision_resnet18",
+    "workers": 4,
+    "persistent_workers": true,
+    "prefetch_factor": 2,
+    "pin_memory": true,
+    "sync_loss_item": true,
+    "startup_seconds_first_batch": 14.16604979999829,
+    "runs": [
+      {
+        "seconds": 1.1419959000013478,
+        "images_per_second": 448.33786180790645,
+        "data_wait_seconds": 0.010658599996531848,
+        "gpu_compute_seconds": 1.0937670974731446
+      },
+      {
+        "seconds": 1.1487230000020645,
+        "images_per_second": 445.71232577312355,
+        "data_wait_seconds": 0.004982499998732237,
+        "gpu_compute_seconds": 1.1086811447143554
+      }
+    ],
+    "gpu_peak_allocated_bytes": 934498816,
+    "gpu_peak_reserved_bytes": 1241513984,
+    "peak_system_used_bytes": 14654455808,
+    "peak_sum_process_working_sets_bytes": 4069539840,
+    "mean_system_cpu_pct": 38.39734674438622,
+    "gpu_utilization_pct_samples": [
+      12.0,
+      10.0,
+      14.0,
+      13.0,
+      14.0,
+      15.0,
+      14.0,
+      14.0,
+      15.0,
+      16.0,
+      15.0,
+      15.0,
+      15.0,
+      13.0,
+      18.0,
+      16.0,
+      15.0,
+      98.0,
+      98.0,
+      98.0
+    ],
+    "gpu_temperature_c_samples": [
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      54.0,
+      54.0,
+      55.0,
+      54.0,
+      55.0,
+      55.0,
+      54.0,
+      54.0,
+      54.0,
+      54.0,
+      54.0,
+      62.0,
+      64.0,
+      64.0
+    ],
+    "paging": "not measured during benchmark"
+  },
+  {
+    "architecture": "spatial_region_resnet18",
+    "workers": 0,
+    "persistent_workers": false,
+    "prefetch_factor": null,
+    "pin_memory": true,
+    "sync_loss_item": true,
+    "startup_seconds_first_batch": 0.14845659999991767,
+    "runs": [
+      {
+        "seconds": 3.2166753000019526,
+        "images_per_second": 159.17055725198287,
+        "data_wait_seconds": 2.0591753000007884,
+        "gpu_compute_seconds": 1.124168960571289
+      },
+      {
+        "seconds": 3.1886030999994546,
+        "images_per_second": 160.57188177483977,
+        "data_wait_seconds": 2.0216216999942844,
+        "gpu_compute_seconds": 1.1343674507141113
+      }
+    ],
+    "gpu_peak_allocated_bytes": 939975168,
+    "gpu_peak_reserved_bytes": 1249902592,
+    "peak_system_used_bytes": 13029769216,
+    "peak_sum_process_working_sets_bytes": 1893859328,
+    "mean_system_cpu_pct": 54.56620730191185,
+    "gpu_utilization_pct_samples": [
+      16.0,
+      46.0,
+      29.0,
+      44.0,
+      35.0,
+      34.0,
+      70.0,
+      46.0,
+      15.0
+    ],
+    "gpu_temperature_c_samples": [
+      55.0,
+      58.0,
+      57.0,
+      56.0,
+      56.0,
+      57.0,
+      62.0,
+      58.0,
+      58.0
+    ],
+    "paging": "not measured during benchmark"
+  },
+  {
+    "architecture": "spatial_region_resnet18",
+    "workers": 2,
+    "persistent_workers": true,
+    "prefetch_factor": 2,
+    "pin_memory": true,
+    "sync_loss_item": true,
+    "startup_seconds_first_batch": 6.756611899996642,
+    "runs": [
+      {
+        "seconds": 1.1764144000007946,
+        "images_per_second": 435.22078614445235,
+        "data_wait_seconds": 0.016297900005156407,
+        "gpu_compute_seconds": 1.1266097030639648
+      },
+      {
+        "seconds": 1.1634898999982397,
+        "images_per_second": 440.0553885347648,
+        "data_wait_seconds": 0.004932199997710995,
+        "gpu_compute_seconds": 1.1232786712646485
+      }
+    ],
+    "gpu_peak_allocated_bytes": 939975168,
+    "gpu_peak_reserved_bytes": 1249902592,
+    "peak_system_used_bytes": 13926883328,
+    "peak_sum_process_working_sets_bytes": 3129040896,
+    "mean_system_cpu_pct": 36.613267154643594,
+    "gpu_utilization_pct_samples": [
+      14.0,
+      12.0,
+      15.0,
+      16.0,
+      14.0,
+      14.0,
+      15.0,
+      14.0,
+      71.0,
+      98.0,
+      98.0
+    ],
+    "gpu_temperature_c_samples": [
+      56.0,
+      56.0,
+      56.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      59.0,
+      64.0,
+      64.0
+    ],
+    "paging": "not measured during benchmark"
+  },
+  {
+    "architecture": "spatial_region_resnet18",
+    "workers": 4,
+    "persistent_workers": true,
+    "prefetch_factor": 2,
+    "pin_memory": true,
+    "sync_loss_item": true,
+    "startup_seconds_first_batch": 13.65378469999996,
+    "runs": [
+      {
+        "seconds": 1.1623960999968403,
+        "images_per_second": 440.469475079443,
+        "data_wait_seconds": 0.004653699998016236,
+        "gpu_compute_seconds": 1.1207219543457032
+      },
+      {
+        "seconds": 1.175873899999715,
+        "images_per_second": 435.4208389182923,
+        "data_wait_seconds": 0.004851599995163269,
+        "gpu_compute_seconds": 1.1363680877685547
+      }
+    ],
+    "gpu_peak_allocated_bytes": 939975168,
+    "gpu_peak_reserved_bytes": 1249902592,
+    "peak_system_used_bytes": 14718988288,
+    "peak_sum_process_working_sets_bytes": 4341678080,
+    "mean_system_cpu_pct": 35.68253652878958,
+    "gpu_utilization_pct_samples": [
+      14.0,
+      13.0,
+      14.0,
+      14.0,
+      12.0,
+      15.0,
+      14.0,
+      14.0,
+      12.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      13.0,
+      14.0,
+      14.0,
+      14.0,
+      97.0,
+      98.0,
+      97.0
+    ],
+    "gpu_temperature_c_samples": [
+      57.0,
+      56.0,
+      56.0,
+      56.0,
+      56.0,
+      56.0,
+      55.0,
+      56.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      55.0,
+      64.0,
+      64.0,
+      63.0
+    ],
+    "paging": "not measured during benchmark"
+  },
+  {
+    "architecture": "torchvision_resnet18",
+    "workers": 2,
+    "persistent_workers": true,
+    "prefetch_factor": 2,
+    "pin_memory": false,
+    "sync_loss_item": true,
+    "startup_seconds_first_batch": 6.819221200003085,
+    "runs": [
+      {
+        "seconds": 1.25746319999962,
+        "images_per_second": 407.16897321540284,
+        "data_wait_seconds": 0.03631499999028165,
+        "gpu_compute_seconds": 1.0881615600585937
+      },
+      {
+        "seconds": 1.2963435000019672,
+        "images_per_second": 394.95704649209335,
+        "data_wait_seconds": 0.04771529999925406,
+        "gpu_compute_seconds": 1.0964915542602538
+      }
+    ],
+    "gpu_peak_allocated_bytes": 934498816,
+    "gpu_peak_reserved_bytes": 1241513984,
+    "peak_system_used_bytes": 13845590016,
+    "peak_sum_process_working_sets_bytes": 3157876736,
+    "mean_system_cpu_pct": 37.16617842424908,
+    "gpu_utilization_pct_samples": [
+      13.0,
+      16.0,
+      13.0,
+      14.0,
+      15.0,
+      15.0,
+      14.0,
+      14.0,
+      17.0,
+      92.0,
+      93.0,
+      86.0
+    ],
+    "gpu_temperature_c_samples": [
+      56.0,
+      56.0,
+      56.0,
+      55.0,
+      55.0,
+      56.0,
+      55.0,
+      55.0,
+      55.0,
+      63.0,
+      63.0,
+      64.0
+    ],
+    "paging": "not measured during benchmark"
+  },
+  {
+    "architecture": "torchvision_resnet18",
+    "workers": 2,
+    "persistent_workers": true,
+    "prefetch_factor": 2,
+    "pin_memory": true,
+    "sync_loss_item": false,
+    "startup_seconds_first_batch": 6.925793200000044,
+    "runs": [
+      {
+        "seconds": 1.1410726999965846,
+        "images_per_second": 448.700595502401,
+        "data_wait_seconds": 0.7361232000002929,
+        "gpu_compute_seconds": 1.109295753479004
+      },
+      {
+        "seconds": 1.1345514000022376,
+        "images_per_second": 451.2796864020354,
+        "data_wait_seconds": 0.2534455999957572,
+        "gpu_compute_seconds": 1.1072949981689453
+      }
+    ],
+    "gpu_peak_allocated_bytes": 934498816,
+    "gpu_peak_reserved_bytes": 1241513984,
+    "peak_system_used_bytes": 13729718272,
+    "peak_sum_process_working_sets_bytes": 3118116864,
+    "mean_system_cpu_pct": 35.99009313247641,
+    "gpu_utilization_pct_samples": [
+      10.0,
+      19.0,
+      16.0,
+      15.0,
+      14.0,
+      18.0,
+      15.0,
+      16.0,
+      16.0,
+      97.0,
+      99.0,
+      99.0
+    ],
+    "gpu_temperature_c_samples": [
+      56.0,
+      56.0,
+      56.0,
+      56.0,
+      55.0,
+      56.0,
+      56.0,
+      56.0,
+      56.0,
+      63.0,
+      65.0,
+      65.0
+    ],
+    "paging": "not measured during benchmark"
+  }
+]

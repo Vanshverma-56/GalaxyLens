@@ -1,0 +1,22 @@
+# Sustained real-cache feasibility audit
+
+The original JSON and counter CSV records are preserved in `raw/`; `preservation_manifest.json` verifies these copies, reconstructed metadata and post-run source snapshots. The metadata's environment was observed after execution; no separate sustained console transcript was found. The test used training-split indices only, temporary model state, four workers and quality augmentation. It did not create production checkpoints.
+
+The working copy of `docs/experiment9b_protocol.md` was updated after its snapshot to record this audit, so its current hash intentionally differs from the preserved post-run snapshot. The raw records and preserved copies remain unchanged.
+
+Each architecture ran four warmup batches followed by 512 measured batches in eight intervals. In each, the epoch boundary produced one 12-image batch rather than 32, so the measured total is **16,364**, not 16,384, image presentations. Summing the original full-precision interval durations and dividing total images by that sum gives:
+
+| Model | Images | Sum of measured interval seconds | Aggregate images/s |
+|---|---:|---:|---:|
+| Baseline | 16364 | 37.6991459999953815 | 434.0681881759869240519955225 |
+| SRF | 16364 | 34.8272054999979445 | 469.8625618986560894900391215 |
+
+These calculations treat recorded decimal values as exact representations of the source measurements; they do not imply the timers have that physical precision. Baseline interval throughput spans 403.95202117645266–482.6907406787013 images/s; SRF spans 448.87664635106154–475.1816322624725. The low seventh interval includes the partial batch and sampler-epoch transition. The last versus first interval changed +7.302389698564453% for baseline and −1.1698331465446849% for SRF; this is descriptive and does not establish a causal trend. All saved interval losses are finite.
+
+During the measured intervals, available system RAM reached minimums of 1,284 MiB for baseline and 1,133 MiB for SRF. Baseline system-wide page inputs averaged 20,914.653055888888 pages/s, median 22,738.511106 and maximum 31,728.737726; disk reads averaged 85,651,519.38981366 bytes/s, maximum 129,896,293.563913, with maximum sampled average read latency 0.002231 seconds. SRF page inputs averaged 325.27919196 pages/s, median 9.882334 and maximum 4,479.302933; disk reads averaged 1,449,965.42719924 bytes/s and peaked at 18,465,462.484046, with maximum sampled average read latency 0.007606 seconds. These counters are system-wide and cannot attribute reads to this process. Windows hard page faults can read memory-mapped files as well as pagefiles; they do not by themselves prove pagefile thrashing or a low-memory cause. See [Microsoft's counter guidance](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/how-to-determine-the-appropriate-page-file-size-for-64-bit-versions-of-windows).
+
+Peak system RAM used was 14.069194793701172/14.203853607177734 GiB for baseline/SRF; peak summed process working sets were 6.82574462890625/7.067546844482422 GiB and can double-count shared pages. GPU allocated peaks were 937383424/939976192 bytes and reserved peaks 1222639616/1249902592 bytes. In measured-window samples, GPU utilization averaged 91.66666666666667%/96.25641025641026% and temperature ranged 55–70°C/63–74°C. Samples are discrete and system-wide, not continuous traces.
+
+The sustained test completed with finite losses, no reported counter errors or out-of-memory failure, and no evident continuing throughput decline. The approximately 1.1–1.25 GiB minimum free-memory margin and high baseline disk-backed page input are material operational risks: limit competing applications and monitor memory, disk and GPU during production. The evidence does not establish that pagefile thrashing occurred. This is roughly one epoch per model, not a proof of stability over twelve sequential multi-epoch runs.
+
+For context, the short real-cache four-worker rates were 488.78210074849466/476.5314171635229 images/s for baseline/SRF; the sustained aggregates are lower. The earlier synthetic four-worker repetitions averaged about 463.5/517.2 images/s; they used in-memory synthetic images and a randomly initialized model. Interrupted Experiment 9's original zero-worker baseline epochs ranged from about 40.2 to 69.1 images/s under different workload and system conditions. These are contextual observations, not controlled speedup estimates.

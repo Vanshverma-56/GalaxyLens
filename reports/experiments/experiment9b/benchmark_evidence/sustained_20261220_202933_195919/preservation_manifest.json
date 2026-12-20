@@ -1,0 +1,97 @@
+{
+  "type": "experiment9b sustained feasibility evidence",
+  "source_directory": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_sustained\\20261220_202933_195919",
+  "copies": [
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_sustained\\20261220_202933_195919\\spatial_region_resnet18.json",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\raw\\spatial_region_resnet18.json",
+      "size_bytes": 23683,
+      "sha256": "eba49c55f1ffd840843134c4c4a74ed0d274481f46d0aa8920fbc8a86e2f5f15"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_sustained\\20261220_202933_195919\\spatial_region_resnet18_counters.csv",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\raw\\spatial_region_resnet18_counters.csv",
+      "size_bytes": 2987,
+      "sha256": "e655b2c5d33be371ae4be2cb370cddb3f46ea11d04b62e107d3c1ca71c4b50be"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_sustained\\20261220_202933_195919\\torchvision_resnet18.json",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\raw\\torchvision_resnet18.json",
+      "size_bytes": 24573,
+      "sha256": "b91df2e43da33073f0be913e890b4c7acf2eed4fdc05f59b5dd3acd8a27ff9b7"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\data\\cache\\verification\\experiment9b_sustained\\20261220_202933_195919\\torchvision_resnet18_counters.csv",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\raw\\torchvision_resnet18_counters.csv",
+      "size_bytes": 3279,
+      "sha256": "03c0a85773f718816245941e76ac288c31c151249796ef919d5b59f26a59739c"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\experiment9b_sustained.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\scripts\\experiment9b_sustained.py",
+      "size_bytes": 7945,
+      "sha256": "d5eda915eb9839c6e98252ebcf51dbcb35da05c86c1749e0792ae7c54375ec3b"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\run_experiment9b_sustained.ps1",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\scripts\\run_experiment9b_sustained.ps1",
+      "size_bytes": 886,
+      "sha256": "c64151b90da5172a33c41b3cf2073c699df18bb5880da845ef74723b569c8c9a"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\experiment9b_data.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\scripts\\experiment9b_data.py",
+      "size_bytes": 3477,
+      "sha256": "00e62c9cf518534096d7b0256a2c5378149f6820c89b09356c1cc66755550030"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\scripts\\experiment9b_train.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\scripts\\experiment9b_train.py",
+      "size_bytes": 10254,
+      "sha256": "7bd03bee31ec57ac22f41aabf140963277b96ddc0e5aea2ba318f4a08fb29255"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\data.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\src\\galaxylens\\data.py",
+      "size_bytes": 4196,
+      "sha256": "7ac053dc3bf30eee56b3f9ab81d1280c378cae15f751bdead62a333bbb55fff0"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\model.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\src\\galaxylens\\model.py",
+      "size_bytes": 3839,
+      "sha256": "c521b3c82e6abda1a4a1a09492032a3a8fe5ca400e8cd4cf0e3327ba022eed4c"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\spatial_region_model.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\src\\galaxylens\\spatial_region_model.py",
+      "size_bytes": 3576,
+      "sha256": "e7088c45d7e8d5f8d3152c595f878a378b1262d73fcace7e6d3ed5ab4ab2c164"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\src\\galaxylens\\transforms.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\src\\galaxylens\\transforms.py",
+      "size_bytes": 3326,
+      "sha256": "5315962b3c15a5eef3785b589b7c2805f7e795a09c9a67f6a2ad65b69eef538d"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\galaxylens_e9_feasibility.py",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\reports\\experiments\\experiment9b\\benchmark_evidence\\galaxylens_e9_feasibility.py",
+      "size_bytes": 5996,
+      "sha256": "97a217ef0ad14977fd350913c89610890e30542bcd66b074da761e437e1f8fc6"
+    },
+    {
+      "source": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\docs\\experiment9b_protocol.md",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\source_snapshot\\docs\\experiment9b_protocol.md",
+      "size_bytes": 6649,
+      "sha256": "77ea9efdc016e3743e53bc848b9df4629f0d8803ed9d73d62b79cb0644a1413f"
+    },
+    {
+      "source": "generated post-run metadata",
+      "destination": "C:\\Users\\VANSH\\OneDrive\\Documents\\galaxylens\\reports\\experiments\\experiment9b\\benchmark_evidence\\sustained_20261220_202933_195919\\metadata_observed_after_run.json",
+      "size_bytes": 1059,
+      "sha256": "d4712a551a8ca81c409ac008f18fce4fde1f379e51daa4cbb3f4c752f362b97c"
+    }
+  ],
+  "note": "Post-run snapshots; no claim of OneDrive cloud synchronization."
+}

@@ -1,0 +1,37 @@
+{
+  "description": "Configuration reconstructed from preserved executed-source snapshot; environment observed after the run, not a full in-run capture.",
+  "source_snapshot": "source_snapshot/scripts/experiment9b_feasibility.py",
+  "seed": 42,
+  "architectures": [
+    "torchvision_resnet18",
+    "spatial_region_resnet18"
+  ],
+  "split": "train",
+  "quality_augmentation": true,
+  "batch_size": 32,
+  "warmup_batches": 4,
+  "measured_batches": 24,
+  "workers": [
+    2,
+    4
+  ],
+  "persistent_workers": true,
+  "prefetch_factor": 2,
+  "pin_memory": true,
+  "non_blocking": true,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "mixed_precision": false,
+  "pretrained": true,
+  "rng_protocol_source": "source_snapshot/scripts/experiment9b_data.py",
+  "observed_after_run": {
+    "timestamp_local": "2026-12-20T20:24:50.938304",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  }
+}

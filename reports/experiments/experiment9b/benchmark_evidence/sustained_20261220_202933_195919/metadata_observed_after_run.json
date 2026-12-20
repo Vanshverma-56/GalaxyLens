@@ -1,0 +1,32 @@
+{
+  "description": "Configuration reconstructed from saved result records and post-run source snapshots; environment observed after run, not independently measured during it.",
+  "split": "train",
+  "workers": 4,
+  "prefetch_factor": 2,
+  "persistent_workers": true,
+  "pin_memory": true,
+  "non_blocking": true,
+  "seed": 42,
+  "quality_augmentation": true,
+  "batch_size": 32,
+  "precision": "float32",
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "pretrained": true,
+  "warmup_batches": 4,
+  "measured_batches": 512,
+  "architectures": [
+    "torchvision_resnet18",
+    "spatial_region_resnet18"
+  ],
+  "post_run_environment": {
+    "observed_local": "2026-12-20T20:36:59.440358",
+    "python": "3.11.9",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  },
+  "note": "No separate console transcript found in the sustained result directory. JSON includes timestamped samples and interval records."
+}

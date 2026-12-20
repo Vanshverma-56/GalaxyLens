@@ -1,0 +1,134 @@
+{
+  "architecture": "torchvision_resnet18",
+  "workers": 2,
+  "split": "train",
+  "training_batches": 28,
+  "measured_batches": 24,
+  "startup_seconds": 6.391373099999328,
+  "seconds": 2.152775400001701,
+  "images_per_second": 356.74878113127505,
+  "data_wait_seconds": 1.699047399997653,
+  "gpu_seconds": 1.5680019683837891,
+  "mean_loss": 1.632174327969551,
+  "gpu_peak_allocated_bytes": 937383424,
+  "gpu_peak_reserved_bytes": 1222639616,
+  "resource_samples": [
+    [
+      8914370560,
+      794017792,
+      null,
+      [
+        4.0,
+        48.0
+      ]
+    ],
+    [
+      9238724608,
+      794849280,
+      20.24202420242024,
+      [
+        0.0,
+        49.0
+      ]
+    ],
+    [
+      9271181312,
+      794894336,
+      15.393386545039911,
+      [
+        0.0,
+        49.0
+      ]
+    ],
+    [
+      9357361152,
+      794910720,
+      15.8675799086758,
+      [
+        0.0,
+        49.0
+      ]
+    ],
+    [
+      9586507776,
+      794918912,
+      15.446224256292906,
+      [
+        0.0,
+        49.0
+      ]
+    ],
+    [
+      9690222592,
+      794918912,
+      16.666666666666664,
+      [
+        0.0,
+        49.0
+      ]
+    ],
+    [
+      9716105216,
+      794923008,
+      23.448275862068968,
+      [
+        0.0,
+        49.0
+      ]
+    ],
+    [
+      9763991552,
+      794923008,
+      16.781609195402304,
+      [
+        0.0,
+        49.0
+      ]
+    ],
+    [
+      10290831360,
+      2481602560,
+      21.64009111617312,
+      [
+        5.0,
+        49.0
+      ]
+    ],
+    [
+      10714112000,
+      2902900736,
+      26.363636363636367,
+      [
+        38.0,
+        51.0
+      ]
+    ],
+    [
+      10743619584,
+      2940858368,
+      26.042841037204056,
+      [
+        46.0,
+        53.0
+      ]
+    ],
+    [
+      10802819072,
+      2999799808,
+      23.820224719101123,
+      [
+        65.0,
+        56.0
+      ]
+    ]
+  ],
+  "resource_sample_format": [
+    "system_used_bytes",
+    "summed_process_working_sets_bytes",
+    "system_cpu_percent",
+    "gpu_utilization_percent_and_temperature_c"
+  ],
+  "counter_file": "data\\cache\\verification\\experiment9b_feasibility\\20261220_200752_273684\\torchvision_resnet18_2_counters.csv",
+  "counter_exit_code": 0,
+  "counter_note": "System-wide 30-second capture includes startup/idle; absent data or nonzero/empty exit means unavailable."
+}
