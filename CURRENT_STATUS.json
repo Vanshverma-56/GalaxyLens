@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "dataset_downloaded_in_colab": true,
   "sha256_verified": true,
   "dataset_samples": 17736,
@@ -28,6 +28,26 @@
   "historical_test_previously_examined": true,
   "baseline_reproducibility_report": "docs/baseline_reproducibility.md",
   "missing_historical_checkpoints": 6,
+  "experiment8b": {
+    "state": "completed_validation_only_scientific_audit",
+    "report": "reports/experiments/experiment8b/README.md",
+    "figures": "reports/experiments/experiment8b/figures/",
+    "seeds_including_experiment8": [42, 43, 44],
+    "test_evaluation_in_saved_records": false,
+    "selected_clean_macro_f1_mean": {
+      "baseline": 0.8013017642195756,
+      "global_control": 0.7970388412318213,
+      "spatial_region": 0.8001857881873671
+    },
+    "mean_corrupted_macro_f1": {
+      "baseline": 0.7337195051902098,
+      "global_control": 0.7142806660091507,
+      "spatial_region": 0.7538846686272616
+    },
+    "independent_numeric_audit_corrected_count": 46664,
+    "cloud_backup_synchronization_verified": false,
+    "limitations": "Three exploratory seeds; eight ablation resource records missing; two logs without terminal timestamps; test previously examined; no significance claim."
+  },
   "experiment8": {
     "state": "completed_validation_only",
     "report": "reports\\experiments\\experiment8\\README.md",

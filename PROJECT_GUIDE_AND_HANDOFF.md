@@ -1,5 +1,11 @@
 # GalaxyLens-Robust — Live Handoff (updated 24 October 2026)
 
+## Current update — Experiment 8B scientific audit
+
+Experiment 8 seed 42 and Experiment 8B seeds 43/44 are complete on the frozen validation split. No Experiment 8B test evaluation appears in the saved records; the test split was examined historically and is not an untouched final holdout. The [research report](reports/experiments/experiment8b/README.md) records the matched protocol, selection/stopping audit, full seed-level results, limitations and Experiment 9 recommendation. Mean clean macro F1 (baseline/global/SRF) is 0.801302/0.797039/0.800186; mean across 12 corruptions is 0.733720/0.714281/0.753885. SRF's corruption advantage reverses on seed 43, and seed-42 global control exhibits severe-resolution collapse. Central-region zeroing reduces SRF macro F1 for all three seeds, but is a distribution-shifting intervention and does not prove causality.
+
+The split file SHA-256 remains `050566a52760d19d8656d5f78244a7d6b8293ac00ab2412e78089050a982e5e5`. Consolidated full-precision records and original JSON are under `reports/experiments/experiment8b/`; generated PNG/SVG figures are reproducible with `scripts/visualize_experiment8b.py`. The initial independent audit's count of 3 is corrected to 46,664 in `consolidated/independent_audit_correction.json`. Eight ablation resource entries are unavailable, two execution logs lack final timestamps, and local backup cloud synchronization is unverified. The historical Experiment 8 feasibility note in `consolidated/environment.json` records an earlier validation-subset timing deviation. Recommendation: test matched image-quality augmentation in a prespecified controlled follow-up; Experiment 9 has not been implemented.
+
 The original October 2026 handoff below is retained as historical context. Current local reproducibility and Experiment 8 status appear at the end of this file.
 
 ## What has actually been completed

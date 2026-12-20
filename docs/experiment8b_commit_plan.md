@@ -1,0 +1,157 @@
+# Proposed Experiment 8B commit grouping
+
+Review only; no commits have been created. Exact paths below exclude ignored datasets, weights, virtual environments and raw transcripts. Apply in order. The report links to consolidated data and original JSON, so it is placed last.
+
+## 1. Experiment 8B runner and tests
+
+- `docs/experiment8b_plan.md`
+- `scripts/experiment8b.py`
+- `scripts/experiment8b_ablation.py`
+- `scripts/run_experiment8b.ps1`
+- `tests/test_experiment8b.py`
+
+## 2. Original experiment records
+
+- `reports/experiments/experiment8b/comparison.json`
+- `reports/experiments/experiment8b/seed_43/baseline/config.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_01.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_02.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_03.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_04.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_05.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_06.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_07.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_08.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_09.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_10.json`
+- `reports/experiments/experiment8b/seed_43/baseline/epoch_11.json`
+- `reports/experiments/experiment8b/seed_43/baseline/summary.json`
+- `reports/experiments/experiment8b/seed_43/baseline/validation_robustness.json`
+- `reports/experiments/experiment8b/seed_43/global_control/config.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_01.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_02.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_03.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_04.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_05.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_06.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_07.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_08.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_09.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_10.json`
+- `reports/experiments/experiment8b/seed_43/global_control/epoch_11.json`
+- `reports/experiments/experiment8b/seed_43/global_control/summary.json`
+- `reports/experiments/experiment8b/seed_43/global_control/validation_robustness.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/config.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_01.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_02.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_03.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_04.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_05.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_06.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_07.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_08.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_09.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_10.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/epoch_11.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/regional_ablation.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/summary.json`
+- `reports/experiments/experiment8b/seed_43/spatial_region/validation_robustness.json`
+- `reports/experiments/experiment8b/seed_44/baseline/config.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_01.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_02.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_03.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_04.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_05.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_06.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_07.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_08.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_09.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_10.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_11.json`
+- `reports/experiments/experiment8b/seed_44/baseline/epoch_12.json`
+- `reports/experiments/experiment8b/seed_44/baseline/summary.json`
+- `reports/experiments/experiment8b/seed_44/baseline/validation_robustness.json`
+- `reports/experiments/experiment8b/seed_44/global_control/config.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_01.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_02.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_03.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_04.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_05.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_06.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_07.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_08.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_09.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_10.json`
+- `reports/experiments/experiment8b/seed_44/global_control/epoch_11.json`
+- `reports/experiments/experiment8b/seed_44/global_control/summary.json`
+- `reports/experiments/experiment8b/seed_44/global_control/validation_robustness.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/config.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_01.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_02.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_03.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_04.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_05.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_06.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_07.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_08.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_09.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_10.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_11.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/epoch_12.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/regional_ablation.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/summary.json`
+- `reports/experiments/experiment8b/seed_44/spatial_region/validation_robustness.json`
+
+## 3. Numerical preservation and verification
+
+- `.gitignore`
+- `reports/experiments/experiment8b/consolidated/DATA_DICTIONARY.md`
+- `reports/experiments/experiment8b/consolidated/all_epoch_metrics.csv`
+- `reports/experiments/experiment8b/consolidated/all_numeric_values.csv`
+- `reports/experiments/experiment8b/consolidated/checkpoint_manifest.json`
+- `reports/experiments/experiment8b/consolidated/computational_efficiency.csv`
+- `reports/experiments/experiment8b/consolidated/confusion_matrices.csv`
+- `reports/experiments/experiment8b/consolidated/environment.json`
+- `reports/experiments/experiment8b/consolidated/execution_logs.csv`
+- `reports/experiments/experiment8b/consolidated/independent_audit.json`
+- `reports/experiments/experiment8b/consolidated/independent_audit_correction.json`
+- `reports/experiments/experiment8b/consolidated/multiseed_statistics.csv`
+- `reports/experiments/experiment8b/consolidated/paired_comparisons.csv`
+- `reports/experiments/experiment8b/consolidated/per_class_metrics.csv`
+- `reports/experiments/experiment8b/consolidated/prediction_distributions.csv`
+- `reports/experiments/experiment8b/consolidated/regional_ablation_metrics.csv`
+- `reports/experiments/experiment8b/consolidated/robustness_metrics.csv`
+- `reports/experiments/experiment8b/consolidated/selected_checkpoint_metrics.csv`
+- `reports/experiments/experiment8b/consolidated/source_manifest.json`
+- `reports/experiments/experiment8b/consolidated/verification_report.json`
+- `scripts/consolidate_experiment8b.py`
+- `tests/test_consolidate_experiment8b.py`
+
+## 4. Scientific audit, visualizations and handoff
+
+- `CURRENT_STATUS.json`
+- `PROJECT_GUIDE_AND_HANDOFF.md`
+- `README.md`
+- `docs/experiment8b_commit_plan.md`
+- `reports/experiments/experiment8b/README.md`
+- `reports/experiments/experiment8b/figures/clean_multiseed.png`
+- `reports/experiments/experiment8b/figures/clean_multiseed.svg`
+- `reports/experiments/experiment8b/figures/computational_efficiency.png`
+- `reports/experiments/experiment8b/figures/computational_efficiency.svg`
+- `reports/experiments/experiment8b/figures/loss_curves.png`
+- `reports/experiments/experiment8b/figures/loss_curves.svg`
+- `reports/experiments/experiment8b/figures/mean_corrupted_f1.png`
+- `reports/experiments/experiment8b/figures/mean_corrupted_f1.svg`
+- `reports/experiments/experiment8b/figures/parameter_performance.png`
+- `reports/experiments/experiment8b/figures/parameter_performance.svg`
+- `reports/experiments/experiment8b/figures/per_class_f1.png`
+- `reports/experiments/experiment8b/figures/per_class_f1.svg`
+- `reports/experiments/experiment8b/figures/regional_ablation.png`
+- `reports/experiments/experiment8b/figures/regional_ablation.svg`
+- `reports/experiments/experiment8b/figures/resolution3_predictions.png`
+- `reports/experiments/experiment8b/figures/resolution3_predictions.svg`
+- `reports/experiments/experiment8b/figures/robustness_curves.png`
+- `reports/experiments/experiment8b/figures/robustness_curves.svg`
+- `reports/experiments/experiment8b/figures/validation_curves.png`
+- `reports/experiments/experiment8b/figures/validation_curves.svg`
+- `scripts/visualize_experiment8b.py`
