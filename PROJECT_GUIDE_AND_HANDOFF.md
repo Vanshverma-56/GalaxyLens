@@ -1,5 +1,13 @@
 # GalaxyLens-Robust — Live Handoff (updated 24 October 2026)
 
+## Current update - Experiment 11 multi-seed and ensemble results
+
+All three EfficientNet seeds and the 18-configuration multi-seed ensemble evaluation are complete. The three-EfficientNet ensemble with four rotations obtained 87.3732% accuracy and 85.0551% macro F1 on the repeatedly examined validation split; this is exploratory, not an independent holdout result. The three single-model seeds exceeded their corresponding augmented 9B baseline and SRF controls on clean macro F1, without establishing statistical significance or an architecture-only effect. See [Experiment 11 report](reports/experiments/experiment11/SCIENTIFIC_REPORT.md) and its full-precision source records. Local backup `C:\Users\VANSH\OneDrive\Documents\GalaxyLens_Checkpoint_Backup\experiment11_reporting_20261221` supplements the earlier verified checkpoint backups; cloud synchronization remains unverified.
+
+## Earlier update - Experiment 11 pilot
+
+The seed-42 EfficientNet-B0 pilot completed 12 epochs; its macro-F1-selected epoch 8 reached 84.6110% accuracy and 82.4442% macro F1. In the subsequent exploratory ensemble evaluation, EfficientNet plus seed-42 SRF with eight views reached 86.5840% accuracy and 84.2570% macro F1. Validation has been examined repeatedly; these are not independent holdout results. The two-model ensemble is not matched to Experiment 10's three-model SRF ensemble. Seeds 43 and 44 subsequently completed; see `docs/experiment11_multiseed_protocol.md`. The pilot backup is `C:\Users\VANSH\OneDrive\Documents\GalaxyLens_Checkpoint_Backup\experiment11_pilot_20261221` and the verified ensemble backup is `C:\Users\VANSH\OneDrive\Documents\GalaxyLens_Checkpoint_Backup\experiment11_ensemble_20261221`; cloud synchronization is unverified.
+
 ## Current update - Experiment 10 completed
 
 All 27 ensemble and test-time view configurations produced predictions for all 1,774 frozen validation images. The eight-view SRF ensemble achieved 86.1894% accuracy and 83.9455% macro F1; the ordinary all-six ensemble achieved 85.8512% and 83.4849%. These are exploratory results on repeatedly examined validation data, not independent external validation. The historical test set has also been examined. See [Experiment 10 report](reports/experiments/experiment10/SCIENTIFIC_REPORT.md) and full-precision [results](reports/experiments/experiment10/results.json). The intended verified local backup is `C:\Users\VANSH\OneDrive\Documents\GalaxyLens_Checkpoint_Backup\experiment10_results_20261221_final`; OneDrive cloud synchronization is unverified.

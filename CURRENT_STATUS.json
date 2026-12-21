@@ -132,5 +132,34 @@
     "cloud_backup_synchronization_verified": false,
     "test_evaluated": false,
     "validation_repeatedly_examined": true
+  },
+  "experiment11": {
+    "pilot_state": "completed_exploratory_validation",
+    "pilot_seed": 42,
+    "selected_epoch": 8,
+    "accuracy": 0.8461104847801578,
+    "macro_f1": 0.8244419321367447,
+    "ensemble_state": "completed_exploratory_validation",
+    "best_ensemble": "efficientnet_srf_dihedral8",
+    "ensemble_accuracy": 0.8658399098083427,
+    "ensemble_macro_f1": 0.8425699236792672,
+    "additional_seeds": [
+      43,
+      44
+    ],
+    "additional_seeds_state": "completed_exploratory_validation",
+    "multiseed_ensemble_state": "completed_exploratory_validation",
+    "multiseed_best_ensemble": "efficientnet_three_rotations4",
+    "multiseed_best_accuracy": 0.8737316798196166,
+    "multiseed_best_macro_f1": 0.8505506595417641,
+    "scientific_report": "reports/experiments/experiment11/SCIENTIFIC_REPORT.md",
+    "multiseed_checkpoint_backup": "C:\\Users\\VANSH\\OneDrive\\Documents\\GalaxyLens_Checkpoint_Backup\\experiment11_multiseed_20261221",
+    "reporting_backup": "C:\\Users\\VANSH\\OneDrive\\Documents\\GalaxyLens_Checkpoint_Backup\\experiment11_reporting_20261221",
+    "protocol": "docs/experiment11_multiseed_protocol.md",
+    "pilot_backup": "C:\\Users\\VANSH\\OneDrive\\Documents\\GalaxyLens_Checkpoint_Backup\\experiment11_pilot_20261221",
+    "ensemble_backup": "C:\\Users\\VANSH\\OneDrive\\Documents\\GalaxyLens_Checkpoint_Backup\\experiment11_ensemble_20261221",
+    "cloud_sync_verified": false,
+    "validation_repeatedly_examined": true,
+    "test_evaluated": false
   }
 }

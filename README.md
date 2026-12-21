@@ -41,6 +41,12 @@
 
 <img src="assets/cosmic-divider.svg" width="100%" alt="" />
 
+## Experiment 11 — exploratory EfficientNet ensembles
+
+On the repeatedly examined validation split, an ensemble of three EfficientNet-B0 models with four rotation views reached **87.37% accuracy and 85.06% macro F1**. These are exploratory results, not evidence from an independent holdout or external survey. See the [research report](reports/experiments/experiment11/SCIENTIFIC_REPORT.md) and [figures](reports/experiments/experiment11/figures/). The historical test split has also been examined.
+
+<img src="assets/cosmic-divider.svg" width="100%" alt="" />
+
 ## Experiment 10 — exploratory ensembles and test-time views
 
 On the repeatedly examined frozen validation split, the eight-view SRF ensemble reached 86.1894% accuracy and 83.9455% macro F1; the ordinary all-six ensemble reached 85.8512% and 83.4849%, respectively. All 27 configurations covered all 1,774 validation images. These exploratory comparisons do not establish external generalization; the historical test split is not an untouched holdout. See the [Experiment 10 report](reports/experiments/experiment10/SCIENTIFIC_REPORT.md) and [figures](reports/experiments/experiment10/figures/).
