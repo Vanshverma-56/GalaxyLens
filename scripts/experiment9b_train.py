@@ -14,7 +14,7 @@ import torchvision
 from torch.utils.data import DataLoader
 from galaxylens.labels import CLASS_NAMES
 from galaxylens.metrics import summarize_predictions
-from galaxylens.model import ARCHITECTURES, load_checkpoint
+from galaxylens.model import ARCHITECTURES, load_checkpoint, efficientnet_weights_path
 from galaxylens.transforms import build_transform
 try:
     from scripts.experiment9b_data import EpochSampler, IndexedCacheImages, SeededImages
@@ -25,7 +25,7 @@ except ModuleNotFoundError:
 
 
 def config_for(architecture, seed, quality):
-    return {'protocol':'experiment9b-v1','architecture':architecture,'seed':seed,'quality_augmentation':quality,
+    config = {'protocol':'experiment9b-v1','architecture':architecture,'seed':seed,'quality_augmentation':quality,
             'splits':'data/splits/split_seed42.json','data':'data/raw/Galaxy10_DECals.h5', 'batch_size':32,
             'epochs':12,'patience':4,'lr':0.0003,'weight_decay':0.0001,'pretrained':True,'optimizer':'AdamW',
             'mixed_precision':False,'workers':4,'persistent_workers':True,'prefetch_factor':2,'pin_memory':True,
@@ -34,6 +34,12 @@ def config_for(architecture, seed, quality):
             'normalization':{'mean':[.485,.456,.406],'std':[.229,.224,.225]},'image_size':224,
             'selection':'validation macro F1','quality_policy_sha256':'addb7702774b67b3dcd1b5c3f55742a71e92886a2fe469acdeab83f36ab00a92',
             'python':platform.python_version(),'torch':str(torch.__version__),'torchvision':str(torchvision.__version__)}
+    if architecture == 'torchvision_efficientnet_b0':
+        path = efficientnet_weights_path()
+        config.update(protocol='experiment11-v1', initialization='EfficientNet_B0_Weights.IMAGENET1K_V1',
+                      initialization_sha256=digest(path) if path.is_file() else None,
+                      preprocessing='experiment9b resize 224 bilinear; no center crop')
+    return config
 
 
 def digest(path):
@@ -77,7 +83,7 @@ def inspect_cell(report, checkpoints, expected):
 
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('--architecture',required=True,choices=['torchvision_resnet18','spatial_region_resnet18'])
+    p=argparse.ArgumentParser(); p.add_argument('--architecture',required=True,choices=['torchvision_resnet18','spatial_region_resnet18','torchvision_efficientnet_b0'])
     p.add_argument('--seed',required=True,type=int,choices=[42,43,44]);p.add_argument('--quality',action='store_true')
     p.add_argument('--report',required=True);p.add_argument('--checkpoints',required=True);args=p.parse_args()
     cfg=config_for(args.architecture,args.seed,args.quality);report=Path(args.report); ckdir=Path(args.checkpoints)
