@@ -1,5 +1,10 @@
 # GalaxyLens-Robust — Live Handoff (updated 24 October 2026)
 
+## Current update - GZ2 exploratory cross-survey agreement
+
+The fixed balanced pilot (n=40) and reserve (n=200) completed using the three-EfficientNet four-rotation ensemble. Pilot/reserve accuracy was 85.0%/83.5% and two-class macro F1 88.33%/84.52%; other predictions were 3/40 and 5/200. These are partial smooth-versus-featured crosswalk results, not ten-class accuracy or fully independent validation. The reserve was selected before pilot inference, though its protocol was written after the pilot result. [Public summary](docs/gz2_public_summary.md). Local pilot and reserve backups were verified; OneDrive cloud synchronization remains unverified. Keep object-level catalogue-derived records and images local pending rights clarification.
+
+
 ## Current update - Experiment 11 multi-seed and ensemble results
 
 All three EfficientNet seeds and the 18-configuration multi-seed ensemble evaluation are complete. The three-EfficientNet ensemble with four rotations obtained 87.3732% accuracy and 85.0551% macro F1 on the repeatedly examined validation split; this is exploratory, not an independent holdout result. The three single-model seeds exceeded their corresponding augmented 9B baseline and SRF controls on clean macro F1, without establishing statistical significance or an architecture-only effect. See [Experiment 11 report](reports/experiments/experiment11/SCIENTIFIC_REPORT.md) and its full-precision source records. Local backup `C:\Users\VANSH\OneDrive\Documents\GalaxyLens_Checkpoint_Backup\experiment11_reporting_20261221` supplements the earlier verified checkpoint backups; cloud synchronization remains unverified.

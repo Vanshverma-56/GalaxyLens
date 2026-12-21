@@ -41,6 +41,12 @@
 
 <img src="assets/cosmic-divider.svg" width="100%" alt="" />
 
+## Galaxy Zoo 2 - exploratory cross-survey agreement
+
+On balanced GZ2 samples, the three-EfficientNet four-rotation ensemble reached 85.0% accuracy and 88.33% two-class macro F1 on the 40-object pilot, and 83.5% accuracy and 84.52% macro F1 on the 200-object reserve. These are exploratory smooth-versus-featured comparisons with an additional "other" prediction category, not ten-class accuracy or fully independent validation. The samples share Galaxy Zoo annotation lineage, and overlap and label uncertainties remain. See the [public summary](docs/gz2_public_summary.md).
+
+<img src="assets/cosmic-divider.svg" width="100%" alt="" />
+
 ## Experiment 11 — exploratory EfficientNet ensembles
 
 On the repeatedly examined validation split, an ensemble of three EfficientNet-B0 models with four rotation views reached **87.37% accuracy and 85.06% macro F1**. These are exploratory results, not evidence from an independent holdout or external survey. See the [research report](reports/experiments/experiment11/SCIENTIFIC_REPORT.md) and [figures](reports/experiments/experiment11/figures/). The historical test split has also been examined.

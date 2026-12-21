@@ -161,5 +161,23 @@
     "cloud_sync_verified": false,
     "validation_repeatedly_examined": true,
     "test_evaluated": false
+  },
+  "gz2_cross_survey": {
+    "state": "completed_exploratory_balanced_two_class",
+    "pilot_n": 40,
+    "reserve_n": 200,
+    "pilot_accuracy": 0.85,
+    "pilot_macro_f1": 0.8832658569500675,
+    "reserve_accuracy": 0.835,
+    "reserve_macro_f1": 0.8452008413276562,
+    "pilot_other_count": 3,
+    "reserve_other_count": 5,
+    "reserve_selected_before_pilot_inference": true,
+    "reserve_protocol_after_pilot_result": true,
+    "fully_independent_validation_established": false,
+    "ten_class_accuracy": false,
+    "report": "docs/gz2_public_summary.md",
+    "local_backup_cloud_sync_verified": false,
+    "object_level_redistribution_terms": "unresolved"
   }
 }
