@@ -51,8 +51,18 @@
     "consolidated_data_dictionary": "reports/experiments/experiment9b/consolidated/DATA_DICTIONARY.md",
     "local_backup": "C:\\Users\\VANSH\\OneDrive\\Documents\\GalaxyLens_Checkpoint_Backup\\experiment9b_production_20261221",
     "cloud_backup_synchronization_verified": false,
-    "mean_clean_macro_f1": {"baseline_off": 0.7984377254302742, "baseline_on": 0.8009807482333698, "srf_off": 0.7971222267037268, "srf_on": 0.8053920327972529},
-    "mean_corrupted_macro_f1": {"baseline_off": 0.7351409556184619, "baseline_on": 0.7765122827829155, "srf_off": 0.7319551562020963, "srf_on": 0.7808934829901666},
+    "mean_clean_macro_f1": {
+      "baseline_off": 0.7984377254302742,
+      "baseline_on": 0.8009807482333698,
+      "srf_off": 0.7971222267037268,
+      "srf_on": 0.8053920327972529
+    },
+    "mean_corrupted_macro_f1": {
+      "baseline_off": 0.7351409556184619,
+      "baseline_on": 0.7765122827829155,
+      "srf_off": 0.7319551562020963,
+      "srf_on": 0.7808934829901666
+    },
     "highest_validation_accuracy": 0.8337091319052987,
     "highest_validation_macro_f1": 0.810085648006661,
     "both_architectures_passed_clean_preservation": true,
@@ -73,7 +83,11 @@
     "state": "completed_validation_only_scientific_audit",
     "report": "reports/experiments/experiment8b/README.md",
     "figures": "reports/experiments/experiment8b/figures/",
-    "seeds_including_experiment8": [42, 43, 44],
+    "seeds_including_experiment8": [
+      42,
+      43,
+      44
+    ],
     "test_evaluation_in_saved_records": false,
     "selected_clean_macro_f1_mean": {
       "baseline": 0.8013017642195756,
@@ -103,5 +117,20 @@
       "global_control": 0.79791137281946,
       "spatial_region": 0.799512669764187
     }
+  },
+  "experiment10": {
+    "state": "completed_exploratory_validation_only",
+    "configurations": 27,
+    "validation_predictions_per_configuration": 1774,
+    "prediction_coverage": 1.0,
+    "best_accuracy_configuration": "srf_ensemble_dihedral8",
+    "best_accuracy": 0.8618940248027057,
+    "best_macro_f1": 0.8394550243198621,
+    "report": "reports/experiments/experiment10/SCIENTIFIC_REPORT.md",
+    "results": "reports/experiments/experiment10/results.json",
+    "local_backup": "C:\\Users\\VANSH\\OneDrive\\Documents\\GalaxyLens_Checkpoint_Backup\\experiment10_results_20261221_final",
+    "cloud_backup_synchronization_verified": false,
+    "test_evaluated": false,
+    "validation_repeatedly_examined": true
   }
 }

@@ -41,6 +41,12 @@
 
 <img src="assets/cosmic-divider.svg" width="100%" alt="" />
 
+## Experiment 10 — exploratory ensembles and test-time views
+
+On the repeatedly examined frozen validation split, the eight-view SRF ensemble reached 86.1894% accuracy and 83.9455% macro F1; the ordinary all-six ensemble reached 85.8512% and 83.4849%, respectively. All 27 configurations covered all 1,774 validation images. These exploratory comparisons do not establish external generalization; the historical test split is not an untouched holdout. See the [Experiment 10 report](reports/experiments/experiment10/SCIENTIFIC_REPORT.md) and [figures](reports/experiments/experiment10/figures/).
+
+<img src="assets/cosmic-divider.svg" width="100%" alt="" />
+
 ## Experiment 9B — matched image-quality augmentation
 
 The completed 2×2 validation study compares baseline and spatial-region ResNet-18 with and without the historical quality-augmentation policy across seeds 42, 43 and 44. Quality augmentation improved mean macro F1 across 12 corruptions in all six paired comparisons, and both architectures met the prespecified clean-F1 preservation criterion. SRF with augmentation had the highest observed mean clean and corrupted macro F1; independent SRF superiority and an additional interaction benefit were not established. Three seeds do not establish significance, and synthetic stress tests do not establish external-survey generalization.

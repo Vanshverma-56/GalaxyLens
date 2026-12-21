@@ -1,5 +1,9 @@
 # GalaxyLens-Robust — Live Handoff (updated 24 October 2026)
 
+## Current update - Experiment 10 completed
+
+All 27 ensemble and test-time view configurations produced predictions for all 1,774 frozen validation images. The eight-view SRF ensemble achieved 86.1894% accuracy and 83.9455% macro F1; the ordinary all-six ensemble achieved 85.8512% and 83.4849%. These are exploratory results on repeatedly examined validation data, not independent external validation. The historical test set has also been examined. See [Experiment 10 report](reports/experiments/experiment10/SCIENTIFIC_REPORT.md) and full-precision [results](reports/experiments/experiment10/results.json). The intended verified local backup is `C:\Users\VANSH\OneDrive\Documents\GalaxyLens_Checkpoint_Backup\experiment10_results_20261221_final`; OneDrive cloud synchronization is unverified.
+
 ## Current update — Experiment 9B completed
 
 All twelve 9B factorial cells, 143 epochs and 24 validation evaluations completed. Augmentation improved the 12-corruption mean in all six paired architecture/seed comparisons; both architectures met the clean-F1 preservation criterion. SRF with augmentation had the highest observed mean clean and corrupted macro F1, but an independent SRF advantage or additional interaction benefit was not established. The validation split has been repeatedly examined; the historical test split is not an untouched holdout. See the [scientific report](reports/experiments/experiment9b/SCIENTIFIC_REPORT.md), [consolidated indexes](reports/experiments/experiment9b/consolidated/) and [figures](reports/experiments/experiment9b/figures/).
