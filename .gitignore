@@ -43,3 +43,7 @@ dist/
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
+
+# GZ2 object-level catalogue-derived predictions: redistribution terms unresolved
+reports/experiments/gz2_pilot_v1/results.json
+reports/experiments/gz2_reserve_v1/results.json
