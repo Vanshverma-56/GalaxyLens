@@ -1,0 +1,60 @@
+{
+  "started_utc": "2026-12-21T05:20:29.050744+00:00",
+  "split": "validation",
+  "selected": [
+    {
+      "name": "baseline_42",
+      "model": "baseline",
+      "seed": 42,
+      "architecture": "torchvision_resnet18",
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\baseline\\quality_augmented\\epoch_07.pt",
+      "sha256": "9ffd18fc18663221b00481782624a53e71ac279c3299421542f07fd9c658b690",
+      "epoch": 7
+    },
+    {
+      "name": "spatial_region_42",
+      "model": "spatial_region",
+      "seed": 42,
+      "architecture": "spatial_region_resnet18",
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\epoch_12.pt",
+      "sha256": "84f9d6d8a3f18f25ec3ef70102f04247375b5b6255461d97f29e1b3937c9ee39",
+      "epoch": 12
+    },
+    {
+      "name": "baseline_43",
+      "model": "baseline",
+      "seed": 43,
+      "architecture": "torchvision_resnet18",
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\baseline\\quality_augmented\\epoch_12.pt",
+      "sha256": "bb2e875c23c81489ddb2c531bb85c8494d513345177c834425204504bc33f52e",
+      "epoch": 12
+    },
+    {
+      "name": "spatial_region_43",
+      "model": "spatial_region",
+      "seed": 43,
+      "architecture": "spatial_region_resnet18",
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\spatial_region\\quality_augmented\\epoch_10.pt",
+      "sha256": "270335ad7033a1fcb790316b095c89d6fddc1814f58d55a3ee0f6ae45a02dc8e",
+      "epoch": 10
+    },
+    {
+      "name": "baseline_44",
+      "model": "baseline",
+      "seed": 44,
+      "architecture": "torchvision_resnet18",
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\baseline\\quality_augmented\\epoch_08.pt",
+      "sha256": "1c547590e82d96b2bcd92fbe359cbe818696c50a899706fd214df7eaed3db795",
+      "epoch": 8
+    },
+    {
+      "name": "spatial_region_44",
+      "model": "spatial_region",
+      "seed": 44,
+      "architecture": "spatial_region_resnet18",
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\spatial_region\\quality_augmented\\epoch_11.pt",
+      "sha256": "5af8c0710e7380ff76f3b22a5278bafd75df0c94bfedcbea75e98decf24c9a54",
+      "epoch": 11
+    }
+  ]
+}
