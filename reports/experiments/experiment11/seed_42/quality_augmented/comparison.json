@@ -1,0 +1,557 @@
+{
+  "split": "validation",
+  "seed": 42,
+  "efficientnet": {
+    "checkpoint": "artifacts\\checkpoints\\experiment11\\seed_42\\quality_augmented\\epoch_08.pt",
+    "sha256": "7776698e40bc1d5a62263311f7f53a2262fdb1a8d8dc255d794339b0c59bca9c",
+    "epoch": 8,
+    "metrics": {
+      "accuracy": 0.8461104847801578,
+      "macro_f1": 0.8244419321367447,
+      "classification_report": {
+        "Disturbed Galaxies": {
+          "precision": 0.5714285714285714,
+          "recall": 0.5185185185185185,
+          "f1-score": 0.5436893203883495,
+          "support": 108.0
+        },
+        "Merging Galaxies": {
+          "precision": 0.8736842105263158,
+          "recall": 0.8924731182795699,
+          "f1-score": 0.8829787234042553,
+          "support": 186.0
+        },
+        "Round Smooth Galaxies": {
+          "precision": 0.9144981412639405,
+          "recall": 0.9283018867924528,
+          "f1-score": 0.9213483146067416,
+          "support": 265.0
+        },
+        "In-between Round Smooth Galaxies": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9257425742574258,
+          "f1-score": 0.9211822660098522,
+          "support": 202.0
+        },
+        "Cigar Shaped Smooth Galaxies": {
+          "precision": 0.7027027027027027,
+          "recall": 0.7878787878787878,
+          "f1-score": 0.7428571428571429,
+          "support": 33.0
+        },
+        "Barred Spiral Galaxies": {
+          "precision": 0.8341013824884793,
+          "recall": 0.8872549019607843,
+          "f1-score": 0.8598574821852731,
+          "support": 204.0
+        },
+        "Unbarred Tight Spiral Galaxies": {
+          "precision": 0.7638190954773869,
+          "recall": 0.8306010928961749,
+          "f1-score": 0.7958115183246073,
+          "support": 183.0
+        },
+        "Unbarred Loose Spiral Galaxies": {
+          "precision": 0.8229665071770335,
+          "recall": 0.6539923954372624,
+          "f1-score": 0.7288135593220338,
+          "support": 263.0
+        },
+        "Edge-on Galaxies without Bulge": {
+          "precision": 0.8484848484848485,
+          "recall": 0.9859154929577465,
+          "f1-score": 0.9120521172638436,
+          "support": 142.0
+        },
+        "Edge-on Galaxies with Bulge": {
+          "precision": 0.9408602150537635,
+          "recall": 0.9308510638297872,
+          "f1-score": 0.9358288770053476,
+          "support": 188.0
+        },
+        "accuracy": 0.8461104847801578,
+        "macro avg": {
+          "precision": 0.8189212341269709,
+          "recall": 0.834152983280851,
+          "f1-score": 0.8244419321367447,
+          "support": 1774.0
+        },
+        "weighted avg": {
+          "precision": 0.8447912902849539,
+          "recall": 0.8461104847801578,
+          "f1-score": 0.8432201385702144,
+          "support": 1774.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          56,
+          5,
+          9,
+          6,
+          4,
+          8,
+          6,
+          9,
+          4,
+          1
+        ],
+        [
+          4,
+          166,
+          2,
+          1,
+          1,
+          2,
+          3,
+          5,
+          0,
+          2
+        ],
+        [
+          1,
+          7,
+          246,
+          1,
+          0,
+          1,
+          8,
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          187,
+          2,
+          0,
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          26,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          2,
+          1,
+          2,
+          181,
+          3,
+          5,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          8,
+          2,
+          1,
+          3,
+          152,
+          13,
+          2,
+          0
+        ],
+        [
+          25,
+          6,
+          0,
+          4,
+          1,
+          21,
+          27,
+          172,
+          6,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          140,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          11,
+          175
+        ]
+      ]
+    }
+  },
+  "controls": {
+    "baseline": {
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\baseline\\quality_augmented\\epoch_07.pt",
+      "sha256": "9ffd18fc18663221b00481782624a53e71ac279c3299421542f07fd9c658b690",
+      "epoch": 7,
+      "clean_accuracy": 0.8235625704622322,
+      "clean_macro_f1": 0.8034403263935355,
+      "clean_weighted_f1": 0.8177315949405078,
+      "mean_corrupted_macro_f1": 0.7761198496305568,
+      "jpeg_macro_f1": 0.7958948991210117,
+      "gamma_macro_f1": 0.7700505901430635,
+      "generalization_source": "reports\\experiments\\experiment9b\\seed_42\\baseline\\quality_augmented\\generalization.json",
+      "parameter_count": 11181642,
+      "robustness_source": "reports\\experiments\\experiment9b\\seed_42\\baseline\\quality_augmented\\validation_robustness.json",
+      "prediction_distributions": {
+        "clean_0": [
+          59,
+          165,
+          288,
+          199,
+          30,
+          212,
+          261,
+          206,
+          147,
+          207
+        ],
+        "blur_1": [
+          59,
+          168,
+          286,
+          201,
+          30,
+          213,
+          258,
+          206,
+          147,
+          206
+        ],
+        "blur_2": [
+          58,
+          170,
+          292,
+          209,
+          31,
+          213,
+          239,
+          210,
+          146,
+          206
+        ],
+        "blur_3": [
+          57,
+          183,
+          293,
+          200,
+          30,
+          205,
+          249,
+          207,
+          144,
+          206
+        ],
+        "resolution_1": [
+          58,
+          167,
+          293,
+          206,
+          32,
+          212,
+          242,
+          211,
+          146,
+          207
+        ],
+        "resolution_2": [
+          56,
+          188,
+          292,
+          195,
+          30,
+          205,
+          248,
+          208,
+          147,
+          205
+        ],
+        "resolution_3": [
+          56,
+          290,
+          296,
+          227,
+          29,
+          157,
+          203,
+          175,
+          176,
+          165
+        ],
+        "noise_1": [
+          55,
+          166,
+          289,
+          203,
+          29,
+          210,
+          259,
+          209,
+          147,
+          207
+        ],
+        "noise_2": [
+          59,
+          164,
+          293,
+          208,
+          29,
+          206,
+          249,
+          216,
+          144,
+          206
+        ],
+        "noise_3": [
+          63,
+          157,
+          305,
+          207,
+          26,
+          207,
+          248,
+          210,
+          143,
+          208
+        ],
+        "brightness_1": [
+          65,
+          148,
+          296,
+          212,
+          28,
+          210,
+          251,
+          212,
+          148,
+          204
+        ],
+        "brightness_2": [
+          76,
+          116,
+          325,
+          230,
+          29,
+          219,
+          221,
+          200,
+          160,
+          198
+        ],
+        "brightness_3": [
+          62,
+          93,
+          386,
+          272,
+          31,
+          222,
+          140,
+          203,
+          196,
+          169
+        ]
+      }
+    },
+    "spatial_region": {
+      "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\epoch_12.pt",
+      "sha256": "84f9d6d8a3f18f25ec3ef70102f04247375b5b6255461d97f29e1b3937c9ee39",
+      "epoch": 12,
+      "clean_accuracy": 0.8337091319052987,
+      "clean_macro_f1": 0.8033250963548675,
+      "clean_weighted_f1": 0.8246723124271336,
+      "mean_corrupted_macro_f1": 0.7744830049242741,
+      "jpeg_macro_f1": 0.7888839829749135,
+      "gamma_macro_f1": 0.7755340997867906,
+      "generalization_source": "reports\\experiments\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\generalization.json",
+      "parameter_count": 11573066,
+      "robustness_source": "reports\\experiments\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\validation_robustness.json",
+      "prediction_distributions": {
+        "clean_0": [
+          47,
+          190,
+          299,
+          212,
+          32,
+          217,
+          160,
+          275,
+          146,
+          196
+        ],
+        "blur_1": [
+          45,
+          191,
+          297,
+          209,
+          33,
+          217,
+          159,
+          282,
+          147,
+          194
+        ],
+        "blur_2": [
+          41,
+          193,
+          291,
+          207,
+          34,
+          216,
+          159,
+          291,
+          148,
+          194
+        ],
+        "blur_3": [
+          38,
+          201,
+          292,
+          210,
+          34,
+          211,
+          164,
+          280,
+          149,
+          195
+        ],
+        "resolution_1": [
+          42,
+          194,
+          292,
+          205,
+          33,
+          217,
+          160,
+          289,
+          149,
+          193
+        ],
+        "resolution_2": [
+          41,
+          200,
+          293,
+          210,
+          34,
+          212,
+          165,
+          277,
+          147,
+          195
+        ],
+        "resolution_3": [
+          19,
+          245,
+          316,
+          266,
+          42,
+          157,
+          131,
+          308,
+          142,
+          148
+        ],
+        "noise_1": [
+          48,
+          190,
+          300,
+          211,
+          32,
+          214,
+          161,
+          277,
+          145,
+          196
+        ],
+        "noise_2": [
+          51,
+          186,
+          299,
+          213,
+          32,
+          216,
+          164,
+          271,
+          147,
+          195
+        ],
+        "noise_3": [
+          62,
+          181,
+          304,
+          210,
+          31,
+          203,
+          165,
+          276,
+          148,
+          194
+        ],
+        "brightness_1": [
+          42,
+          182,
+          305,
+          222,
+          32,
+          205,
+          161,
+          289,
+          146,
+          190
+        ],
+        "brightness_2": [
+          37,
+          175,
+          322,
+          237,
+          29,
+          199,
+          143,
+          297,
+          148,
+          187
+        ],
+        "brightness_3": [
+          42,
+          170,
+          358,
+          253,
+          29,
+          179,
+          140,
+          269,
+          155,
+          179
+        ]
+      }
+    }
+  },
+  "note": "One seed only; architecture, ImageNet initialization and native stochastic regularization differ. Experiment 10 is a multi-model multi-view exploratory reference, not a matched single-model control."
+}

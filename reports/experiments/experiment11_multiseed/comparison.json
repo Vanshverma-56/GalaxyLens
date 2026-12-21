@@ -1,0 +1,3505 @@
+{
+  "split": "validation",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "cells": {
+    "42": {
+      "efficientnet": {
+        "accuracy": 0.8461104847801578,
+        "macro_f1": 0.8244419321367447,
+        "weighted_f1": 0.8432201385702144,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.5714285714285714,
+            "recall": 0.5185185185185185,
+            "f1-score": 0.5436893203883495,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.8736842105263158,
+            "recall": 0.8924731182795699,
+            "f1-score": 0.8829787234042553,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.9144981412639405,
+            "recall": 0.9283018867924528,
+            "f1-score": 0.9213483146067416,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.9166666666666666,
+            "recall": 0.9257425742574258,
+            "f1-score": 0.9211822660098522,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.7027027027027027,
+            "recall": 0.7878787878787878,
+            "f1-score": 0.7428571428571429,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.8341013824884793,
+            "recall": 0.8872549019607843,
+            "f1-score": 0.8598574821852731,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.7638190954773869,
+            "recall": 0.8306010928961749,
+            "f1-score": 0.7958115183246073,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.8229665071770335,
+            "recall": 0.6539923954372624,
+            "f1-score": 0.7288135593220338,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.8484848484848485,
+            "recall": 0.9859154929577465,
+            "f1-score": 0.9120521172638436,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.9408602150537635,
+            "recall": 0.9308510638297872,
+            "f1-score": 0.9358288770053476,
+            "support": 188.0
+          },
+          "accuracy": 0.8461104847801578,
+          "macro avg": {
+            "precision": 0.8189212341269709,
+            "recall": 0.834152983280851,
+            "f1-score": 0.8244419321367447,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.8447912902849539,
+            "recall": 0.8461104847801578,
+            "f1-score": 0.8432201385702144,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            56,
+            5,
+            9,
+            6,
+            4,
+            8,
+            6,
+            9,
+            4,
+            1
+          ],
+          [
+            4,
+            166,
+            2,
+            1,
+            1,
+            2,
+            3,
+            5,
+            0,
+            2
+          ],
+          [
+            1,
+            7,
+            246,
+            1,
+            0,
+            1,
+            8,
+            1,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            187,
+            2,
+            0,
+            0,
+            3,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            2,
+            26,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            4,
+            2,
+            2,
+            1,
+            2,
+            181,
+            3,
+            5,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            8,
+            2,
+            1,
+            3,
+            152,
+            13,
+            2,
+            0
+          ],
+          [
+            25,
+            6,
+            0,
+            4,
+            1,
+            21,
+            27,
+            172,
+            6,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            140,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            11,
+            175
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment11\\seed_42\\quality_augmented\\epoch_08.pt",
+        "sha256": "7776698e40bc1d5a62263311f7f53a2262fdb1a8d8dc255d794339b0c59bca9c",
+        "epoch": 8
+      },
+      "baseline": {
+        "accuracy": 0.8235625704622322,
+        "macro_f1": 0.8034403263935355,
+        "weighted_f1": 0.8177315949405078,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.6610169491525424,
+            "recall": 0.3611111111111111,
+            "f1-score": 0.46706586826347307,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.896969696969697,
+            "recall": 0.7956989247311828,
+            "f1-score": 0.8433048433048433,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.8680555555555556,
+            "recall": 0.9433962264150944,
+            "f1-score": 0.9041591320072333,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.914572864321608,
+            "recall": 0.900990099009901,
+            "f1-score": 0.9077306733167082,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.8333333333333334,
+            "recall": 0.7575757575757576,
+            "f1-score": 0.7936507936507936,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.8254716981132075,
+            "recall": 0.8578431372549019,
+            "f1-score": 0.8413461538461539,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.6206896551724138,
+            "recall": 0.8852459016393442,
+            "f1-score": 0.7297297297297297,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.8009708737864077,
+            "recall": 0.6273764258555133,
+            "f1-score": 0.7036247334754797,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.9115646258503401,
+            "recall": 0.9436619718309859,
+            "f1-score": 0.9273356401384083,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.8743961352657005,
+            "recall": 0.9627659574468085,
+            "f1-score": 0.9164556962025316,
+            "support": 188.0
+          },
+          "accuracy": 0.8235625704622322,
+          "macro avg": {
+            "precision": 0.8207041387520805,
+            "recall": 0.8035665512870601,
+            "f1-score": 0.8034403263935355,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.8269284432797048,
+            "recall": 0.8235625704622322,
+            "f1-score": 0.8177315949405078,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            39,
+            2,
+            13,
+            6,
+            1,
+            14,
+            9,
+            16,
+            3,
+            5
+          ],
+          [
+            4,
+            148,
+            5,
+            2,
+            0,
+            3,
+            7,
+            11,
+            0,
+            6
+          ],
+          [
+            0,
+            5,
+            250,
+            0,
+            0,
+            1,
+            8,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            7,
+            182,
+            1,
+            0,
+            4,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            25,
+            0,
+            0,
+            1,
+            1,
+            4
+          ],
+          [
+            2,
+            1,
+            1,
+            0,
+            2,
+            175,
+            13,
+            7,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            7,
+            4,
+            1,
+            4,
+            162,
+            4,
+            0,
+            1
+          ],
+          [
+            11,
+            3,
+            5,
+            3,
+            0,
+            14,
+            56,
+            165,
+            4,
+            2
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            134,
+            4
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            4,
+            181
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\baseline\\quality_augmented\\epoch_07.pt",
+        "sha256": "9ffd18fc18663221b00481782624a53e71ac279c3299421542f07fd9c658b690",
+        "epoch": 7
+      },
+      "spatial_region": {
+        "accuracy": 0.8337091319052987,
+        "macro_f1": 0.8033250963548675,
+        "weighted_f1": 0.8246723124271336,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.6808510638297872,
+            "recall": 0.2962962962962963,
+            "f1-score": 0.4129032258064516,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.868421052631579,
+            "recall": 0.8870967741935484,
+            "f1-score": 0.8776595744680851,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.8561872909698997,
+            "recall": 0.9660377358490566,
+            "f1-score": 0.9078014184397163,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.8915094339622641,
+            "recall": 0.9356435643564357,
+            "f1-score": 0.9130434782608695,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.78125,
+            "recall": 0.7575757575757576,
+            "f1-score": 0.7692307692307693,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.8433179723502304,
+            "recall": 0.8970588235294118,
+            "f1-score": 0.8693586698337292,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.775,
+            "recall": 0.6775956284153005,
+            "f1-score": 0.7230320699708455,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.7127272727272728,
+            "recall": 0.7452471482889734,
+            "f1-score": 0.7286245353159851,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.8767123287671232,
+            "recall": 0.9014084507042254,
+            "f1-score": 0.8888888888888888,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.923469387755102,
+            "recall": 0.9627659574468085,
+            "f1-score": 0.9427083333333334,
+            "support": 188.0
+          },
+          "accuracy": 0.8337091319052987,
+          "macro avg": {
+            "precision": 0.8209445802993258,
+            "recall": 0.8026726136655814,
+            "f1-score": 0.8033250963548675,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.82707359251415,
+            "recall": 0.8337091319052987,
+            "f1-score": 0.8246723124271336,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            32,
+            8,
+            10,
+            9,
+            2,
+            13,
+            3,
+            28,
+            0,
+            3
+          ],
+          [
+            1,
+            165,
+            8,
+            3,
+            0,
+            0,
+            2,
+            6,
+            0,
+            1
+          ],
+          [
+            1,
+            3,
+            256,
+            1,
+            0,
+            0,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            189,
+            0,
+            0,
+            1,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            25,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            2,
+            183,
+            3,
+            10,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            16,
+            3,
+            1,
+            9,
+            124,
+            23,
+            4,
+            1
+          ],
+          [
+            10,
+            8,
+            5,
+            1,
+            0,
+            10,
+            24,
+            196,
+            8,
+            1
+          ],
+          [
+            3,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            128,
+            6
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            4,
+            181
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_42\\spatial_region\\quality_augmented\\epoch_12.pt",
+        "sha256": "84f9d6d8a3f18f25ec3ef70102f04247375b5b6255461d97f29e1b3937c9ee39",
+        "epoch": 12
+      }
+    },
+    "43": {
+      "efficientnet": {
+        "accuracy": 0.8472378804960541,
+        "macro_f1": 0.8216738704220165,
+        "weighted_f1": 0.8416610467261997,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.65,
+            "recall": 0.3611111111111111,
+            "f1-score": 0.4642857142857143,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.8681318681318682,
+            "recall": 0.8494623655913979,
+            "f1-score": 0.8586956521739131,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.9124087591240876,
+            "recall": 0.9433962264150944,
+            "f1-score": 0.9276437847866419,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.8590308370044053,
+            "recall": 0.9653465346534653,
+            "f1-score": 0.9090909090909091,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.6818181818181818,
+            "recall": 0.9090909090909091,
+            "f1-score": 0.7792207792207793,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.9105263157894737,
+            "recall": 0.8480392156862745,
+            "f1-score": 0.8781725888324873,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.8170731707317073,
+            "recall": 0.73224043715847,
+            "f1-score": 0.7723342939481268,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.7197231833910035,
+            "recall": 0.7908745247148289,
+            "f1-score": 0.7536231884057971,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.948905109489051,
+            "recall": 0.9154929577464789,
+            "f1-score": 0.931899641577061,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.8985507246376812,
+            "recall": 0.9893617021276596,
+            "f1-score": 0.9417721518987342,
+            "support": 188.0
+          },
+          "accuracy": 0.8472378804960541,
+          "macro avg": {
+            "precision": 0.826616815011746,
+            "recall": 0.8304415984295689,
+            "f1-score": 0.8216738704220165,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.8442593547865945,
+            "recall": 0.8472378804960541,
+            "f1-score": 0.8416610467261997,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            39,
+            5,
+            8,
+            8,
+            4,
+            9,
+            1,
+            29,
+            1,
+            4
+          ],
+          [
+            2,
+            158,
+            3,
+            3,
+            1,
+            1,
+            1,
+            10,
+            0,
+            7
+          ],
+          [
+            0,
+            3,
+            250,
+            4,
+            0,
+            2,
+            5,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            195,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            30,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            5,
+            3,
+            3,
+            1,
+            2,
+            173,
+            5,
+            9,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            9,
+            7,
+            1,
+            0,
+            134,
+            26,
+            1,
+            1
+          ],
+          [
+            10,
+            8,
+            1,
+            8,
+            3,
+            4,
+            17,
+            208,
+            3,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            4,
+            130,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            186
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment11\\seed_43\\quality_augmented\\epoch_09.pt",
+        "sha256": "a2d724efbf5b5ea0f98c513ecf8b49a189b1c8e5fca20594ea02a92963ed7318",
+        "epoch": 9
+      },
+      "baseline": {
+        "accuracy": 0.8275084554678692,
+        "macro_f1": 0.798996446545941,
+        "weighted_f1": 0.8239118076691622,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.5394736842105263,
+            "recall": 0.37962962962962965,
+            "f1-score": 0.44565217391304346,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.875,
+            "recall": 0.7526881720430108,
+            "f1-score": 0.8092485549132948,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.8561643835616438,
+            "recall": 0.9433962264150944,
+            "f1-score": 0.8976660682226212,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.9038461538461539,
+            "recall": 0.9306930693069307,
+            "f1-score": 0.9170731707317074,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.6190476190476191,
+            "recall": 0.7878787878787878,
+            "f1-score": 0.6933333333333334,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.9105263157894737,
+            "recall": 0.8480392156862745,
+            "f1-score": 0.8781725888324873,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.6971153846153846,
+            "recall": 0.7923497267759563,
+            "f1-score": 0.7416879795396419,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.7364341085271318,
+            "recall": 0.7224334600760456,
+            "f1-score": 0.7293666026871402,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.9295774647887324,
+            "recall": 0.9295774647887324,
+            "f1-score": 0.9295774647887324,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.9242424242424242,
+            "recall": 0.973404255319149,
+            "f1-score": 0.9481865284974094,
+            "support": 188.0
+          },
+          "accuracy": 0.8275084554678692,
+          "macro avg": {
+            "precision": 0.799142753862909,
+            "recall": 0.806009000791961,
+            "f1-score": 0.798996446545941,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.8250628208286056,
+            "recall": 0.8275084554678692,
+            "f1-score": 0.8239118076691622,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            41,
+            5,
+            10,
+            5,
+            3,
+            7,
+            6,
+            25,
+            2,
+            4
+          ],
+          [
+            5,
+            140,
+            18,
+            6,
+            1,
+            0,
+            5,
+            8,
+            0,
+            3
+          ],
+          [
+            0,
+            2,
+            250,
+            1,
+            0,
+            2,
+            8,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            2,
+            188,
+            4,
+            0,
+            5,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            26,
+            0,
+            0,
+            1,
+            0,
+            3
+          ],
+          [
+            9,
+            1,
+            0,
+            0,
+            2,
+            173,
+            6,
+            9,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            10,
+            3,
+            1,
+            1,
+            145,
+            20,
+            1,
+            0
+          ],
+          [
+            15,
+            8,
+            2,
+            3,
+            3,
+            6,
+            32,
+            190,
+            3,
+            1
+          ],
+          [
+            2,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            132,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            2,
+            183
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\baseline\\quality_augmented\\epoch_12.pt",
+        "sha256": "bb2e875c23c81489ddb2c531bb85c8494d513345177c834425204504bc33f52e",
+        "epoch": 12
+      },
+      "spatial_region": {
+        "accuracy": 0.8291995490417137,
+        "macro_f1": 0.810085648006661,
+        "weighted_f1": 0.8224738229937946,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.6730769230769231,
+            "recall": 0.32407407407407407,
+            "f1-score": 0.4375,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.7668161434977578,
+            "recall": 0.9193548387096774,
+            "f1-score": 0.8361858190709046,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.8960573476702509,
+            "recall": 0.9433962264150944,
+            "f1-score": 0.9191176470588235,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.9178743961352657,
+            "recall": 0.9405940594059405,
+            "f1-score": 0.9290953545232273,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.8709677419354839,
+            "recall": 0.8181818181818182,
+            "f1-score": 0.84375,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.9302325581395349,
+            "recall": 0.7843137254901961,
+            "f1-score": 0.851063829787234,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.6621621621621622,
+            "recall": 0.8032786885245902,
+            "f1-score": 0.725925925925926,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.7302904564315352,
+            "recall": 0.6692015209125475,
+            "f1-score": 0.6984126984126984,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.9290780141843972,
+            "recall": 0.9225352112676056,
+            "f1-score": 0.9257950530035336,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.8932038834951457,
+            "recall": 0.9787234042553191,
+            "f1-score": 0.934010152284264,
+            "support": 188.0
+          },
+          "accuracy": 0.8291995490417137,
+          "macro avg": {
+            "precision": 0.8269759626728457,
+            "recall": 0.8103653567236864,
+            "f1-score": 0.810085648006661,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.828516790703274,
+            "recall": 0.8291995490417137,
+            "f1-score": 0.8224738229937946,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            13,
+            12,
+            5,
+            2,
+            5,
+            5,
+            24,
+            3,
+            4
+          ],
+          [
+            1,
+            171,
+            5,
+            1,
+            0,
+            0,
+            0,
+            5,
+            0,
+            3
+          ],
+          [
+            1,
+            4,
+            250,
+            0,
+            0,
+            0,
+            9,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            3,
+            190,
+            1,
+            0,
+            4,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            27,
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            4,
+            1,
+            1,
+            0,
+            160,
+            19,
+            12,
+            1,
+            4
+          ],
+          [
+            0,
+            3,
+            7,
+            3,
+            0,
+            0,
+            147,
+            22,
+            1,
+            0
+          ],
+          [
+            10,
+            23,
+            1,
+            6,
+            1,
+            6,
+            36,
+            176,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            131,
+            5
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            184
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_43\\spatial_region\\quality_augmented\\epoch_10.pt",
+        "sha256": "270335ad7033a1fcb790316b095c89d6fddc1814f58d55a3ee0f6ae45a02dc8e",
+        "epoch": 10
+      }
+    },
+    "44": {
+      "efficientnet": {
+        "accuracy": 0.8416009019165727,
+        "macro_f1": 0.8198503004645608,
+        "weighted_f1": 0.8371041952205537,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.5595238095238095,
+            "recall": 0.4351851851851852,
+            "f1-score": 0.4895833333333333,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.9333333333333333,
+            "recall": 0.8279569892473119,
+            "f1-score": 0.8774928774928775,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.8311688311688312,
+            "recall": 0.9660377358490566,
+            "f1-score": 0.893542757417103,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.8863636363636364,
+            "recall": 0.9653465346534653,
+            "f1-score": 0.9241706161137441,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.717948717948718,
+            "recall": 0.8484848484848485,
+            "f1-score": 0.7777777777777778,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.8984771573604061,
+            "recall": 0.8676470588235294,
+            "f1-score": 0.8827930174563591,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.7941176470588235,
+            "recall": 0.7377049180327869,
+            "f1-score": 0.7648725212464589,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.7782426778242678,
+            "recall": 0.7072243346007605,
+            "f1-score": 0.7410358565737052,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.8838709677419355,
+            "recall": 0.9647887323943662,
+            "f1-score": 0.9225589225589226,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.9035532994923858,
+            "recall": 0.9468085106382979,
+            "f1-score": 0.9246753246753247,
+            "support": 188.0
+          },
+          "accuracy": 0.8416009019165727,
+          "macro avg": {
+            "precision": 0.8186600077816146,
+            "recall": 0.826718484790961,
+            "f1-score": 0.8198503004645608,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.8374827877288993,
+            "recall": 0.8416009019165727,
+            "f1-score": 0.8371041952205537,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            47,
+            2,
+            13,
+            6,
+            3,
+            6,
+            3,
+            21,
+            2,
+            5
+          ],
+          [
+            8,
+            154,
+            4,
+            5,
+            1,
+            1,
+            1,
+            8,
+            0,
+            4
+          ],
+          [
+            4,
+            1,
+            256,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            5,
+            195,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            28,
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            4,
+            1,
+            3,
+            1,
+            2,
+            177,
+            5,
+            6,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            19,
+            4,
+            0,
+            3,
+            135,
+            16,
+            2,
+            1
+          ],
+          [
+            16,
+            6,
+            8,
+            7,
+            3,
+            9,
+            22,
+            186,
+            5,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            137,
+            3
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7,
+            178
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment11\\seed_44\\quality_augmented\\epoch_10.pt",
+        "sha256": "18628fd426dbc6eda3a83572a5fda3e21132f5e38ef7434e0b28fe47e8584fa3",
+        "epoch": 10
+      },
+      "baseline": {
+        "accuracy": 0.8286358511837655,
+        "macro_f1": 0.8005054717606331,
+        "weighted_f1": 0.8226623636742797,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.5857142857142857,
+            "recall": 0.37962962962962965,
+            "f1-score": 0.4606741573033708,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.8586956521739131,
+            "recall": 0.8494623655913979,
+            "f1-score": 0.8540540540540541,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.9283018867924528,
+            "recall": 0.9283018867924528,
+            "f1-score": 0.9283018867924528,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.8738738738738738,
+            "recall": 0.9603960396039604,
+            "f1-score": 0.9150943396226415,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.7142857142857143,
+            "recall": 0.7575757575757576,
+            "f1-score": 0.7352941176470589,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.782051282051282,
+            "recall": 0.8970588235294118,
+            "f1-score": 0.8356164383561644,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.7634408602150538,
+            "recall": 0.7759562841530054,
+            "f1-score": 0.7696476964769647,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.7787610619469026,
+            "recall": 0.6692015209125475,
+            "f1-score": 0.7198364008179959,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.9172932330827067,
+            "recall": 0.8591549295774648,
+            "f1-score": 0.8872727272727273,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.8356164383561644,
+            "recall": 0.973404255319149,
+            "f1-score": 0.8992628992628993,
+            "support": 188.0
+          },
+          "accuracy": 0.8286358511837655,
+          "macro avg": {
+            "precision": 0.803803428849235,
+            "recall": 0.8050141492684777,
+            "f1-score": 0.8005054717606331,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.8232707514171346,
+            "recall": 0.8286358511837655,
+            "f1-score": 0.8226623636742797,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            41,
+            9,
+            9,
+            7,
+            3,
+            14,
+            3,
+            15,
+            2,
+            5
+          ],
+          [
+            3,
+            158,
+            4,
+            5,
+            0,
+            1,
+            2,
+            7,
+            0,
+            6
+          ],
+          [
+            2,
+            3,
+            246,
+            1,
+            0,
+            2,
+            8,
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1,
+            194,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            3,
+            25,
+            0,
+            1,
+            0,
+            0,
+            3
+          ],
+          [
+            3,
+            1,
+            0,
+            1,
+            2,
+            183,
+            3,
+            6,
+            1,
+            4
+          ],
+          [
+            2,
+            2,
+            5,
+            4,
+            0,
+            10,
+            142,
+            17,
+            1,
+            0
+          ],
+          [
+            14,
+            8,
+            0,
+            7,
+            4,
+            24,
+            24,
+            176,
+            4,
+            2
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            122,
+            16
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            3,
+            183
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\baseline\\quality_augmented\\epoch_08.pt",
+        "sha256": "1c547590e82d96b2bcd92fbe359cbe818696c50a899706fd214df7eaed3db795",
+        "epoch": 8
+      },
+      "spatial_region": {
+        "accuracy": 0.8173618940248027,
+        "macro_f1": 0.8027653540302303,
+        "weighted_f1": 0.8169779689626966,
+        "per_class": {
+          "Disturbed Galaxies": {
+            "precision": 0.4161073825503356,
+            "recall": 0.5740740740740741,
+            "f1-score": 0.48249027237354086,
+            "support": 108.0
+          },
+          "Merging Galaxies": {
+            "precision": 0.9171597633136095,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.8732394366197183,
+            "support": 186.0
+          },
+          "Round Smooth Galaxies": {
+            "precision": 0.8904593639575972,
+            "recall": 0.9509433962264151,
+            "f1-score": 0.9197080291970803,
+            "support": 265.0
+          },
+          "In-between Round Smooth Galaxies": {
+            "precision": 0.9082125603864735,
+            "recall": 0.9306930693069307,
+            "f1-score": 0.9193154034229829,
+            "support": 202.0
+          },
+          "Cigar Shaped Smooth Galaxies": {
+            "precision": 0.7297297297297297,
+            "recall": 0.8181818181818182,
+            "f1-score": 0.7714285714285715,
+            "support": 33.0
+          },
+          "Barred Spiral Galaxies": {
+            "precision": 0.8009049773755657,
+            "recall": 0.8676470588235294,
+            "f1-score": 0.8329411764705882,
+            "support": 204.0
+          },
+          "Unbarred Tight Spiral Galaxies": {
+            "precision": 0.7986577181208053,
+            "recall": 0.6502732240437158,
+            "f1-score": 0.7168674698795181,
+            "support": 183.0
+          },
+          "Unbarred Loose Spiral Galaxies": {
+            "precision": 0.7393364928909952,
+            "recall": 0.5931558935361216,
+            "f1-score": 0.6582278481012658,
+            "support": 263.0
+          },
+          "Edge-on Galaxies without Bulge": {
+            "precision": 0.9295774647887324,
+            "recall": 0.9295774647887324,
+            "f1-score": 0.9295774647887324,
+            "support": 142.0
+          },
+          "Edge-on Galaxies with Bulge": {
+            "precision": 0.883495145631068,
+            "recall": 0.9680851063829787,
+            "f1-score": 0.9238578680203046,
+            "support": 188.0
+          },
+          "accuracy": 0.8173618940248027,
+          "macro avg": {
+            "precision": 0.8013640598744912,
+            "recall": 0.8115964438697649,
+            "f1-score": 0.8027653540302303,
+            "support": 1774.0
+          },
+          "weighted avg": {
+            "precision": 0.8236328217752958,
+            "recall": 0.8173618940248027,
+            "f1-score": 0.8169779689626966,
+            "support": 1774.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            62,
+            3,
+            11,
+            4,
+            2,
+            5,
+            2,
+            11,
+            1,
+            7
+          ],
+          [
+            8,
+            155,
+            4,
+            3,
+            0,
+            2,
+            2,
+            7,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            252,
+            2,
+            0,
+            1,
+            6,
+            1,
+            0,
+            0
+          ],
+          [
+            6,
+            1,
+            0,
+            188,
+            4,
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            27,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            8,
+            1,
+            1,
+            1,
+            2,
+            177,
+            6,
+            3,
+            1,
+            4
+          ],
+          [
+            5,
+            0,
+            15,
+            3,
+            1,
+            8,
+            119,
+            30,
+            1,
+            1
+          ],
+          [
+            52,
+            5,
+            0,
+            5,
+            0,
+            27,
+            12,
+            156,
+            3,
+            3
+          ],
+          [
+            5,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            132,
+            3
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            2,
+            182
+          ]
+        ],
+        "checkpoint": "artifacts\\checkpoints\\experiment9b\\seed_44\\spatial_region\\quality_augmented\\epoch_11.pt",
+        "sha256": "5af8c0710e7380ff76f3b22a5278bafd75df0c94bfedcbea75e98decf24c9a54",
+        "epoch": 11
+      }
+    }
+  },
+  "summary": {
+    "efficientnet": {
+      "accuracy": {
+        "per_seed": {
+          "42": 0.8461104847801578,
+          "43": 0.8472378804960541,
+          "44": 0.8416009019165727
+        },
+        "mean": 0.8449830890642616,
+        "sample_stddev": 0.0029828086934212015
+      },
+      "macro_f1": {
+        "per_seed": {
+          "42": 0.8244419321367447,
+          "43": 0.8216738704220165,
+          "44": 0.8198503004645608
+        },
+        "mean": 0.821988701007774,
+        "sample_stddev": 0.002311949194196728
+      },
+      "weighted_f1": {
+        "per_seed": {
+          "42": 0.8432201385702144,
+          "43": 0.8416610467261997,
+          "44": 0.8371041952205537
+        },
+        "mean": 0.840661793505656,
+        "sample_stddev": 0.0031780608888345822
+      }
+    },
+    "baseline": {
+      "accuracy": {
+        "per_seed": {
+          "42": 0.8235625704622322,
+          "43": 0.8275084554678692,
+          "44": 0.8286358511837655
+        },
+        "mean": 0.8265689590379557,
+        "sample_stddev": 0.0026639321455764324
+      },
+      "macro_f1": {
+        "per_seed": {
+          "42": 0.8034403263935355,
+          "43": 0.798996446545941,
+          "44": 0.8005054717606331
+        },
+        "mean": 0.8009807482333698,
+        "sample_stddev": 0.0022597417593868485
+      },
+      "weighted_f1": {
+        "per_seed": {
+          "42": 0.8177315949405078,
+          "43": 0.8239118076691622,
+          "44": 0.8226623636742797
+        },
+        "mean": 0.8214352554279832,
+        "sample_stddev": 0.0032677367288311042
+      }
+    },
+    "spatial_region": {
+      "accuracy": {
+        "per_seed": {
+          "42": 0.8337091319052987,
+          "43": 0.8291995490417137,
+          "44": 0.8173618940248027
+        },
+        "mean": 0.8267568583239384,
+        "sample_stddev": 0.008442931957407317
+      },
+      "macro_f1": {
+        "per_seed": {
+          "42": 0.8033250963548675,
+          "43": 0.810085648006661,
+          "44": 0.8027653540302303
+        },
+        "mean": 0.8053920327972529,
+        "sample_stddev": 0.004074413536693087
+      },
+      "weighted_f1": {
+        "per_seed": {
+          "42": 0.8246723124271336,
+          "43": 0.8224738229937946,
+          "44": 0.8169779689626966
+        },
+        "mean": 0.8213747014612083,
+        "sample_stddev": 0.003963178199971231
+      }
+    }
+  },
+  "efficientnet_minus_control": {
+    "baseline": {
+      "accuracy": {
+        "per_seed": {
+          "42": 0.022547914317925577,
+          "43": 0.019729425028184866,
+          "44": 0.012965050732807182
+        },
+        "mean": 0.018414130026305875,
+        "sample_stddev": 0.004924968967336032
+      },
+      "macro_f1": {
+        "per_seed": {
+          "42": 0.021001605743209195,
+          "43": 0.02267742387607541,
+          "44": 0.01934482870392762
+        },
+        "mean": 0.021007952774404075,
+        "sample_stddev": 0.0016663066521380243
+      },
+      "weighted_f1": {
+        "per_seed": {
+          "42": 0.02548854362970654,
+          "43": 0.017749239057037514,
+          "44": 0.014441831546273987
+        },
+        "mean": 0.01922653807767268,
+        "sample_stddev": 0.005669591807250404
+      }
+    },
+    "spatial_region": {
+      "accuracy": {
+        "per_seed": {
+          "42": 0.012401352874859106,
+          "43": 0.018038331454340417,
+          "44": 0.024239007891769915
+        },
+        "mean": 0.018226230740323146,
+        "sample_stddev": 0.00592106398218285
+      },
+      "macro_f1": {
+        "per_seed": {
+          "42": 0.021116835781877175,
+          "43": 0.011588222415355398,
+          "44": 0.01708494643433045
+        },
+        "mean": 0.01659666821052101,
+        "sample_stddev": 0.004783035635456759
+      },
+      "weighted_f1": {
+        "per_seed": {
+          "42": 0.018547826143080814,
+          "43": 0.019187223732405112,
+          "44": 0.020126226257857094
+        },
+        "mean": 0.019287092044447673,
+        "sample_stddev": 0.0007939250533860962
+      }
+    }
+  },
+  "per_class_summary": {
+    "Disturbed Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.5714285714285714,
+            "43": 0.65,
+            "44": 0.5595238095238095
+          },
+          "mean": 0.5936507936507937,
+          "sample_stddev": 0.049161525923646296
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.5185185185185185,
+            "43": 0.3611111111111111,
+            "44": 0.4351851851851852
+          },
+          "mean": 0.4382716049382716,
+          "sample_stddev": 0.0787490791492165
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.5436893203883495,
+            "43": 0.4642857142857143,
+            "44": 0.4895833333333333
+          },
+          "mean": 0.49918612266913237,
+          "sample_stddev": 0.040563448297653557
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.6610169491525424,
+            "43": 0.5394736842105263,
+            "44": 0.5857142857142857
+          },
+          "mean": 0.5954016396924515,
+          "sample_stddev": 0.06134798231005638
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.3611111111111111,
+            "43": 0.37962962962962965,
+            "44": 0.37962962962962965
+          },
+          "mean": 0.3734567901234568,
+          "sample_stddev": 0.010691671651659752
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.46706586826347307,
+            "43": 0.44565217391304346,
+            "44": 0.4606741573033708
+          },
+          "mean": 0.4577973998266291,
+          "sample_stddev": 0.010992878450087456
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.6808510638297872,
+            "43": 0.6730769230769231,
+            "44": 0.4161073825503356
+          },
+          "mean": 0.5900117898190154,
+          "sample_stddev": 0.1506557880292505
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.2962962962962963,
+            "43": 0.32407407407407407,
+            "44": 0.5740740740740741
+          },
+          "mean": 0.39814814814814814,
+          "sample_stddev": 0.1529880707579473
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.4129032258064516,
+            "43": 0.4375,
+            "44": 0.48249027237354086
+          },
+          "mean": 0.4442978327266642,
+          "sample_stddev": 0.03528805973438242
+        }
+      }
+    },
+    "Merging Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8736842105263158,
+            "43": 0.8681318681318682,
+            "44": 0.9333333333333333
+          },
+          "mean": 0.8917164706638391,
+          "sample_stddev": 0.03614802304905418
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.8924731182795699,
+            "43": 0.8494623655913979,
+            "44": 0.8279569892473119
+          },
+          "mean": 0.8566308243727598,
+          "sample_stddev": 0.032850004981762264
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.8829787234042553,
+            "43": 0.8586956521739131,
+            "44": 0.8774928774928775
+          },
+          "mean": 0.8730557510236819,
+          "sample_stddev": 0.012735107206937659
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.896969696969697,
+            "43": 0.875,
+            "44": 0.8586956521739131
+          },
+          "mean": 0.8768884497145367,
+          "sample_stddev": 0.019206777657917225
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.7956989247311828,
+            "43": 0.7526881720430108,
+            "44": 0.8494623655913979
+          },
+          "mean": 0.7992831541218638,
+          "sample_stddev": 0.04848655648196662
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.8433048433048433,
+            "43": 0.8092485549132948,
+            "44": 0.8540540540540541
+          },
+          "mean": 0.8355358174240641,
+          "sample_stddev": 0.023391269966919457
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.868421052631579,
+            "43": 0.7668161434977578,
+            "44": 0.9171597633136095
+          },
+          "mean": 0.8507989864809821,
+          "sample_stddev": 0.07670530566000858
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.8870967741935484,
+            "43": 0.9193548387096774,
+            "44": 0.8333333333333334
+          },
+          "mean": 0.8799283154121864,
+          "sample_stddev": 0.04345647187448792
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.8776595744680851,
+            "43": 0.8361858190709046,
+            "44": 0.8732394366197183
+          },
+          "mean": 0.8623616100529027,
+          "sample_stddev": 0.02277637876835513
+        }
+      }
+    },
+    "Round Smooth Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.9144981412639405,
+            "43": 0.9124087591240876,
+            "44": 0.8311688311688312
+          },
+          "mean": 0.8860252438522864,
+          "sample_stddev": 0.04751853205650131
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9283018867924528,
+            "43": 0.9433962264150944,
+            "44": 0.9660377358490566
+          },
+          "mean": 0.9459119496855346,
+          "sample_stddev": 0.018993294176781757
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9213483146067416,
+            "43": 0.9276437847866419,
+            "44": 0.893542757417103
+          },
+          "mean": 0.9141782856034955,
+          "sample_stddev": 0.01814599139879255
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8680555555555556,
+            "43": 0.8561643835616438,
+            "44": 0.9283018867924528
+          },
+          "mean": 0.8841739419698841,
+          "sample_stddev": 0.03867565938086839
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9433962264150944,
+            "43": 0.9433962264150944,
+            "44": 0.9283018867924528
+          },
+          "mean": 0.9383647798742139,
+          "sample_stddev": 0.008714721044371708
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9041591320072333,
+            "43": 0.8976660682226212,
+            "44": 0.9283018867924528
+          },
+          "mean": 0.9100423623407691,
+          "sample_stddev": 0.016143037019996812
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8561872909698997,
+            "43": 0.8960573476702509,
+            "44": 0.8904593639575972
+          },
+          "mean": 0.8809013341992492,
+          "sample_stddev": 0.021585233493488194
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9660377358490566,
+            "43": 0.9433962264150944,
+            "44": 0.9509433962264151
+          },
+          "mean": 0.9534591194968554,
+          "sample_stddev": 0.011528492314354311
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9078014184397163,
+            "43": 0.9191176470588235,
+            "44": 0.9197080291970803
+          },
+          "mean": 0.91554236489854,
+          "sample_stddev": 0.0067103522132653266
+        }
+      }
+    },
+    "In-between Round Smooth Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.9166666666666666,
+            "43": 0.8590308370044053,
+            "44": 0.8863636363636364
+          },
+          "mean": 0.8873537133449028,
+          "sample_stddev": 0.02883066777818242
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9257425742574258,
+            "43": 0.9653465346534653,
+            "44": 0.9653465346534653
+          },
+          "mean": 0.9521452145214522,
+          "sample_stddev": 0.0228653571956287
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9211822660098522,
+            "43": 0.9090909090909091,
+            "44": 0.9241706161137441
+          },
+          "mean": 0.9181479304048351,
+          "sample_stddev": 0.00798465937886775
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.914572864321608,
+            "43": 0.9038461538461539,
+            "44": 0.8738738738738738
+          },
+          "mean": 0.8974309640138786,
+          "sample_stddev": 0.02109426346911135
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.900990099009901,
+            "43": 0.9306930693069307,
+            "44": 0.9603960396039604
+          },
+          "mean": 0.9306930693069307,
+          "sample_stddev": 0.029702970297029674
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9077306733167082,
+            "43": 0.9170731707317074,
+            "44": 0.9150943396226415
+          },
+          "mean": 0.913299394557019,
+          "sample_stddev": 0.004923102205801579
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8915094339622641,
+            "43": 0.9178743961352657,
+            "44": 0.9082125603864735
+          },
+          "mean": 0.9058654634946678,
+          "sample_stddev": 0.013338270332415431
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9356435643564357,
+            "43": 0.9405940594059405,
+            "44": 0.9306930693069307
+          },
+          "mean": 0.9356435643564357,
+          "sample_stddev": 0.004950495049504899
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9130434782608695,
+            "43": 0.9290953545232273,
+            "44": 0.9193154034229829
+          },
+          "mean": 0.9204847454023599,
+          "sample_stddev": 0.008089573745511048
+        }
+      }
+    },
+    "Cigar Shaped Smooth Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.7027027027027027,
+            "43": 0.6818181818181818,
+            "44": 0.717948717948718
+          },
+          "mean": 0.7008232008232008,
+          "sample_stddev": 0.0181384482731099
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.7878787878787878,
+            "43": 0.9090909090909091,
+            "44": 0.8484848484848485
+          },
+          "mean": 0.8484848484848485,
+          "sample_stddev": 0.06060606060606061
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7428571428571429,
+            "43": 0.7792207792207793,
+            "44": 0.7777777777777778
+          },
+          "mean": 0.7666185666185666,
+          "sample_stddev": 0.0205906412641421
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8333333333333334,
+            "43": 0.6190476190476191,
+            "44": 0.7142857142857143
+          },
+          "mean": 0.7222222222222222,
+          "sample_stddev": 0.10736308935292606
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.7575757575757576,
+            "43": 0.7878787878787878,
+            "44": 0.7575757575757576
+          },
+          "mean": 0.7676767676767676,
+          "sample_stddev": 0.017495462702715917
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7936507936507936,
+            "43": 0.6933333333333334,
+            "44": 0.7352941176470589
+          },
+          "mean": 0.740759414877062,
+          "sample_stddev": 0.05038154738091628
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.78125,
+            "43": 0.8709677419354839,
+            "44": 0.7297297297297297
+          },
+          "mean": 0.7939824905550712,
+          "sample_stddev": 0.07147468964437288
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.7575757575757576,
+            "43": 0.8181818181818182,
+            "44": 0.8181818181818182
+          },
+          "mean": 0.797979797979798,
+          "sample_stddev": 0.034990925405431896
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7692307692307693,
+            "43": 0.84375,
+            "44": 0.7714285714285715
+          },
+          "mean": 0.7948031135531136,
+          "sample_stddev": 0.042403488692069446
+        }
+      }
+    },
+    "Barred Spiral Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8341013824884793,
+            "43": 0.9105263157894737,
+            "44": 0.8984771573604061
+          },
+          "mean": 0.881034951879453,
+          "sample_stddev": 0.04108972507264077
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.8872549019607843,
+            "43": 0.8480392156862745,
+            "44": 0.8676470588235294
+          },
+          "mean": 0.8676470588235294,
+          "sample_stddev": 0.019607843137254888
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.8598574821852731,
+            "43": 0.8781725888324873,
+            "44": 0.8827930174563591
+          },
+          "mean": 0.8736076961580398,
+          "sample_stddev": 0.01213006093924201
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8254716981132075,
+            "43": 0.9105263157894737,
+            "44": 0.782051282051282
+          },
+          "mean": 0.8393497653179878,
+          "sample_stddev": 0.06535219304287096
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.8578431372549019,
+            "43": 0.8480392156862745,
+            "44": 0.8970588235294118
+          },
+          "mean": 0.8676470588235294,
+          "sample_stddev": 0.02593873834377053
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.8413461538461539,
+            "43": 0.8781725888324873,
+            "44": 0.8356164383561644
+          },
+          "mean": 0.8517117270116018,
+          "sample_stddev": 0.0230941619490089
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8433179723502304,
+            "43": 0.9302325581395349,
+            "44": 0.8009049773755657
+          },
+          "mean": 0.8581518359551104,
+          "sample_stddev": 0.06592752398392784
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.8970588235294118,
+            "43": 0.7843137254901961,
+            "44": 0.8676470588235294
+          },
+          "mean": 0.8496732026143791,
+          "sample_stddev": 0.05848212473259244
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.8693586698337292,
+            "43": 0.851063829787234,
+            "44": 0.8329411764705882
+          },
+          "mean": 0.8511212253638505,
+          "sample_stddev": 0.01820881452491531
+        }
+      }
+    },
+    "Unbarred Tight Spiral Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.7638190954773869,
+            "43": 0.8170731707317073,
+            "44": 0.7941176470588235
+          },
+          "mean": 0.7916699710893059,
+          "sample_stddev": 0.02671127984648095
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.8306010928961749,
+            "43": 0.73224043715847,
+            "44": 0.7377049180327869
+          },
+          "mean": 0.7668488160291439,
+          "sample_stddev": 0.05527865539341901
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7958115183246073,
+            "43": 0.7723342939481268,
+            "44": 0.7648725212464589
+          },
+          "mean": 0.777672777839731,
+          "sample_stddev": 0.01614558585948825
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.6206896551724138,
+            "43": 0.6971153846153846,
+            "44": 0.7634408602150538
+          },
+          "mean": 0.693748633334284,
+          "sample_stddev": 0.0714351306845802
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.8852459016393442,
+            "43": 0.7923497267759563,
+            "44": 0.7759562841530054
+          },
+          "mean": 0.8178506375227687,
+          "sample_stddev": 0.05893876024540414
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7297297297297297,
+            "43": 0.7416879795396419,
+            "44": 0.7696476964769647
+          },
+          "mean": 0.7470218019154454,
+          "sample_stddev": 0.02048653858417295
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.775,
+            "43": 0.6621621621621622,
+            "44": 0.7986577181208053
+          },
+          "mean": 0.7452732934276558,
+          "sample_stddev": 0.07294187420023877
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.6775956284153005,
+            "43": 0.8032786885245902,
+            "44": 0.6502732240437158
+          },
+          "mean": 0.7103825136612022,
+          "sample_stddev": 0.08160210121895127
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7230320699708455,
+            "43": 0.725925925925926,
+            "44": 0.7168674698795181
+          },
+          "mean": 0.7219418219254299,
+          "sample_stddev": 0.0046265956260057185
+        }
+      }
+    },
+    "Unbarred Loose Spiral Galaxies": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8229665071770335,
+            "43": 0.7197231833910035,
+            "44": 0.7782426778242678
+          },
+          "mean": 0.7736441227974349,
+          "sample_stddev": 0.05177505198305321
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.6539923954372624,
+            "43": 0.7908745247148289,
+            "44": 0.7072243346007605
+          },
+          "mean": 0.7173637515842839,
+          "sample_stddev": 0.06900206635648261
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7288135593220338,
+            "43": 0.7536231884057971,
+            "44": 0.7410358565737052
+          },
+          "mean": 0.7411575347671787,
+          "sample_stddev": 0.012405262109506326
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8009708737864077,
+            "43": 0.7364341085271318,
+            "44": 0.7787610619469026
+          },
+          "mean": 0.7720553480868141,
+          "sample_stddev": 0.032786787984076166
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.6273764258555133,
+            "43": 0.7224334600760456,
+            "44": 0.6692015209125475
+          },
+          "mean": 0.6730038022813688,
+          "sample_stddev": 0.04764244899673634
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7036247334754797,
+            "43": 0.7293666026871402,
+            "44": 0.7198364008179959
+          },
+          "mean": 0.7176092456602052,
+          "sample_stddev": 0.01301465031033155
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.7127272727272728,
+            "43": 0.7302904564315352,
+            "44": 0.7393364928909952
+          },
+          "mean": 0.7274514073499344,
+          "sample_stddev": 0.013529885409572671
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.7452471482889734,
+            "43": 0.6692015209125475,
+            "44": 0.5931558935361216
+          },
+          "mean": 0.6692015209125475,
+          "sample_stddev": 0.0760456273764259
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.7286245353159851,
+            "43": 0.6984126984126984,
+            "44": 0.6582278481012658
+          },
+          "mean": 0.6950883606099831,
+          "sample_stddev": 0.035315886072300094
+        }
+      }
+    },
+    "Edge-on Galaxies without Bulge": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8484848484848485,
+            "43": 0.948905109489051,
+            "44": 0.8838709677419355
+          },
+          "mean": 0.8937536419052784,
+          "sample_stddev": 0.050934346383380076
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9859154929577465,
+            "43": 0.9154929577464789,
+            "44": 0.9647887323943662
+          },
+          "mean": 0.9553990610328639,
+          "sample_stddev": 0.03613803830596399
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9120521172638436,
+            "43": 0.931899641577061,
+            "44": 0.9225589225589226
+          },
+          "mean": 0.9221702271332757,
+          "sample_stddev": 0.009929469695878905
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.9115646258503401,
+            "43": 0.9295774647887324,
+            "44": 0.9172932330827067
+          },
+          "mean": 0.9194784412405931,
+          "sample_stddev": 0.009203094190275608
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9436619718309859,
+            "43": 0.9295774647887324,
+            "44": 0.8591549295774648
+          },
+          "mean": 0.9107981220657276,
+          "sample_stddev": 0.04527535568541294
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9273356401384083,
+            "43": 0.9295774647887324,
+            "44": 0.8872727272727273
+          },
+          "mean": 0.9147286107332894,
+          "sample_stddev": 0.023803898775004738
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8767123287671232,
+            "43": 0.9290780141843972,
+            "44": 0.9295774647887324
+          },
+          "mean": 0.911789269246751,
+          "sample_stddev": 0.030378547986779265
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9014084507042254,
+            "43": 0.9225352112676056,
+            "44": 0.9295774647887324
+          },
+          "mean": 0.9178403755868545,
+          "sample_stddev": 0.014659619714550211
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.8888888888888888,
+            "43": 0.9257950530035336,
+            "44": 0.9295774647887324
+          },
+          "mean": 0.9147538022270516,
+          "sample_stddev": 0.022479367567198264
+        }
+      }
+    },
+    "Edge-on Galaxies with Bulge": {
+      "efficientnet": {
+        "precision": {
+          "per_seed": {
+            "42": 0.9408602150537635,
+            "43": 0.8985507246376812,
+            "44": 0.9035532994923858
+          },
+          "mean": 0.9143214130612768,
+          "sample_stddev": 0.023118984562292992
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9308510638297872,
+            "43": 0.9893617021276596,
+            "44": 0.9468085106382979
+          },
+          "mean": 0.9556737588652482,
+          "sample_stddev": 0.030245961186581558
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9358288770053476,
+            "43": 0.9417721518987342,
+            "44": 0.9246753246753247
+          },
+          "mean": 0.9340921178598022,
+          "sample_stddev": 0.008679724910618206
+        }
+      },
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.8743961352657005,
+            "43": 0.9242424242424242,
+            "44": 0.8356164383561644
+          },
+          "mean": 0.8780849992880964,
+          "sample_stddev": 0.04442799941376694
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9627659574468085,
+            "43": 0.973404255319149,
+            "44": 0.973404255319149
+          },
+          "mean": 0.9698581560283688,
+          "sample_stddev": 0.0061420241403152085
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9164556962025316,
+            "43": 0.9481865284974094,
+            "44": 0.8992628992628993
+          },
+          "mean": 0.9213017079876135,
+          "sample_stddev": 0.024819211249248362
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.923469387755102,
+            "43": 0.8932038834951457,
+            "44": 0.883495145631068
+          },
+          "mean": 0.9000561389604386,
+          "sample_stddev": 0.02084946191317538
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.9627659574468085,
+            "43": 0.9787234042553191,
+            "44": 0.9680851063829787
+          },
+          "mean": 0.9698581560283688,
+          "sample_stddev": 0.008125134210914604
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.9427083333333334,
+            "43": 0.934010152284264,
+            "44": 0.9238578680203046
+          },
+          "mean": 0.933525451212634,
+          "sample_stddev": 0.009434575346885255
+        }
+      }
+    }
+  },
+  "per_class_efficientnet_minus_control": {
+    "Disturbed Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": -0.08958837772397099,
+            "43": 0.1105263157894737,
+            "44": -0.02619047619047621
+          },
+          "mean": -0.0017508460416578349,
+          "sample_stddev": 0.10227142455912722
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.15740740740740738,
+            "43": -0.018518518518518545,
+            "44": 0.055555555555555525
+          },
+          "mean": 0.06481481481481478,
+          "sample_stddev": 0.08832770383490238
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.07662345212487642,
+            "43": 0.018633540372670843,
+            "44": 0.028909176029962513
+          },
+          "mean": 0.04138872284250326,
+          "sample_stddev": 0.030943687284193278
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": -0.10942249240121582,
+            "43": -0.023076923076923106,
+            "44": 0.14341642697347395
+          },
+          "mean": 0.0036390038317783424,
+          "sample_stddev": 0.1285192022640334
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.2222222222222222,
+            "43": 0.037037037037037035,
+            "44": -0.1388888888888889
+          },
+          "mean": 0.04012345679012345,
+          "sample_stddev": 0.1805753392137046
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.13078609458189788,
+            "43": 0.0267857142857143,
+            "44": 0.007093060959792452
+          },
+          "mean": 0.054888289942468214,
+          "sample_stddev": 0.0664628295407855
+        }
+      }
+    },
+    "Merging Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": -0.02328548644338113,
+            "43": -0.006868131868131844,
+            "44": 0.07463768115942027
+          },
+          "mean": 0.01482802094930243,
+          "sample_stddev": 0.05244310225043594
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.09677419354838712,
+            "43": 0.09677419354838712,
+            "44": -0.021505376344086002
+          },
+          "mean": 0.05734767025089608,
+          "sample_stddev": 0.06828874151705251
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.03967388009941197,
+            "43": 0.049447097260618245,
+            "44": 0.02343882343882342
+          },
+          "mean": 0.03751993359961788,
+          "sample_stddev": 0.013137244419601317
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.0052631578947368585,
+            "43": 0.10131572463411032,
+            "44": 0.01617357001972386
+          },
+          "mean": 0.04091748418285701,
+          "sample_stddev": 0.052590111811915974
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.005376344086021501,
+            "43": -0.06989247311827951,
+            "44": -0.005376344086021501
+          },
+          "mean": -0.023297491039426504,
+          "sample_stddev": 0.040709020400001926
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.005319148936170248,
+            "43": 0.02250983310300847,
+            "44": 0.004253440873159264
+          },
+          "mean": 0.010694140970779328,
+          "sample_stddev": 0.010246553998374668
+        }
+      }
+    },
+    "Round Smooth Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.04644258570838489,
+            "43": 0.05624437556244377,
+            "44": -0.09713305562362162
+          },
+          "mean": 0.0018513018824023453,
+          "sample_stddev": 0.0858629491937358
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.015094339622641506,
+            "43": 0.0,
+            "44": 0.037735849056603765
+          },
+          "mean": 0.007547169811320753,
+          "sample_stddev": 0.027211707739350856
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.0171891825995083,
+            "43": 0.029977716564020707,
+            "44": -0.03475912937534986
+          },
+          "mean": 0.004135923262726382,
+          "sample_stddev": 0.034285645539050495
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.05831085029404082,
+            "43": 0.016351411453836673,
+            "44": -0.05929053278876595
+          },
+          "mean": 0.00512390965303718,
+          "sample_stddev": 0.059599193981651165
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.037735849056603765,
+            "43": 0.0,
+            "44": 0.015094339622641506
+          },
+          "mean": -0.007547169811320753,
+          "sample_stddev": 0.027211707739350856
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.013546896167025313,
+            "43": 0.008526137727818406,
+            "44": -0.026165271779977295
+          },
+          "mean": -0.0013640792950445253,
+          "sample_stddev": 0.021624670294185553
+        }
+      }
+    },
+    "In-between Round Smooth Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.0020938023450586263,
+            "43": -0.044815316841748554,
+            "44": 0.012489762489762524
+          },
+          "mean": -0.010077250668975801,
+          "sample_stddev": 0.03052980392830131
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.024752475247524774,
+            "43": 0.03465346534653457,
+            "44": 0.004950495049504955
+          },
+          "mean": 0.021452145214521434,
+          "sample_stddev": 0.015124012194573695
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.013451592693143999,
+            "43": -0.007982261640798294,
+            "44": 0.009076276491102542
+          },
+          "mean": 0.004848535847816082,
+          "sample_stddev": 0.0113250991656734
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.02515723270440251,
+            "43": -0.05884355913086037,
+            "44": -0.021848924022837113
+          },
+          "mean": -0.01851175014976499,
+          "sample_stddev": 0.042099712639543374
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.00990099009900991,
+            "43": 0.024752475247524774,
+            "44": 0.03465346534653457
+          },
+          "mean": 0.01650165016501648,
+          "sample_stddev": 0.023395126862636652
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.00813878774898269,
+            "43": -0.020004445432318274,
+            "44": 0.004855212690761168
+          },
+          "mean": -0.0023368149975248054,
+          "sample_stddev": 0.015388448270572116
+        }
+      }
+    },
+    "Cigar Shaped Smooth Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": -0.13063063063063063,
+            "43": 0.0627705627705627,
+            "44": 0.00366300366300365
+          },
+          "mean": -0.021399021399021428,
+          "sample_stddev": 0.09910642878950197
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.030303030303030276,
+            "43": 0.12121212121212122,
+            "44": 0.09090909090909094
+          },
+          "mean": 0.08080808080808081,
+          "sample_stddev": 0.04628864338339234
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": -0.050793650793650724,
+            "43": 0.0858874458874459,
+            "44": 0.042483660130718914
+          },
+          "mean": 0.0258591517415047,
+          "sample_stddev": 0.06984061323380623
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": -0.07854729729729726,
+            "43": -0.1891495601173021,
+            "44": -0.011781011781011763
+          },
+          "mean": -0.09315928973187038,
+          "sample_stddev": 0.08958254979018937
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.030303030303030276,
+            "43": 0.09090909090909083,
+            "44": 0.030303030303030276
+          },
+          "mean": 0.05050505050505046,
+          "sample_stddev": 0.03499092540543183
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": -0.02637362637362639,
+            "43": -0.06452922077922074,
+            "44": 0.006349206349206327
+          },
+          "mean": -0.028184546934546934,
+          "sample_stddev": 0.03547389791111783
+        }
+      }
+    },
+    "Barred Spiral Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.008629684375271784,
+            "43": 0.0,
+            "44": 0.11642587530912407
+          },
+          "mean": 0.04168518656146528,
+          "sample_stddev": 0.0648709933557365
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.02941176470588236,
+            "43": 0.0,
+            "44": -0.02941176470588236
+          },
+          "mean": 0.0,
+          "sample_stddev": 0.02941176470588236
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.018511328339119282,
+            "43": 0.0,
+            "44": 0.04717657910019468
+          },
+          "mean": 0.021895969146437988,
+          "sample_stddev": 0.023769712849446806
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": -0.009216589861751112,
+            "43": -0.01970624235006113,
+            "44": 0.09757217998484047
+          },
+          "mean": 0.02288311592434274,
+          "sample_stddev": 0.06489491829108214
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.009803921568627527,
+            "43": 0.06372549019607843,
+            "44": 0.0
+          },
+          "mean": 0.0179738562091503,
+          "sample_stddev": 0.03992415595709354
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": -0.009501187648456089,
+            "43": 0.027108759045253228,
+            "44": 0.04985184098577089
+          },
+          "mean": 0.022486470794189344,
+          "sample_stddev": 0.02994527781672403
+        }
+      }
+    },
+    "Unbarred Tight Spiral Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.1431294403049731,
+            "43": 0.11995778611632268,
+            "44": 0.030676786843769732
+          },
+          "mean": 0.09792133775502183,
+          "sample_stddev": 0.05937679352997754
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.05464480874316935,
+            "43": -0.060109289617486295,
+            "44": -0.03825136612021851
+          },
+          "mean": -0.05100182149362472,
+          "sample_stddev": 0.011375224040798552
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.06608178859487757,
+            "43": 0.030646314408484865,
+            "44": -0.004775175230505857
+          },
+          "mean": 0.030650975924285524,
+          "sample_stddev": 0.03542848214269447
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": -0.011180904522613111,
+            "43": 0.1549110085695451,
+            "44": -0.004540071061981843
+          },
+          "mean": 0.046396677661650045,
+          "sample_stddev": 0.09403480832412044
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.15300546448087438,
+            "43": -0.07103825136612019,
+            "44": 0.08743169398907114
+          },
+          "mean": 0.05646630236794178,
+          "sample_stddev": 0.11518697088351461
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.07277944835376182,
+            "43": 0.04640836802220083,
+            "44": 0.048005051366940776
+          },
+          "mean": 0.05573095591430114,
+          "sample_stddev": 0.014785995748329006
+        }
+      }
+    },
+    "Unbarred Loose Spiral Galaxies": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.021995633390625713,
+            "43": -0.016710925136128263,
+            "44": -0.0005183841226348296
+          },
+          "mean": 0.0015887747106208734,
+          "sample_stddev": 0.019439123102848118
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.026615969581749055,
+            "43": 0.0684410646387833,
+            "44": 0.03802281368821303
+          },
+          "mean": 0.044359949302915126,
+          "sample_stddev": 0.02162068708394421
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.02518882584655413,
+            "43": 0.024256585718656964,
+            "44": 0.02119945575570925
+          },
+          "mean": 0.023548289106973447,
+          "sample_stddev": 0.0020868712221945277
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.11023923444976069,
+            "43": -0.010567273040531733,
+            "44": 0.03890618493327258
+          },
+          "mean": 0.04619271544750051,
+          "sample_stddev": 0.060731978464410336
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.09125475285171103,
+            "43": 0.12167300380228141,
+            "44": 0.11406844106463887
+          },
+          "mean": 0.04816223067173642,
+          "sample_stddev": 0.12079850501844216
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.00018902400604869918,
+            "43": 0.055210489993098744,
+            "44": 0.08280800847243941
+          },
+          "mean": 0.046069174157195615,
+          "sample_stddev": 0.04206122787048932
+        }
+      }
+    },
+    "Edge-on Galaxies without Bulge": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": -0.06307977736549164,
+            "43": 0.01932764470031867,
+            "44": -0.033422265340771196
+          },
+          "mean": -0.025724799335314723,
+          "sample_stddev": 0.041739478195852164
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.04225352112676062,
+            "43": -0.014084507042253502,
+            "44": 0.10563380281690149
+          },
+          "mean": 0.044600938967136204,
+          "sample_stddev": 0.0598936658317985
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": -0.015283522874564692,
+            "43": 0.002322176788328578,
+            "44": 0.035286195286195254
+          },
+          "mean": 0.00744161639998638,
+          "sample_stddev": 0.025670617350732564
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": -0.02822748028227473,
+            "43": 0.019827095304653874,
+            "44": -0.04570649704679686
+          },
+          "mean": -0.01803562734147257,
+          "sample_stddev": 0.03393476582204058
+        },
+        "recall": {
+          "per_seed": {
+            "42": 0.08450704225352113,
+            "43": -0.007042253521126751,
+            "44": 0.03521126760563387
+          },
+          "mean": 0.03755868544600941,
+          "sample_stddev": 0.04581976830033599
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.02316322837495477,
+            "43": 0.006104588573527359,
+            "44": -0.007018542229809799
+          },
+          "mean": 0.00741642490622411,
+          "sample_stddev": 0.015133588640256318
+        }
+      }
+    },
+    "Edge-on Galaxies with Bulge": {
+      "baseline": {
+        "precision": {
+          "per_seed": {
+            "42": 0.06646407978806301,
+            "43": -0.025691699604743046,
+            "44": 0.06793686113622144
+          },
+          "mean": 0.036236413773180466,
+          "sample_stddev": 0.053636374701657295
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.03191489361702127,
+            "43": 0.015957446808510634,
+            "44": -0.02659574468085113
+          },
+          "mean": -0.014184397163120588,
+          "sample_stddev": 0.02623873862934175
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": 0.019373180802815915,
+            "43": -0.006414376598675164,
+            "44": 0.025412425412425388
+          },
+          "mean": 0.012790409872188713,
+          "sample_stddev": 0.0169037269975376
+        }
+      },
+      "spatial_region": {
+        "precision": {
+          "per_seed": {
+            "42": 0.017390827298661482,
+            "43": 0.0053468411425354745,
+            "44": 0.020058153861317818
+          },
+          "mean": 0.014265274100838258,
+          "sample_stddev": 0.007837888272472952
+        },
+        "recall": {
+          "per_seed": {
+            "42": -0.03191489361702127,
+            "43": 0.010638297872340496,
+            "44": -0.021276595744680882
+          },
+          "mean": -0.014184397163120551,
+          "sample_stddev": 0.022145382973044005
+        },
+        "f1-score": {
+          "per_seed": {
+            "42": -0.006879456327985811,
+            "43": 0.007761999614470216,
+            "44": 0.0008174566550200879
+          },
+          "mean": 0.0005666666471681644,
+          "sample_stddev": 0.007323949054284103
+        }
+      }
+    }
+  },
+  "note": "Exploratory three-seed comparisons; validation has been repeatedly examined. No significance or independent generalization is established."
+}

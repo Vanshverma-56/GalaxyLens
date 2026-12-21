@@ -1,0 +1,6 @@
+# Preserve audited Experiment 11 research records and figures byte-for-byte.
+reports/experiments/experiment11/seed_*/quality_augmented/*.json -text
+reports/experiments/experiment11/figures/* -text
+reports/experiments/experiment11_ensemble/*.json -text
+reports/experiments/experiment11_multiseed/*.json -text
+reports/experiments/experiment11_multiseed_ensemble/*.json -text
